@@ -1,5 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { forceCenter, forceCollide, forceLink, forceManyBody, forceSimulation } from "d3-force";
+import {
+  forceCollide,
+  forceLink,
+  forceManyBody,
+  forceSimulation,
+  forceX,
+  forceY,
+} from "d3-force";
 import {
   pathologies,
   buildGraph,
@@ -9,6 +16,13 @@ import {
 
 const WIDTH = 900;
 const HEIGHT = 560;
+const PADDING = 70;
+const DRAG_THRESHOLD = 4;
+
+function clampNode(n) {
+  n.x = Math.max(PADDING, Math.min(WIDTH - PADDING, n.x));
+  n.y = Math.max(PADDING, Math.min(HEIGHT - PADDING, n.y));
+}
 
 function EdgeTypeToggle({ type, meta, active, onToggle }) {
   return (
@@ -46,6 +60,7 @@ export default function GraphView({ onOpen }) {
   const [hovered, setHovered] = useState(null);
   const svgRef = useRef(null);
   const simulationRef = useRef(null);
+  const dragRef = useRef({ moved: false, node: null });
   const [nodes, setNodes] = useState([]);
   const [links, setLinks] = useState([]);
 
@@ -55,33 +70,33 @@ export default function GraphView({ onOpen }) {
   );
 
   useEffect(() => {
-    const initialNodes = graph.nodes.map((n, i) => {
-      const angle = (i / graph.nodes.length) * 2 * Math.PI;
-      return {
-        ...n,
-        x: WIDTH / 2 + Math.cos(angle) * 220,
-        y: HEIGHT / 2 + Math.sin(angle) * 180,
-      };
-    });
-    const initialLinks = graph.links.map((l) => ({ ...l }));
+    const simNodes = graph.nodes.map((n) => ({
+      ...n,
+      x: WIDTH / 2 + (Math.random() - 0.5) * 120,
+      y: HEIGHT / 2 + (Math.random() - 0.5) * 120,
+    }));
+    const simLinks = graph.links.map((l) => ({ ...l }));
 
-    const simulation = forceSimulation(initialNodes)
-      .force("charge", forceManyBody().strength(-600))
+    simNodes.forEach(clampNode);
+
+    const simulation = forceSimulation(simNodes)
+      .force("charge", forceManyBody().strength(-380))
       .force(
         "link",
-        forceLink(initialLinks)
+        forceLink(simLinks)
           .id((d) => d.id)
-          .distance((l) => (l.type === "gene" ? 120 : 180))
-          .strength(0.5)
+          .distance((l) => (l.type === "gene" ? 140 : 200))
+          .strength(0.4)
       )
-      .force("center", forceCenter(WIDTH / 2, HEIGHT / 2))
-      .force("collide", forceCollide().radius(55))
-      .stop();
+      .force("x", forceX(WIDTH / 2).strength(0.06))
+      .force("y", forceY(HEIGHT / 2).strength(0.08))
+      .force("collide", forceCollide().radius(62))
+      .on("tick", () => {
+        simNodes.forEach(clampNode);
+        setNodes([...simNodes]);
+        setLinks([...simLinks]);
+      });
 
-    for (let i = 0; i < 300; i += 1) simulation.tick();
-
-    setNodes(initialNodes);
-    setLinks(initialLinks);
     simulationRef.current = simulation;
 
     return () => simulation.stop();
@@ -90,17 +105,33 @@ export default function GraphView({ onOpen }) {
   const handlePointerDown = (event, node) => {
     event.preventDefault();
     const svg = svgRef.current;
+    if (!svg) return;
     const rect = svg.getBoundingClientRect();
     const scale = Math.min(rect.width / WIDTH, rect.height / HEIGHT);
-    const offsetX = event.clientX - (rect.left + node.x * scale);
-    const offsetY = event.clientY - (rect.top + node.y * scale);
-    node.fx = node.x;
-    node.fy = node.y;
+    dragRef.current = {
+      moved: false,
+      startX: event.clientX,
+      startY: event.clientY,
+      node,
+    };
 
     const move = (e) => {
-      node.fx = (e.clientX - rect.left - offsetX) / scale;
-      node.fy = (e.clientY - rect.top - offsetY) / scale;
-      simulationRef.current?.alphaTarget(0.3).restart();
+      if (
+        Math.abs(e.clientX - dragRef.current.startX) > DRAG_THRESHOLD ||
+        Math.abs(e.clientY - dragRef.current.startY) > DRAG_THRESHOLD
+      ) {
+        dragRef.current.moved = true;
+      }
+      if (!dragRef.current.moved) return;
+      node.fx = Math.max(
+        PADDING,
+        Math.min(WIDTH - PADDING, (e.clientX - rect.left) / scale)
+      );
+      node.fy = Math.max(
+        PADDING,
+        Math.min(HEIGHT - PADDING, (e.clientY - rect.top) / scale)
+      );
+      simulationRef.current?.alphaTarget(0.25).restart();
     };
     const up = () => {
       node.fx = null;
@@ -111,6 +142,14 @@ export default function GraphView({ onOpen }) {
     };
     window.addEventListener("pointermove", move);
     window.addEventListener("pointerup", up);
+  };
+
+  const handleClick = (node) => {
+    if (dragRef.current.moved) {
+      dragRef.current.moved = false;
+      return;
+    }
+    onOpen(node.id);
   };
 
   const connectedLinks = links.filter(
@@ -212,7 +251,7 @@ export default function GraphView({ onOpen }) {
                 opacity={dimmed ? 0.25 : 1}
                 className="cursor-pointer"
                 onPointerDown={(e) => handlePointerDown(e, n)}
-                onClick={() => onOpen(n.id)}
+                onClick={() => handleClick(n)}
                 onPointerEnter={() => setHovered(n.id)}
                 onPointerLeave={() => setHovered(null)}
               >
