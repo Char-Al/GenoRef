@@ -120,8 +120,6 @@ export default function Qcm() {
 
   const next = useCallback(() => {
     if (!queue || finished || picked === null || !current) return;
-    const requeue = picked !== current.answer;
-    setQueue(requeue ? [...queue, current.id] : queue);
     setPicked(null);
     setPos((i) => i + 1);
   }, [queue, finished, picked, current]);
@@ -168,8 +166,9 @@ export default function Qcm() {
               )}
             </p>
             <p className="mt-2 text-sm text-emerald-700">
-              Les questions ratées sont re-passées en fin de session et
-              reviendront plus tôt lors des prochaines révisions.
+              {session.total - session.correct > 0
+                ? `${session.total - session.correct} question(s) ratée(s) : elle(s) reviendra(ont) dès ta prochaine session — relance-en une pour les retravailler tout de suite.`
+                : "Session parfaite, rien à revoir !"}
             </p>
           </div>
         )}
@@ -349,8 +348,7 @@ export default function Qcm() {
             )}
             {!isCorrect && (
               <p className="text-xs text-rose-600">
-                Cette question reviendra en fin de session et plus tôt lors des
-                prochaines révisions.
+                Cette question sera à revoir dès ta prochaine session.
               </p>
             )}
             <button

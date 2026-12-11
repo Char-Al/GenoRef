@@ -68,8 +68,6 @@ export default function Flashcards() {
       rateCard(current.id, rating);
       setSessionCounts((c) => ({ ...c, [rating]: (c[rating] ?? 0) + 1 }));
       setProgress(deckStats(pathologies));
-      const nextQueue = rating === "again" ? [...queue, current.id] : queue;
-      setQueue(nextQueue);
       setPos((i) => i + 1);
       setRevealed(false);
     },
