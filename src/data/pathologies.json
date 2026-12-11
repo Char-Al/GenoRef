@@ -1,0 +1,586 @@
+[
+  {
+    "id": "trisomie-21",
+    "nom": "Trisomie 21",
+    "synonymes": ["Syndrome de Down"],
+    "omim": "190685",
+    "orpha": "ORPHA870",
+    "resume": "Aneuploïdie par chromosome 21 surnuméraire, première cause de déficience intellectuelle d'origine chromosomique.",
+    "transmission": "CHROM",
+    "chromosome": "21",
+    "cytogenetique": "47,XX(OU XY),+21",
+    "prevalence": "≈ 1 / 700 naissances",
+    "ageApparition": "Congénital (prénatal)",
+    "genes": [],
+    "mecanisme": "Non-disjonction méiotique (≈ 95 %, souvent maternelle, liée à l'âge maternel) ; 3-4 % translocation robertsonienne (14;21 ou 21;21) ; 1-2 % mosaïque.",
+    "penetrance": "Complète (mosaïque variable)",
+    "anticipation": null,
+    "signesCles": [
+      "Hypotonie neonatale",
+      "Facies typique : fentes palpebrales obliques, epicanthus, langue protracente, mains brachydactyles avec pli palmaire unique",
+      "Deficience intellectuelle d'intensite variable",
+      "Cardiopathie congenitale (communication interventriculaire, canal atrioventriculaire)",
+      "Hypothyroidie, atresie duodenale, leukemie aigue megacaryoblastique (risque accru)"
+    ],
+    "hpo": [
+      { "id": "HP:0001252", "label": "Hypotonie" },
+      { "id": "HP:0001263", "label": "Retard global du développement" },
+      { "id": "HP:0001249", "label": "Déficience intellectuelle" }
+    ],
+    "diagnostic": "Caryotype conventionnel en postnatal ; le caryotype distingue trisomie libre homogène, translocation et mosaïque — indispensable pour évaluer le risque de récurrence familial.",
+    "tests": [
+      { "nom": "Caryotype", "detail": "Confirme le diagnostic et précise le type (libre, translocation, mosaïque)" },
+      { "nom": "Dépistage prénatal", "detail": "Marqueurs sériques maternels + clarté nucale ; ADN fœtal circulant (DPNI) ; cytogénétique rapide (FISH, QF-PCR) puis caryotype" }
+    ],
+    "diagnosticsDifferentiels": [],
+    "priseEnCharge": [
+      "Échographie cardiaque et suivi cardiologique systématiques",
+      "Dépistage thyroïdien, auditif et ophtalmologique réguliers",
+      "Prise en charge pluridisciplinaire (orthophonie, psychomotricité, scolarisation inclusive)"
+    ],
+    "conseilGenetique": {
+      "risqueRecurrence": "Trisomie libre : risque lié à l'âge maternel (+ 0,75 %) ; translocation 14;21 : risque ≈ 10-15 % si la mère est porteuse, < 5 % si le père ; translocation 21;21 : 100 %.",
+      "diagnosticPrenatal": "DPNI, biopsie de trophoblaste ou amniocentèse avec caryotype ; caryotype parental systématique si translocation.",
+      "depistageFamilial": "Caryotype des parents en cas de translocation ; aucune recherche familiale si trisomie libre."
+    },
+    "groupes": ["Aneuploïdies"],
+    "tags": ["Syndromique", "Cardiovasculaire", "Neurodéveloppemental", "Cytogénétique"],
+    "references": [
+      { "label": "OMIM 190685", "url": "https://omim.org/entry/190685" },
+      { "label": "Orphanet ORPHA870", "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=870" }
+    ],
+    "aRetenir": "Toujours demander un caryotype parental devant une trisomie 21 par translocation : le conseil génétique change radicalement (risque 100 % si 21;21)."
+  },
+  {
+    "id": "mucoviscidose",
+    "nom": "Mucoviscidose",
+    "synonymes": ["Fibrose kystique"],
+    "omim": "219700",
+    "orpha": "ORPHA586",
+    "resume": "Maladie autosomique récessive du transport chlore (CFTR), atteinte pulmonaire et pancréatique progressive.",
+    "transmission": "AR",
+    "prevalence": "≈ 1 / 2 500 à 1 / 4 000 naissances en Europe (1/25 porteurs sains caucasiens)",
+    "ageApparition": "Petite enfance (parfois néonatal via dépistage)",
+    "genes": [
+      {
+        "symbol": "CFTR",
+        "nom": "CF Transmembrane Conductance Regulator",
+        "locus": "7q31.2",
+        "role": "Canal chlorure régulé par l'AMPc",
+        "mecanisme": "Perte de fonction ; ΔF508del (p.Phe508del) la plus fréquente, > 2 000 variants décrits"
+      }
+    ],
+    "mecanisme": "Défaut de sécrétion de chlore → mucus déshydraté et visqueux, obstruction et infection chronique des voies aériennes, insuffisance pancréatique exocrine.",
+    "penetrance": "Complète pour la maladie, expressivité variable selon les variants",
+    "anticipation": null,
+    "signesCles": [
+      "Infections pulmonaires à répétition (Pseudomonas aeruginosa, Staphylococcus aureus)",
+      "Insuffisance pancréatique exocrine : stéatorrhée, retard de croissance",
+      "Iléus méconial néonatal",
+      "Pancréatites, diabète mucoviscidosique, hépatopathie",
+      "Infertilité masculine par atrésie bilatérale des canaux déférents (formes légères isolées)"
+    ],
+    "hpo": [
+      { "id": "HP:0002090", "label": "Pneumonie" },
+      { "id": "HP:0002019", "label": "Constipation" },
+      { "id": "HP:0002721", "label": "Immunodéficience" }
+    ],
+    "diagnostic": "Test de la sueur (chlorures ≥ 60 mmol/L) + analyse moléculaire CFTR ; dépistage néonatal systématique en France (trypsinogène immunoréactif puis génétique).",
+    "tests": [
+      { "nom": "Test de la sueur", "detail": "Gold standard biologique, à répéter si limite" },
+      { "nom": "Séquençage CFTR", "detail": "Panel ciblé puis séquençage complet du gène ; recherche des variantes rares et des variations de nombre de copies" },
+      { "nom": "Dépistage néonatal", "detail": "IRT néonatale, puis génétique, puis test de la sueur" }
+    ],
+    "diagnosticsDifferentiels": [],
+    "priseEnCharge": [
+      "Kinésithérapie respiratoire quotidienne et antibiothérapies itératives",
+      "Extraits pancréatiques et supplémentation nutritionnelle",
+      "Modulateurs de CFTR (elexacaftor/tézacaftor/ivacaftor) selon le génotype",
+      "Greffe pulmonaire dans les formes évoluées"
+    ],
+    "conseilGenetique": {
+      "risqueRecurrence": "25 % à chaque grossesse pour un couple de porteurs ; dépistage des deux parents indispensable avant conseil.",
+      "diagnosticPrenatal": "Possible par biopsie de trophoblaste (11-12 SA) ou amniocentèse si les variants familiaux sont identifiés.",
+      "depistageFamilial": "Recherche de porteurs chez les apparentés ; dépistage du conjoint (panel des variants fréquents puis séquençage si négatif) ; les hommes infertiles par ACBD doivent bénéficier d'une analyse CFTR."
+    },
+    "groupes": [],
+    "tags": ["Respiratoire", "Digestif", "Dépistage néonatal", "Endocrinien"],
+    "references": [
+      { "label": "OMIM 219700", "url": "https://omim.org/entry/219700" },
+      { "label": "Orphanet ORPHA586", "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=586" },
+      { "label": "GeneReviews — CFTR Disorders", "url": "https://www.ncbi.nlm.nih.gov/books/NBK1250/" }
+    ],
+    "aRetenir": "Hétérogénéité allélique majeure : génotype/association aux modulateurs de CFTR, et formes paucisymptomatiques (ACBD isolée) chez l'adulte."
+  },
+  {
+    "id": "drepanocytose",
+    "nom": "Drépanocytose",
+    "synonymes": ["Anémie falciforme", "Sickle cell disease"],
+    "omim": "603903",
+    "orpha": "ORPHA232",
+    "resume": "Hémoglobinopathie autosomique récessive due à la mutation HbS (HBB p.Glu6Val), polymérisation de l'HbS et falciformation.",
+    "transmission": "AR",
+    "prevalence": "Maladie monogénique la plus fréquente en France (≈ 1 / 2 400 naissances ; jusqu'à 1 / 150 dans certaines populations d'Afrique subsaharienne)",
+    "ageApparition": "Après 4-6 mois (chute de l'Hb fœtale)",
+    "genes": [
+      {
+        "symbol": "HBB",
+        "nom": "Hémoglobine bêta",
+        "locus": "11p15.4",
+        "role": "Chaîne bêta de l'hémoglobine adulte",
+        "mecanisme": "Mutation faux-sens p.Glu6Val (c.20A>T) : HbS, polymérisation en désoxygénation"
+      }
+    ],
+    "mecanisme": "Polymérisation de la désoxy-HbS → falciformation des hématies → hémolyse chronique et vaso-occlusion (anémie hémolytique, crises douloureuses, organes cibles).",
+    "penetrance": "Complète pour le trait biologique, expressivité clinique variable (cofacteurs : HbF, co-héritage alpha-thalassémie)",
+    "anticipation": null,
+    "signesCles": [
+      "Anémie hémolytique chronique, ictère, calc biliaire",
+      "Crises vaso-occlusives douloureuses (os, rate, poumon)",
+      "Infarctus splénique et asplénie fonctionnelle (infections à pneumocoque)",
+      "Syndrome thoracique aigu, AVC",
+      "Ulcères de jambe, ostéonécrose de hanche"
+    ],
+    "hpo": [
+      { "id": "HP:0001903", "label": "Anémie" },
+      { "id": "HP:0001638", "label": "Cardiomyopathie" }
+    ],
+    "diagnostic": "Électrophorèse de l'hémoglobine / HPLC (phénotypage) ; confirmation moléculaire de la mutation HBB c.20A>T. Dépistage néonatal systématique et ciblé en France.",
+    "tests": [
+      { "nom": "HPLC / électrophorèse Hb", "detail": "Quantifie HbA, HbS, HbF ; distingue AS (porteur), SS, SC, S-bêta-thal" },
+      { "nom": "Génétique HBB", "detail": "Confirme le variant et détecte les co-héritages (alpha-thal, autre variant HBB) avant conseil" }
+    ],
+    "diagnosticsDifferentiels": [],
+    "priseEnCharge": [
+      "Pénicilline prophylactique et vaccination (pneumocoque, méningocoque) jusqu'à l'asplénie",
+      "Hydroxyurée (augmente l'HbF)",
+      "Programmes transfusionnels, échanges transfusionnels pour l'AVC",
+      "Allogreffe de cellules souches hématopoïétiques ; thérapie génique (exagamglogène autotemcel) récente"
+    ],
+    "conseilGenetique": {
+      "risqueRecurrence": "25 % si les deux parents sont porteurs AS ; formes composées hétérozygotes (SC, S-bêta-thal) à considérer selon les variants des deux parents.",
+      "diagnosticPrenatal": "Biopsie de trophoblaste avec analyse HBB si les variants parentaux sont connus.",
+      "depistageFamilial": "Phénotypage Hb des parents et apparentés ; dépistage du conjoint systématique dans les populations à risque (guidelines HAS)."
+    },
+    "groupes": ["Hémoglobinopathies"],
+    "tags": ["Hématologique", "Dépistage néonatal"],
+    "references": [
+      { "label": "OMIM 603903", "url": "https://omim.org/entry/603903" },
+      { "label": "Orphanet ORPHA232", "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=232" },
+      { "label": "GeneReviews — Sickle Cell Disease", "url": "https://www.ncbi.nlm.nih.gov/books/NBK1377/" }
+    ],
+    "aRetenir": "Interagir sur le phénotypage Hb avant tout conseil : le même variant HbS donne SS, SC ou S-bêta-thal selon ce que porte l'autre parent."
+  },
+  {
+    "id": "neurofibromatose-1",
+    "nom": "Neurofibromatose de type 1",
+    "synonymes": ["Maladie de Recklinghausen", "NF1"],
+    "omim": "162200",
+    "orpha": "ORPHA636",
+    "resume": "Tumorisation bénigne et maligne variable (neurofibromes) par perte de fonction de NF1, gène suppresseur de tumeur en 17q11.2.",
+    "transmission": "AD",
+    "prevalence": "≈ 1 / 3 000 naissances",
+    "ageApparition": "Enfance (taches café au lait dès la naissance, nodules de Lisch vers 5-10 ans)",
+    "genes": [
+      {
+        "symbol": "NF1",
+        "nom": "Neurofibromine 1",
+        "locus": "17q11.2",
+        "role": "GAP de RAS, suppresseur de tumeur",
+        "mecanisme": "Perte de fonction (haplo-insuffisance) ; mutations de novo dans ≈ 50 % des cas"
+      }
+    ],
+    "mecanisme": "Perte d'activité GAP → activation constitutive de RAS → prolifération cellulaire ; second coup pour les tumeurs (règle des deux coups).",
+    "penetrance": "Complète à l'âge adulte",
+    "anticipation": null,
+    "signesCles": [
+      "Taches café au lait (> 6, > 5 mm chez l'enfant)",
+      "Éphélides axillaires ou inguinales (signe de Crowe)",
+      "Nodules de Lisch (hamartomes iriens)",
+      "Neurofibromes cutanés et plexiformes ; risque de leucémie myélomonocytaire juvénile et de tumeur maligne des gaines",
+      "Troubles d'apprentissage, TDAH, scoliose, dysplasie de l'os sphénoïde"
+    ],
+    "hpo": [
+      { "id": "HP:0001263", "label": "Retard global du développement" },
+      { "id": "HP:0001250", "label": "Crises épileptiques" },
+      { "id": "HP:0002650", "label": "Scoliose" }
+    ],
+    "diagnostic": "Critères cliniques NIH (2 critères sur 7) ; analyse moléculaire NF1 (séquençage + CNV) chez les présentations atypiques ou pour la confirmation précoce.",
+    "tests": [
+      { "nom": "Critères NIH", "detail": "Diagnostic clinique chez l'adulte typique" },
+      { "nom": "Séquençage NF1 + CNV", "detail": "Sensibilité > 95 % avec méthodes combinées ; indispensable avant 5 ans si doute, et pour l'étude familiale" }
+    ],
+    "diagnosticsDifferentiels": [],
+    "priseEnCharge": [
+      "Surveillance cutanée, neurologique, ophtalmologique annuelle (enfance)",
+      "IRM de dépistage des neurofibromes plexiformes et des gliomes des voies optiques",
+      "Sélénilib (MEK inhibiteur) pour les neurofibromes plexiformes inopérables",
+      "Suivi psychométrique et scolaire"
+    ],
+    "conseilGenetique": {
+      "risqueRecurrence": "50 % si un parent est atteint ; ≈ 1 % si les parents sont cliniquement sains (mosaïcisme germinatif d'un parent).",
+      "diagnosticPrenatal": "Possible par biopsie de trophoblaste si la mutation familiale est identifiée.",
+      "depistageFamilial": "Recherche de la mutation familiale chez les apparentés ; examen clinique des parents (recherche de signes frustes du fait de la pénétrance progressive)."
+    },
+    "groupes": ["RASopathies"],
+    "tags": ["Cutané", "Neurologique", "Tumoral", "Ostéo-articulaire"],
+    "references": [
+      { "label": "OMIM 162200", "url": "https://omim.org/entry/162200" },
+      { "label": "Orphanet ORPHA636", "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=636" },
+      { "label": "GeneReviews — Neurofibromatosis 1", "url": "https://www.ncbi.nlm.nih.gov/books/NBK1572/" }
+    ],
+    "aRetenir": "≈ 50 % de mutations de novo : absence d'antécédent familial n'élimine pas le diagnostic, et l'examen des parents reste systématique."
+  },
+  {
+    "id": "syndrome-de-marfan",
+    "nom": "Syndrome de Marfan",
+    "synonymes": ["MFS"],
+    "omim": "154700",
+    "orpha": "ORPHA284963",
+    "resume": "Connectivopathie autosomique dominante (FBN1) à expression multi-systémique, risque vital aortique.",
+    "transmission": "AD",
+    "prevalence": "≈ 1 / 5 000 naissances",
+    "ageApparition": "Variable ; diagnostic souvent à l'adolescence ou l'âge adulte jeune",
+    "genes": [
+      {
+        "symbol": "FBN1",
+        "nom": "Fibrilline 1",
+        "locus": "15q21.1",
+        "role": "Composant des microfibrilles du tissu conjonctif",
+        "mecanisme": "Majoritairement perte de fonction avec haplo-insuffisance ; certaines mutations faux-sens (domaine TB) donnent des formes neonatales sévères"
+      }
+    ],
+    "mecanisme": "Défaut de microfibrilles → fragilité élastique du tissu conjonctif ; dilatation anévrysmale de l'aorte ascendante, ectopie du cristallin, hyperlaxité articulaire.",
+    "penetrance": "Complète à l'âge adulte, expressivité variable",
+    "anticipation": null,
+    "signesCles": [
+      "Morphotype marfanoïde : grande taille, arachnodactylie, scoliose, pectus excavatum/carinatum",
+      "Ectopie du cristallin (superotemporale), myopie, décollement de rétine",
+      "Dilatation de l'aorte ascendante, prolapsus mitral",
+      "Pneumothorax, déhiscence durale lombaire"
+    ],
+    "hpo": [
+      { "id": "HP:0002650", "label": "Scoliose" },
+      { "id": "HP:0001638", "label": "Cardiomyopathie" }
+    ],
+    "diagnostic": "Score de Ghent révisé (2010) : dilatation aortique + ectopie du cristallin ou mutation FBN1 ; imagerie cardiaque systématique.",
+    "tests": [
+      { "nom": "Score de Ghent révisé", "detail": "Combine signes cardiaques, oculaires, squelettiques, cutanés et pulmonaires" },
+      { "nom": "Séquençage FBN1 + CNV", "detail": "Confirme le diagnostic, clé pour les formes incomplètes et l'étude familiale" }
+    ],
+    "diagnosticsDifferentiels": [],
+    "priseEnCharge": [
+      "Bêtabloquants ou losartan (réduction du stress aortique)",
+      "Échographie aortique annuelle ; chirurgie (Bentall, valve-sparing) au-delà de 50 mm",
+      "Évitement des sports de contact et des sports d'intensité",
+      "Suivi ophtalmologique annuel"
+    ],
+    "conseilGenetique": {
+      "risqueRecurrence": "50 % si un parent est atteint ; ≈ 25 % des cas sont de novo.",
+      "diagnosticPrenatal": "Test moléculaire sur biopsie de trophoblaste si la mutation familiale est connue.",
+      "depistageFamilial": "Test prédictif des apparentés du premier degré ; imagerie aortique en l'attente du résultat moléculaire."
+    },
+    "groupes": [],
+    "tags": ["Cardiovasculaire", "Ostéo-articulaire", "Ophtalmologique", "Connectivopathie"],
+    "references": [
+      { "label": "OMIM 154700", "url": "https://omim.org/entry/154700" },
+      { "label": "Orphanet ORPHA284963", "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=284963" },
+      { "label": "GeneReviews — Marfan Syndrome", "url": "https://www.ncbi.nlm.nih.gov/books/NBK1335/" }
+    ],
+    "aRetenir": "L'enjeu du conseil génétique n'est pas la gravité immédiate mais le dépistage précoce de l'aorte : imagerie des apparentés en l'absence de mutation identifiée."
+  },
+  {
+    "id": "maladie-de-huntington",
+    "nom": "Maladie de Huntington",
+    "synonymes": ["Chorée de Huntington"],
+    "omim": "143100",
+    "orpha": "ORPHA390",
+    "resume": "Atteinte neurodégénérative autosomique dominante par expansion CAG dans HTT, avec anticipation et létalité tardive.",
+    "transmission": "AD",
+    "prevalence": "≈ 1 / 10 000 à 1 / 20 000 en Europe",
+    "ageApparition": "30-50 ans (formes juvéniles < 20 ans si grandes expansions)",
+    "genes": [
+      {
+        "symbol": "HTT",
+        "nom": "Huntingtine",
+        "locus": "4p16.3",
+        "role": "Protéine de fonction pléiotrope (transport, transcription)",
+        "mecanisme": "Expansion CAG du premier exon → gain de fonction toxique de la huntingtine polyglutamine"
+      }
+    ],
+    "mecanisme": "Gain de fonction toxique (agrégats polyQ) → dégénérescence striatale (noyau caudé, putamen) ; ≥ 40 répétitions = pathogène, 27-35 = allèle intermédiaire instable.",
+    "penetrance": "Complète au-delà de 40 répétitions ; réduite pour 36-39",
+    "anticipation": "Instabilité méiotique paternelle : amplification à la transmission paternelle, formes juvéniles souvent paternelles",
+    "signesCles": [
+      "Troubles moteurs : chorée, dystonie, troubles de la marche, dysarthrie",
+      "Troubles psychiatriques précoces : dépression, irritabilité, troubles obsessionnels",
+      "Déclin cognitif progressif et démence",
+      "Perte de poids et cachexie au stade avancé"
+    ],
+    "hpo": [
+      { "id": "HP:0001250", "label": "Crises épileptiques" },
+      { "id": "HP:0001249", "label": "Déficience intellectuelle" }
+    ],
+    "diagnostic": "Test génétique moléculaire : mesure du nombre de répétitions CAG ; IRM (atrophie des noyaux caudés) d'appoint. Consultation de conseil génétique pré-test obligatoire (test prédictif encadré).",
+    "tests": [
+      { "nom": "Génétique HTT (PCR + résonance d'échelle)", "detail": "Compte des répétitions CAG ; distingue allèle normal, intermédiaire, réduit de pénétrance, pathogène" },
+      { "nom": "Test prédictif", "detail": "Encadré par la loi de bioéthique : entretiens pré-test, délai de réflexion, accompagnement psychologique" }
+    ],
+    "diagnosticsDifferentiels": ["dystrophie-myotonique-1"],
+    "priseEnCharge": [
+      "Tétrabénazine ou deutétrabénazine pour la chorée",
+      "Suivi psychiatrique et cognitif, kinésithérapie, orthophonie",
+      "Prise en charge nutritionnelle et palliative au stade avancé"
+    ],
+    "conseilGenetique": {
+      "risqueRecurrence": "50 % à chaque enfant si un parent porte l'allèle pathogène ; importance de l'allèle intermédiaire (27-35 CAG) chez un parent sain.",
+      "diagnosticPrenatal": "Test moléculaire sur biopsie de trophoblaste ou amniocentèse ; DPI possible pour les couples concernés.",
+      "depistageFamilial": "Test prédictif des apparentés à risque, jamais chez un mineur asymptomatique ; obligation de confidentialité absolue vis-à-vis de la famille."
+    },
+    "groupes": ["Expansion de répétitions", "PolyQ"],
+    "tags": ["Neurologique", "Anticipation", "Psychiatrique", "Test prédictif"],
+    "references": [
+      { "label": "OMIM 143100", "url": "https://omim.org/entry/143100" },
+      { "label": "Orphanet ORPHA390", "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=390" },
+      { "label": "GeneReviews — Huntington Disease", "url": "https://www.ncbi.nlm.nih.gov/books/NBK1305/" }
+    ],
+    "aRetenir": "Le conseil génétique en Huntington est un modèle : test prédictif encadré par la loi, anticipation paternelle, allèles intermédiaires à ne pas ignorer."
+  },
+  {
+    "id": "dystrophie-myotonique-1",
+    "nom": "Dystrophie myotonique de type 1",
+    "synonymes": ["Maladie de Steinert", "DM1"],
+    "omim": "160900",
+    "orpha": "ORPHA273",
+    "resume": "Dystrophie musculaire autosomique dominante par expansion CTG dans DMPK, multisystémique avec anticipation et défaillance respiratoire.",
+    "transmission": "AD",
+    "prevalence": "≈ 1 / 8 000 en Europe (plus fréquente au Québec et en Afrique centrale)",
+    "ageApparition": "Variable : congénital, infantile/juvénile, adulte classique ou pauci-symptomatique après 50 ans",
+    "genes": [
+      {
+        "symbol": "DMPK",
+        "nom": "Protéine kinase de la dystrophie myotonique",
+        "locus": "19q13.32",
+        "role": "Sérine/thréonine kinase de la membrane",
+        "mecanisme": "Expansion CTG en 3' UTR (> 50 répétitions) → accumulation nucléaire d'ARN → dérégulation de l'épissage (gain de fonction ARN toxique)"
+      }
+    ],
+    "mecanisme": "Séquestration de la MBNL par l'ARN expandu → défauts d'épissage multiples (récepteur à l'insuline, canal chlore CLCN1, canal calcium) → myotonie, intolérance glucidique, faiblesse musculaire.",
+    "penetrance": "Complète, expressivité fortement corrélée à la taille de l'expansion",
+    "anticipation": "Expansion à la transmission maternelle ; forme congénitale (masse CTG > 1 000) transmise par la mère",
+    "signesCles": [
+      "Myotonie (retard de relaxation musculaire), faiblesse distale des membres et visage",
+      "Cataracte sous-capsulaire postérieure précoce",
+      "Atteinte cardiaque : troubles de conduction, arythmies, mort subite",
+      "Insuffisance respiratoire (hypoventilation nocturne), syndrome d'apnées du sommeil",
+      "Calvitie frontale, atteinte endocrinienne (diabète, hypogonadisme), troubles cognitifs apathiques"
+    ],
+    "hpo": [
+      { "id": "HP:0001252", "label": "Hypotonie" },
+      { "id": "HP:0001638", "label": "Cardiomyopathie" }
+    ],
+    "diagnostic": "Électromyogramme (décharges myotoniques) + test moléculaire DMPK (PCR et Southern blot pour les grandes expansions).",
+    "tests": [
+      { "nom": "Génétique DMPK", "detail": "PCR pour les petites expansions, Southern blot ou résonance d'échelle pour les grandes (congénitales)" },
+      { "nom": "EMG", "detail": "Décharges myotoniques caractéristiques" }
+    ],
+    "diagnosticsDifferentiels": ["duchenne", "maladie-de-huntington"],
+    "priseEnCharge": [
+      "Holter ECG annuel et pose de pacemaker/DAI si conduction altérée",
+      "Spirométrie, ventilation non invasive nocturne, vaccination antigrippale/pneumococcique",
+      "Suivi ophtalmologique, endocrinien et gynécologique (grossesses à risque)",
+      "Kinésithérapie, orthèses, réhabilitation respiratoire"
+    ],
+    "conseilGenetique": {
+      "risqueRecurrence": "50 % à chaque enfant si un parent est porteur ; l'anticipation maternelle impose d'identifier les femmes porteuses avant toute grossesse.",
+      "diagnosticPrenatal": "Test moléculaire sur biopsie de trophoblaste avec mesure de la taille de l'expansion (faire préciser au couple la gravité attendue).",
+      "depistageFamilial": "Test prédictif des apparentés ; recherche systématique chez toute femme de la famille désirant une grossesse (risque de forme congénitale)."
+    },
+    "groupes": ["Expansion de répétitions"],
+    "tags": ["Neurologique", "Musculaire", "Cardiovasculaire", "Anticipation", "Respiratoire"],
+    "references": [
+      { "label": "OMIM 160900", "url": "https://omim.org/entry/160900" },
+      { "label": "Orphanet ORPHA273", "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=273" },
+      { "label": "GeneReviews — Myotonic Dystrophy Type 1", "url": "https://www.ncbi.nlm.nih.gov/books/NBK1466/" }
+    ],
+    "aRetenir": "Trois points d'examen clinique obligatoires chez un patient Steinert : Holter ECG (mort subite), spirométrie, cataracte ; et l'anticipation congénitale se transmet par la mère."
+  },
+  {
+    "id": "x-fragile",
+    "nom": "Syndrome de l'X fragile",
+    "synonymes": ["Syndrome de Martin-Bell", "FMR1-related disorders"],
+    "omim": "300624",
+    "orpha": "ORPHA908",
+    "resume": "Première cause héréditaire de déficience intellectuelle, par expansion CGG silencieuse de FMR1 (méthylation).",
+    "transmission": "XLD",
+    "prevalence": "≈ 1 / 4 000 hommes et 1 / 6 000-8 000 femmes (porteur complet) ; 1 / 130 femmes pour le prémutation",
+    "ageApparition": "Petite enfance (retard de langage, retard du développement)",
+    "genes": [
+      {
+        "symbol": "FMR1",
+        "nom": "Fragile X Messenger Ribonucleoprotein 1",
+        "locus": "Xq27.3",
+        "role": "Protéine de liaison à l'ARN (synaptogénèse)",
+        "mecanisme": "Expansion CGG > 200 (allèle complet) → méthylation du promoteur → silencing de FMR1 (perte de fonction)"
+      }
+    ],
+    "mecanisme": "Allèle complet (> 200 CGG) : méthylation et absence de protéine FMRP. Prémutation (55-200 CGG) : expression FMR1 augmentée, risque de syndrome du X fragile associé aux tremblements/ataxie (FXTAS) et d'insuffisance ovarienne (FXPOI).",
+    "penetrance": "Complète chez l'homme porteur complet ; ≈ 50 % d'expression chez la femme (inactivation du X)",
+    "anticipation": "Expansion CGG à la transmission maternelle ; risque d'expansion en allèle complet augmente avec la taille de la prémutation",
+    "signesCles": [
+      "Déficience intellectuelle (hommes) ou troubles d'apprentissage (femmes)",
+      "Retard de langage, trouble du spectre de l'autisme, TDAH",
+      "Morphotype : visage allongé, grands pavillons, macro-orchidie post-pubertaire",
+      "Anxiété sociale, comportements répétitifs"
+    ],
+    "hpo": [
+      { "id": "HP:0001249", "label": "Déficience intellectuelle" },
+      { "id": "HP:0000717", "label": "Autisme" },
+      { "id": "HP:0001263", "label": "Retard global du développement" }
+    ],
+    "diagnostic": "PCR FMR1 (taille des répétitions CGG et statut de méthylation) ; Southern blot pour les allèles complets méthylés. À demander devant tout trouble neurodéveloppemental inexpliqué.",
+    "tests": [
+      { "nom": "PCR FMR1", "detail": "Distingue allèle normal, intermédiaire (45-54), prémutation (55-200), allèle complet (> 200)" },
+      { "nom": "Southern blot / méthylation", "detail": "Nécessaire pour les allèles complets et les mosaïques de méthylation" }
+    ],
+    "diagnosticsDifferentiels": ["syndrome-de-rett", "duchenne"],
+    "priseEnCharge": [
+      "Prise en charge neurodéveloppementale (orthophonie, psychomotricité, structuration)",
+      "Suivi pédopsychiatrique (TDAH, anxiété, autisme)",
+      "Chez la prémutation : dépistage FXTAS (tremblement, ataxie) et FXPOI (fertilité, ménopause)"
+    ],
+    "conseilGenetique": {
+      "risqueRecurrence": "Risque d'expansion en allèle complet proportionnel à la taille de la prémutation maternelle (presque 100 % au-delà de 100 CGG) ; les hommes prémutés transmettent une prémutation stable à leurs filles.",
+      "diagnosticPrenatal": "PCR/Southern blot sur biopsie de trophoblaste ou amniocentèse ; déterminer le sexe fœtal pour interpréter le risque.",
+      "depistageFamilial": "Cascades de dépistage : toute femme avec insuffisance ovarienne précoce ou ataxie/tremblement familial doit être testée ; la prémutation est très répandue (1 / 130 femmes)."
+    },
+    "groupes": ["Expansion de répétitions"],
+    "tags": ["Neurodéveloppemental", "Anticipation", "Lié à l'X", "Endocrinien"],
+    "references": [
+      { "label": "OMIM 300624", "url": "https://omim.org/entry/300624" },
+      { "label": "Orphanet ORPHA908", "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=908" },
+      { "label": "GeneReviews — FMR1 Disorders", "url": "https://www.ncbi.nlm.nih.gov/books/NBK1384/" }
+    ],
+    "aRetenir": "Trois entités sur un même gène : allèle complet (X fragile), prémutation (FXTAS/FXPOI chez les grands-parents), allèle intermédiaire (stabilité). Toujours tester la grand-mère maternelle dans les familles X fragile."
+  },
+  {
+    "id": "syndrome-de-rett",
+    "nom": "Syndrome de Rett",
+    "synonymes": ["RTT"],
+    "omim": "312750",
+    "orpha": "ORPHA778",
+    "resume": "Trouble neurodéveloppemental lié à l'X, dominant, par mutations MECP2, atteignant quasi exclusivement les filles et majoritairement de novo.",
+    "transmission": "XLD",
+    "prevalence": "≈ 1 / 10 000 à 1 / 15 000 naissances féminines",
+    "ageApparition": "Régression entre 6 et 18 mois après un développement initial normal",
+    "genes": [
+      {
+        "symbol": "MECP2",
+        "nom": "Methyl-CpG Binding Protein 2",
+        "locus": "Xq28",
+        "role": "Protéine de liaison à l'ADN méthylé, régulation transcriptionnelle",
+        "mecanisme": "Mutations dominantes (perte de fonction) ; ≈ 99 % de novo, rarement héritées d'une mère porteuse asymptomatique ou légèrement atteinte"
+      }
+    ],
+    "mecanisme": "Défaut de régulation épigénétique neuronale (maturation synaptique) ; la létalité chez les garçons hémizygotes explique la prédominance féminine (garçons survivants : mosaïque, Klinefelter ou formes de novo très précoces).",
+    "penetrance": "Complète chez les filles ; expressivité variable chez les femmes porteuses",
+    "anticipation": null,
+    "signesCles": [
+      "Régression psychomotrice après 6-18 mois de développement normal",
+      "Perte de la parole acquise et de la préhension volontaire",
+      "Stéréotypies manuelles typiques (mouvements de lavage, d'apprêtement)",
+      "Apraxie de la marche, épilepsie, respiration anormale (apnées, hyperventilation)",
+      "Microcéphalie acquise, scoliose"
+    ],
+    "hpo": [
+      { "id": "HP:0001250", "label": "Crises épileptiques" },
+      { "id": "HP:0001252", "label": "Hypotonie" },
+      { "id": "HP:0001263", "label": "Retard global du développement" }
+    ],
+    "diagnostic": "Critères cliniques (RettSearch 2010) + analyse moléculaire MECP2 (séquençage + recherche de délétions de l'exon 1 et des CNV).",
+    "tests": [
+      { "nom": "Séquençage MECP2 + CNV", "detail": "Sensibilité > 90 % dans les formes classiques" },
+      { "nom": "Critères RettSearch", "detail": "Critères principaux et critères d'exclusion (atteinte viscérale, atteinte neuropériphérique, antécédent de traumatisme)" }
+    ],
+    "diagnosticsDifferentiels": ["x-fragile"],
+    "priseEnCharge": [
+      "Kinésithérapie, orthophonie, prise en charge nutritionnelle (troubles de déglutition)",
+      "Traitement antiépileptique, suivi rachidien (scoliose), orthopédique",
+      "Trofinétide (approuvé récemment aux États-Unis) ; piste de thérapie génique en développement"
+    ],
+    "conseilGenetique": {
+      "risqueRecurrence": "Faible (< 1 %) en cas de mutation de novo ; tester la mère (mosaïcisme germinatif, asymptomatique) et les sœurs avant d'affirmer un risque sporadique.",
+      "diagnosticPrenatal": "Possible si la mutation familiale est identifiée (rare).",
+      "depistageFamilial": "Analyse MECP2 chez la mère et les sœurs d'une patiente ; attention aux mères porteuses peu symptomatiques (forme légère, troubles du cycle menstruel)."
+    },
+    "groupes": [],
+    "tags": ["Neurodéveloppemental", "Lié à l'X", "Épilepsie"],
+    "references": [
+      { "label": "OMIM 312750", "url": "https://omim.org/entry/312750" },
+      { "label": "Orphanet ORPHA778", "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=778" },
+      { "label": "GeneReviews — Rett Syndrome", "url": "https://www.ncbi.nlm.nih.gov/books/NBK1497/" }
+    ],
+    "aRetenir": "Période de développement normal suivie de régression + stéréotypies manuelles = évoquer Rett ; toujours tester la mère même en l'absence d'antécédent."
+  },
+  {
+    "id": "duchenne",
+    "nom": "Dystrophie musculaire de Duchenne",
+    "synonymes": ["DMD", "Dystrophie musculaire progressive"],
+    "omim": "310200",
+    "orpha": "ORPHA98896",
+    "resume": "Myopathie progressive récessive liée à l'X (DMD), déficit en dystrophine, évolution vers la perte de la marche et la défaillance cardiorrespiratoire.",
+    "transmission": "XLR",
+    "prevalence": "≈ 1 / 3 500 à 1 / 5 000 garçons nouveau-nés",
+    "ageApparition": "Petite enfance (marche acquise tardivement, chutes fréquentes avant 5 ans)",
+    "genes": [
+      {
+        "symbol": "DMD",
+        "nom": "Dystrophine",
+        "locus": "Xp21.2",
+        "role": "Protéine du cytosquelette reliant l'actine au complexe dystrophine-glycoprotéine",
+        "mecanisme": "Perte de fonction ; délétions/duplications d'exons (≈ 70 %) et mutations faux-sens/non-sens (~ 30 %) ; le plus grand gène humain (79 exons)"
+      }
+    ],
+    "mecanisme": "Absence de dystrophine → fragilité membranaire des fibres musculaires → nécrose remplacée par du tissu fibroadipeux ; atteinte myocardique (dystrophinopathie) et cérébrale (retard cognitif fréquent).",
+    "penetrance": "Complète chez l'homme ; les femmes conductrices développent une cardiomyopathie dans 10-20 % des cas",
+    "anticipation": null,
+    "signesCles": [
+      "Difficultés motrices : chutes fréquentes, signe de Gowers (redressement par escalade du corps)",
+      "Hypertrophie pseudo-hypertrophique des mollets",
+      "Perte de la marche vers 10-13 ans",
+      "Cardiomyopathie dilatée et insuffisance respiratoire restrictive",
+      "Retard de langage et troubles d'apprentissage (dystrophine cérébrale)"
+    ],
+    "hpo": [
+      { "id": "HP:0001252", "label": "Hypotonie" },
+      { "id": "HP:0001324", "label": "Faiblesse musculaire" },
+      { "id": "HP:0001638", "label": "Cardiomyopathie" }
+    ],
+    "diagnostic": "Hyper-CKémie majeure (> 10 000 UI/L) → analyse génétique DMD (délétions/duplications par MLPA puis séquençage) ; biopsie (dystrophine absente) seulement si la génétique est négative.",
+    "tests": [
+      { "nom": "MLPA DMD", "detail": "Met en évidence les délétions et duplications d'exons (≈ 70 % des cas)" },
+      { "nom": "Séquençage DMD", "detail": "Recherche des variants ponctuels, splicing et petites indels" },
+      { "nom": "Biopsie musculaire", "detail": "Immunohistochimie de la dystrophine, réservée aux cas génétiquement négatifs" }
+    ],
+    "diagnosticsDifferentiels": ["dystrophie-myotonique-1"],
+    "priseEnCharge": [
+      "Corticoïdes (défazacort/prednisone) pour prolonger la marche",
+      "Suivi cardiaque (échographie, IRM) dès le diagnostic, inhibiteurs de l'ECA/ARN",
+      "Ventilation non invasive, kinésithérapie respiratoire, assistance à la toux",
+      "Atalurène (lecture des codons stop), thérapies exon-skipping selon le type de mutation, vitamine D, chirurgie orthopédique si nécessaire ; thérapie génique (microdystrophine) en développement"
+    ],
+    "conseilGenetique": {
+      "risqueRecurrence": "50 % de garçons atteints (et 50 % de filles conductrices) si la mère est conductrice ; environ 2/3 des conductrices ont un antécédent familial, 1/3 sont de novo (mosaïque germinative possible).",
+      "diagnosticPrenatal": "Détermination du sexe fœtal puis test moléculaire si garçon ; DPI possible.",
+      "depistageFamilial": "Test des conductrices potentielles (sœurs, tantes maternelles) et suivi cardiaque des conductrices confirmées ; recherche de mosaïcisme germinatif dans les cas sporadiques."
+    },
+    "groupes": [],
+    "tags": ["Musculaire", "Cardiovasculaire", "Respiratoire", "Lié à l'X"],
+    "references": [
+      { "label": "OMIM 310200", "url": "https://omim.org/entry/310200" },
+      { "label": "Orphanet ORPHA98896", "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=98896" },
+      { "label": "GeneReviews — DMD", "url": "https://www.ncbi.nlm.nih.gov/books/NBK1219/" }
+    ],
+    "aRetenir": "Garçon + hyper-CKémie massive + mollets volumineux = DMD jusqu'à preuve du contraire ; le conseil génétique vaut aussi pour les femmes conductrices (cardiomyopathie dans 10-20 %)."
+  }
+]
