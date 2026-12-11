@@ -1,0 +1,95 @@
+{
+  "id": "x-fragile",
+  "nom": "Syndrome de l'X fragile",
+  "synonymes": [
+    "Syndrome de Martin-Bell",
+    "FMR1-related disorders"
+  ],
+  "omim": "300624",
+  "orpha": "ORPHA908",
+  "resume": "Première cause héréditaire de déficience intellectuelle, par expansion CGG silencieuse de FMR1 (méthylation).",
+  "transmission": "XLD",
+  "prevalence": "≈ 1 / 4 000 hommes et 1 / 6 000-8 000 femmes (porteur complet) ; 1 / 130 femmes pour le prémutation",
+  "ageApparition": "Petite enfance (retard de langage, retard du développement)",
+  "genes": [
+    {
+      "symbol": "FMR1",
+      "nom": "Fragile X Messenger Ribonucleoprotein 1",
+      "locus": "Xq27.3",
+      "role": "Protéine de liaison à l'ARN (synaptogénèse)",
+      "mecanisme": "Expansion CGG > 200 (allèle complet) → méthylation du promoteur → silencing de FMR1 (perte de fonction)"
+    }
+  ],
+  "mecanisme": "Allèle complet (> 200 CGG) : méthylation et absence de protéine FMRP. Prémutation (55-200 CGG) : expression FMR1 augmentée, risque de syndrome du X fragile associé aux tremblements/ataxie (FXTAS) et d'insuffisance ovarienne (FXPOI).",
+  "penetrance": "Complète chez l'homme porteur complet ; ≈ 50 % d'expression chez la femme (inactivation du X)",
+  "anticipation": "Expansion CGG à la transmission maternelle ; risque d'expansion en allèle complet augmente avec la taille de la prémutation",
+  "signesCles": [
+    "Déficience intellectuelle (hommes) ou troubles d'apprentissage (femmes)",
+    "Retard de langage, trouble du spectre de l'autisme, TDAH",
+    "Morphotype : visage allongé, grands pavillons, macro-orchidie post-pubertaire",
+    "Anxiété sociale, comportements répétitifs"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001249",
+      "label": "Déficience intellectuelle"
+    },
+    {
+      "id": "HP:0000717",
+      "label": "Autisme"
+    },
+    {
+      "id": "HP:0001263",
+      "label": "Retard global du développement"
+    }
+  ],
+  "diagnostic": "PCR FMR1 (taille des répétitions CGG et statut de méthylation) ; Southern blot pour les allèles complets méthylés. À demander devant tout trouble neurodéveloppemental inexpliqué.",
+  "tests": [
+    {
+      "nom": "PCR FMR1",
+      "detail": "Distingue allèle normal, intermédiaire (45-54), prémutation (55-200), allèle complet (> 200)"
+    },
+    {
+      "nom": "Southern blot / méthylation",
+      "detail": "Nécessaire pour les allèles complets et les mosaïques de méthylation"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "syndrome-de-rett",
+    "duchenne"
+  ],
+  "priseEnCharge": [
+    "Prise en charge neurodéveloppementale (orthophonie, psychomotricité, structuration)",
+    "Suivi pédopsychiatrique (TDAH, anxiété, autisme)",
+    "Chez la prémutation : dépistage FXTAS (tremblement, ataxie) et FXPOI (fertilité, ménopause)"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "Risque d'expansion en allèle complet proportionnel à la taille de la prémutation maternelle (presque 100 % au-delà de 100 CGG) ; les hommes prémutés transmettent une prémutation stable à leurs filles.",
+    "diagnosticPrenatal": "PCR/Southern blot sur biopsie de trophoblaste ou amniocentèse ; déterminer le sexe fœtal pour interpréter le risque.",
+    "depistageFamilial": "Cascades de dépistage : toute femme avec insuffisance ovarienne précoce ou ataxie/tremblement familial doit être testée ; la prémutation est très répandue (1 / 130 femmes)."
+  },
+  "groupes": [
+    "Expansion de répétitions"
+  ],
+  "tags": [
+    "Neurodéveloppemental",
+    "Anticipation",
+    "Lié à l'X",
+    "Endocrinien"
+  ],
+  "references": [
+    {
+      "label": "OMIM 300624",
+      "url": "https://omim.org/entry/300624"
+    },
+    {
+      "label": "Orphanet ORPHA908",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=908"
+    },
+    {
+      "label": "GeneReviews — FMR1 Disorders",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1384/"
+    }
+  ],
+  "aRetenir": "Trois entités sur un même gène : allèle complet (X fragile), prémutation (FXTAS/FXPOI chez les grands-parents), allèle intermédiaire (stabilité). Toujours tester la grand-mère maternelle dans les familles X fragile."
+}

@@ -1,0 +1,44 @@
+{
+  "id": "ma-nouvelle-pathologie",
+  "nom": "Ma nouvelle pathologie",
+  "synonymes": [],
+  "omim": "",
+  "orpha": "",
+  "resume": "Une phrase qui résume la maladie : ce qu'il faut retenir en 10 secondes.",
+  "transmission": "AD",
+  "prevalence": "",
+  "ageApparition": "",
+  "genes": [
+    {
+      "symbol": "GENE",
+      "nom": "Nom complet de la protéine",
+      "locus": "Xp22.1",
+      "role": "Rôle de la protéine",
+      "mecanisme": "Perte de fonction / gain de fonction / etc."
+    }
+  ],
+  "mecanisme": "Mécanisme moléculaire global de la maladie.",
+  "penetrance": "",
+  "anticipation": null,
+  "signesCles": ["Signe clinique majeur 1", "Signe clinique majeur 2"],
+  "hpo": [
+    { "id": "HP:0001252", "label": "Hypotonie" }
+  ],
+  "diagnostic": "Comment le diagnostic est posé en pratique.",
+  "tests": [
+    { "nom": "Test", "detail": "Ce que ce test apporte" }
+  ],
+  "diagnosticsDifferentiels": [],
+  "priseEnCharge": ["Prise en charge 1", "Prise en charge 2"],
+  "conseilGenetique": {
+    "risqueRecurrence": "Risque pour la fratrie / les enfants du patient.",
+    "diagnosticPrenatal": "DPN / DPI possibles et conditions.",
+    "depistageFamilial": "Qui tester dans la famille, quand et comment."
+  },
+  "groupes": [],
+  "tags": [],
+  "references": [
+    { "label": "GeneReviews", "url": "https://www.ncbi.nlm.nih.gov/books/" }
+  ],
+  "aRetenir": "Le piège d'examen ou la phrase qui résume tout."
+}

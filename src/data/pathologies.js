@@ -1,8 +1,13 @@
-import raw from "./pathologies.json";
+const fiches = import.meta.glob(
+  ["./fiches/*.json", "!./fiches/_*.json"],
+  { eager: true }
+);
 
-export const pathologies = raw;
+export const pathologies = Object.entries(fiches)
+  .map(([, module]) => module.default)
+  .sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
 
-export const byId = Object.fromEntries(raw.map((p) => [p.id, p]));
+export const byId = Object.fromEntries(pathologies.map((p) => [p.id, p]));
 
 export const TRANSMISSIONS = {
   AD: {
@@ -10,36 +15,48 @@ export const TRANSMISSIONS = {
     short: "AD",
     color: "#e11d48",
     badge: "bg-rose-50 text-rose-700 ring-rose-200",
+    definition:
+      "Un seul parent atteint suffit : chaque enfant a 50 % de risque d'être atteint, filles et garçons confondus.",
   },
   AR: {
     label: "Autosomique récessive",
     short: "AR",
     color: "#2563eb",
     badge: "bg-blue-50 text-blue-700 ring-blue-200",
+    definition:
+      "Les deux parents sont porteurs sains : chaque enfant a 25 % de risque d'être atteint. Fréquent en cas de consanguinité.",
   },
   XLR: {
     label: "Récessive liée à l'X",
     short: "XLR",
     color: "#7c3aed",
     badge: "bg-violet-50 text-violet-700 ring-violet-200",
+    definition:
+      "Transmise par des mères conductrices : touche surtout les garçons ; 50 % de garçons atteints et 50 % de filles conductrices par grossesse.",
   },
   XLD: {
     label: "Dominante liée à l'X",
     short: "XLD",
     color: "#ea580c",
     badge: "bg-orange-50 text-orange-700 ring-orange-200",
+    definition:
+      "Une copie mutée suffit : atteint filles et garçons ; les hommes porteurs sont souvent plus sévèrement atteints.",
   },
   CHROM: {
     label: "Anomalie chromosomique",
     short: "Chromosomique",
     color: "#0f766e",
     badge: "bg-teal-50 text-teal-700 ring-teal-200",
+    definition:
+      "Absence, excès ou remaniement d'un chromosome entier (trisomie, délétion, translocation…) — visible au caryotype.",
   },
   MITO: {
     label: "Mitochondriale",
     short: "Mito",
     color: "#65a30d",
     badge: "bg-lime-50 text-lime-700 ring-lime-200",
+    definition:
+      "Transmission par la mère uniquement (ADN mitochondrial maternel), expressivité très variable selon la répartition des mitochondries mutées.",
   },
 };
 
@@ -94,7 +111,7 @@ function searchableText(p) {
   );
 }
 
-const searchIndex = new Map(raw.map((p) => [p.id, searchableText(p)]));
+const searchIndex = new Map(pathologies.map((p) => [p.id, searchableText(p)]));
 
 export function searchPathologies(list, query) {
   const q = normalize(query.trim());
@@ -184,4 +201,10 @@ export function relatedPathologies(p) {
   });
 
   return related;
+}
+
+export function slugify(name) {
+  return normalize(name)
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
 }

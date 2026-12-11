@@ -2,11 +2,14 @@ import { useState } from "react";
 import PathologyList from "./components/PathologyList.jsx";
 import PathologyDetail from "./components/PathologyDetail.jsx";
 import GraphView from "./components/GraphView.jsx";
+import Glossary from "./components/Glossary.jsx";
+import FicheBuilder from "./components/FicheBuilder.jsx";
 
-function Header({ view, setView }) {
+function Header({ view, setView, onNewFiche }) {
   const tabs = [
     { id: "list", label: "Fiches", icon: "🗂️" },
     { id: "graph", label: "Graphe des liens", icon: "🕸️" },
+    { id: "glossary", label: "Glossaire", icon: "📖" },
   ];
   return (
     <header className="no-print sticky top-0 z-40 border-b border-slate-200 bg-white/90 backdrop-blur">
@@ -26,23 +29,35 @@ function Header({ view, setView }) {
             </p>
           </div>
         </button>
-        <nav className="flex gap-1 rounded-lg bg-slate-100 p-1">
-          {tabs.map((tab) => (
-            <button
-              key={tab.id}
-              type="button"
-              onClick={() => setView({ name: tab.id })}
-              className={`rounded-md px-3 py-1.5 text-sm font-medium transition ${
-                view.name === tab.id
-                  ? "bg-white text-indigo-700 shadow-sm"
-                  : "text-slate-500 hover:text-slate-700"
-              }`}
-            >
-              <span className="mr-1">{tab.icon}</span>
-              {tab.label}
-            </button>
-          ))}
-        </nav>
+        <div className="flex items-center gap-2">
+          <nav className="flex gap-1 rounded-lg bg-slate-100 p-1">
+            {tabs.map((tab) => (
+              <button
+                key={tab.id}
+                type="button"
+                onClick={() => setView({ name: tab.id })}
+                className={`rounded-md px-3 py-1.5 text-sm font-medium transition ${
+                  view.name === tab.id
+                    ? "bg-white text-indigo-700 shadow-sm"
+                    : "text-slate-500 hover:text-slate-700"
+                }`}
+              >
+                <span className="mr-1">{tab.icon}</span>
+                <span className="hidden sm:inline">{tab.label}</span>
+                <span className="sm:hidden">{tab.label.split(" ")[0]}</span>
+              </button>
+            ))}
+          </nav>
+          <button
+            type="button"
+            onClick={onNewFiche}
+            className="rounded-lg bg-indigo-600 px-3 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-indigo-700"
+            title="Créer une nouvelle fiche"
+          >
+            <span className="sm:hidden">＋</span>
+            <span className="hidden sm:inline">＋ Fiche</span>
+          </button>
+        </div>
       </div>
     </header>
   );
@@ -50,14 +65,21 @@ function Header({ view, setView }) {
 
 export default function App({ view, setView }) {
   const [openId, setOpenId] = useState(null);
+  const [builderOpen, setBuilderOpen] = useState(false);
 
   return (
     <div className="min-h-screen">
-      <Header view={view} setView={setView} />
+      <Header
+        view={view}
+        setView={setView}
+        onNewFiche={() => setBuilderOpen(true)}
+      />
 
       <main>
         {view.name === "graph" ? (
           <GraphView onOpen={setOpenId} />
+        ) : view.name === "glossary" ? (
+          <Glossary />
         ) : (
           <PathologyList onOpen={setOpenId} />
         )}
@@ -75,6 +97,8 @@ export default function App({ view, setView }) {
           onOpen={setOpenId}
         />
       )}
+
+      {builderOpen && <FicheBuilder onClose={() => setBuilderOpen(false)} />}
     </div>
   );
 }

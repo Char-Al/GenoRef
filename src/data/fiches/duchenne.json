@@ -1,0 +1,98 @@
+{
+  "id": "duchenne",
+  "nom": "Dystrophie musculaire de Duchenne",
+  "synonymes": [
+    "DMD",
+    "Dystrophie musculaire progressive"
+  ],
+  "omim": "310200",
+  "orpha": "ORPHA98896",
+  "resume": "Myopathie progressive récessive liée à l'X (DMD), déficit en dystrophine, évolution vers la perte de la marche et la défaillance cardiorrespiratoire.",
+  "transmission": "XLR",
+  "prevalence": "≈ 1 / 3 500 à 1 / 5 000 garçons nouveau-nés",
+  "ageApparition": "Petite enfance (marche acquise tardivement, chutes fréquentes avant 5 ans)",
+  "genes": [
+    {
+      "symbol": "DMD",
+      "nom": "Dystrophine",
+      "locus": "Xp21.2",
+      "role": "Protéine du cytosquelette reliant l'actine au complexe dystrophine-glycoprotéine",
+      "mecanisme": "Perte de fonction ; délétions/duplications d'exons (≈ 70 %) et mutations faux-sens/non-sens (~ 30 %) ; le plus grand gène humain (79 exons)"
+    }
+  ],
+  "mecanisme": "Absence de dystrophine → fragilité membranaire des fibres musculaires → nécrose remplacée par du tissu fibroadipeux ; atteinte myocardique (dystrophinopathie) et cérébrale (retard cognitif fréquent).",
+  "penetrance": "Complète chez l'homme ; les femmes conductrices développent une cardiomyopathie dans 10-20 % des cas",
+  "anticipation": null,
+  "signesCles": [
+    "Difficultés motrices : chutes fréquentes, signe de Gowers (redressement par escalade du corps)",
+    "Hypertrophie pseudo-hypertrophique des mollets",
+    "Perte de la marche vers 10-13 ans",
+    "Cardiomyopathie dilatée et insuffisance respiratoire restrictive",
+    "Retard de langage et troubles d'apprentissage (dystrophine cérébrale)"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001252",
+      "label": "Hypotonie"
+    },
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    },
+    {
+      "id": "HP:0001638",
+      "label": "Cardiomyopathie"
+    }
+  ],
+  "diagnostic": "Hyper-CKémie majeure (> 10 000 UI/L) → analyse génétique DMD (délétions/duplications par MLPA puis séquençage) ; biopsie (dystrophine absente) seulement si la génétique est négative.",
+  "tests": [
+    {
+      "nom": "MLPA DMD",
+      "detail": "Met en évidence les délétions et duplications d'exons (≈ 70 % des cas)"
+    },
+    {
+      "nom": "Séquençage DMD",
+      "detail": "Recherche des variants ponctuels, splicing et petites indels"
+    },
+    {
+      "nom": "Biopsie musculaire",
+      "detail": "Immunohistochimie de la dystrophine, réservée aux cas génétiquement négatifs"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "dystrophie-myotonique-1"
+  ],
+  "priseEnCharge": [
+    "Corticoïdes (défazacort/prednisone) pour prolonger la marche",
+    "Suivi cardiaque (échographie, IRM) dès le diagnostic, inhibiteurs de l'ECA/ARN",
+    "Ventilation non invasive, kinésithérapie respiratoire, assistance à la toux",
+    "Atalurène (lecture des codons stop), thérapies exon-skipping selon le type de mutation, vitamine D, chirurgie orthopédique si nécessaire ; thérapie génique (microdystrophine) en développement"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "50 % de garçons atteints (et 50 % de filles conductrices) si la mère est conductrice ; environ 2/3 des conductrices ont un antécédent familial, 1/3 sont de novo (mosaïque germinative possible).",
+    "diagnosticPrenatal": "Détermination du sexe fœtal puis test moléculaire si garçon ; DPI possible.",
+    "depistageFamilial": "Test des conductrices potentielles (sœurs, tantes maternelles) et suivi cardiaque des conductrices confirmées ; recherche de mosaïcisme germinatif dans les cas sporadiques."
+  },
+  "groupes": [],
+  "tags": [
+    "Musculaire",
+    "Cardiovasculaire",
+    "Respiratoire",
+    "Lié à l'X"
+  ],
+  "references": [
+    {
+      "label": "OMIM 310200",
+      "url": "https://omim.org/entry/310200"
+    },
+    {
+      "label": "Orphanet ORPHA98896",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=98896"
+    },
+    {
+      "label": "GeneReviews — DMD",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1219/"
+    }
+  ],
+  "aRetenir": "Garçon + hyper-CKémie massive + mollets volumineux = DMD jusqu'à preuve du contraire ; le conseil génétique vaut aussi pour les femmes conductrices (cardiomyopathie dans 10-20 %)."
+}

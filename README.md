@@ -17,10 +17,11 @@ React 18 + Vite + Tailwind CSS 4, graphe via `d3-force`. 100 % statique, déploy
 
 ## Ajouter une fiche
 
-1. Dupliquer une entrée de `src/data/pathologies.json`.
-2. Renseigner les champs (schéma documenté par les fiches existantes) : `id`, `nom`, `synonymes`, `omim`, `orpha`, `resume`, `transmission` (`AD`, `AR`, `XLR`, `XLD`, `CHROM`, `MITO`), `genes`, `mecanisme`, `penetrance`, `anticipation`, `signesCles`, `hpo`, `diagnostic`, `tests`, `diagnosticsDifferentiels`, `priseEnCharge`, `conseilGenetique`, `groupes`, `tags`, `references`, `aRetenir`.
-3. `diagnosticsDifferentiels` référence les `id` d'autres fiches : le graphe et la section « Pathologies liées » se mettent à jour automatiquement.
-4. Vérifier avec `npm run dev` puis committer.
+**Option A — formulaire intégré** : bouton **＋ Fiche** dans l'app → remplir → télécharger le JSON → déposer dans `src/data/fiches/` sur GitHub (Add file → Upload files → commit sur `main`).
+
+**Option B — à la main** : copier [`src/data/fiches/_modele.json`](src/data/fiches/_modele.json), renommer avec l'`id`, remplir, committer. Un fichier par fiche, détecté automatiquement — le guide complet est dans [`docs/creer-une-fiche.md`](docs/creer-une-fiche.md).
+
+`diagnosticsDifferentiels` référence les `id` d'autres fiches : le graphe et la section « Pathologies liées » se mettent à jour automatiquement.
 
 ## Développement
 

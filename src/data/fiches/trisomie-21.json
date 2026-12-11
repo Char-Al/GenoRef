@@ -1,0 +1,82 @@
+{
+  "id": "trisomie-21",
+  "nom": "Trisomie 21",
+  "synonymes": [
+    "Syndrome de Down"
+  ],
+  "omim": "190685",
+  "orpha": "ORPHA870",
+  "resume": "Aneuploïdie par chromosome 21 surnuméraire, première cause de déficience intellectuelle d'origine chromosomique.",
+  "transmission": "CHROM",
+  "chromosome": "21",
+  "cytogenetique": "47,XX(OU XY),+21",
+  "prevalence": "≈ 1 / 700 naissances",
+  "ageApparition": "Congénital (prénatal)",
+  "genes": [],
+  "mecanisme": "Non-disjonction méiotique (≈ 95 %, souvent maternelle, liée à l'âge maternel) ; 3-4 % translocation robertsonienne (14;21 ou 21;21) ; 1-2 % mosaïque.",
+  "penetrance": "Complète (mosaïque variable)",
+  "anticipation": null,
+  "signesCles": [
+    "Hypotonie neonatale",
+    "Facies typique : fentes palpebrales obliques, epicanthus, langue protracente, mains brachydactyles avec pli palmaire unique",
+    "Deficience intellectuelle d'intensite variable",
+    "Cardiopathie congenitale (communication interventriculaire, canal atrioventriculaire)",
+    "Hypothyroidie, atresie duodenale, leukemie aigue megacaryoblastique (risque accru)"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001252",
+      "label": "Hypotonie"
+    },
+    {
+      "id": "HP:0001263",
+      "label": "Retard global du développement"
+    },
+    {
+      "id": "HP:0001249",
+      "label": "Déficience intellectuelle"
+    }
+  ],
+  "diagnostic": "Caryotype conventionnel en postnatal ; le caryotype distingue trisomie libre homogène, translocation et mosaïque — indispensable pour évaluer le risque de récurrence familial.",
+  "tests": [
+    {
+      "nom": "Caryotype",
+      "detail": "Confirme le diagnostic et précise le type (libre, translocation, mosaïque)"
+    },
+    {
+      "nom": "Dépistage prénatal",
+      "detail": "Marqueurs sériques maternels + clarté nucale ; ADN fœtal circulant (DPNI) ; cytogénétique rapide (FISH, QF-PCR) puis caryotype"
+    }
+  ],
+  "diagnosticsDifferentiels": [],
+  "priseEnCharge": [
+    "Échographie cardiaque et suivi cardiologique systématiques",
+    "Dépistage thyroïdien, auditif et ophtalmologique réguliers",
+    "Prise en charge pluridisciplinaire (orthophonie, psychomotricité, scolarisation inclusive)"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "Trisomie libre : risque lié à l'âge maternel (+ 0,75 %) ; translocation 14;21 : risque ≈ 10-15 % si la mère est porteuse, < 5 % si le père ; translocation 21;21 : 100 %.",
+    "diagnosticPrenatal": "DPNI, biopsie de trophoblaste ou amniocentèse avec caryotype ; caryotype parental systématique si translocation.",
+    "depistageFamilial": "Caryotype des parents en cas de translocation ; aucune recherche familiale si trisomie libre."
+  },
+  "groupes": [
+    "Aneuploïdies"
+  ],
+  "tags": [
+    "Syndromique",
+    "Cardiovasculaire",
+    "Neurodéveloppemental",
+    "Cytogénétique"
+  ],
+  "references": [
+    {
+      "label": "OMIM 190685",
+      "url": "https://omim.org/entry/190685"
+    },
+    {
+      "label": "Orphanet ORPHA870",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=870"
+    }
+  ],
+  "aRetenir": "Toujours demander un caryotype parental devant une trisomie 21 par translocation : le conseil génétique change radicalement (risque 100 % si 21;21)."
+}

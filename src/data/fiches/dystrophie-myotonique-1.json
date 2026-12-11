@@ -1,0 +1,94 @@
+{
+  "id": "dystrophie-myotonique-1",
+  "nom": "Dystrophie myotonique de type 1",
+  "synonymes": [
+    "Maladie de Steinert",
+    "DM1"
+  ],
+  "omim": "160900",
+  "orpha": "ORPHA273",
+  "resume": "Dystrophie musculaire autosomique dominante par expansion CTG dans DMPK, multisystémique avec anticipation et défaillance respiratoire.",
+  "transmission": "AD",
+  "prevalence": "≈ 1 / 8 000 en Europe (plus fréquente au Québec et en Afrique centrale)",
+  "ageApparition": "Variable : congénital, infantile/juvénile, adulte classique ou pauci-symptomatique après 50 ans",
+  "genes": [
+    {
+      "symbol": "DMPK",
+      "nom": "Protéine kinase de la dystrophie myotonique",
+      "locus": "19q13.32",
+      "role": "Sérine/thréonine kinase de la membrane",
+      "mecanisme": "Expansion CTG en 3' UTR (> 50 répétitions) → accumulation nucléaire d'ARN → dérégulation de l'épissage (gain de fonction ARN toxique)"
+    }
+  ],
+  "mecanisme": "Séquestration de la MBNL par l'ARN expandu → défauts d'épissage multiples (récepteur à l'insuline, canal chlore CLCN1, canal calcium) → myotonie, intolérance glucidique, faiblesse musculaire.",
+  "penetrance": "Complète, expressivité fortement corrélée à la taille de l'expansion",
+  "anticipation": "Expansion à la transmission maternelle ; forme congénitale (masse CTG > 1 000) transmise par la mère",
+  "signesCles": [
+    "Myotonie (retard de relaxation musculaire), faiblesse distale des membres et visage",
+    "Cataracte sous-capsulaire postérieure précoce",
+    "Atteinte cardiaque : troubles de conduction, arythmies, mort subite",
+    "Insuffisance respiratoire (hypoventilation nocturne), syndrome d'apnées du sommeil",
+    "Calvitie frontale, atteinte endocrinienne (diabète, hypogonadisme), troubles cognitifs apathiques"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001252",
+      "label": "Hypotonie"
+    },
+    {
+      "id": "HP:0001638",
+      "label": "Cardiomyopathie"
+    }
+  ],
+  "diagnostic": "Électromyogramme (décharges myotoniques) + test moléculaire DMPK (PCR et Southern blot pour les grandes expansions).",
+  "tests": [
+    {
+      "nom": "Génétique DMPK",
+      "detail": "PCR pour les petites expansions, Southern blot ou résonance d'échelle pour les grandes (congénitales)"
+    },
+    {
+      "nom": "EMG",
+      "detail": "Décharges myotoniques caractéristiques"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "duchenne",
+    "maladie-de-huntington"
+  ],
+  "priseEnCharge": [
+    "Holter ECG annuel et pose de pacemaker/DAI si conduction altérée",
+    "Spirométrie, ventilation non invasive nocturne, vaccination antigrippale/pneumococcique",
+    "Suivi ophtalmologique, endocrinien et gynécologique (grossesses à risque)",
+    "Kinésithérapie, orthèses, réhabilitation respiratoire"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "50 % à chaque enfant si un parent est porteur ; l'anticipation maternelle impose d'identifier les femmes porteuses avant toute grossesse.",
+    "diagnosticPrenatal": "Test moléculaire sur biopsie de trophoblaste avec mesure de la taille de l'expansion (faire préciser au couple la gravité attendue).",
+    "depistageFamilial": "Test prédictif des apparentés ; recherche systématique chez toute femme de la famille désirant une grossesse (risque de forme congénitale)."
+  },
+  "groupes": [
+    "Expansion de répétitions"
+  ],
+  "tags": [
+    "Neurologique",
+    "Musculaire",
+    "Cardiovasculaire",
+    "Anticipation",
+    "Respiratoire"
+  ],
+  "references": [
+    {
+      "label": "OMIM 160900",
+      "url": "https://omim.org/entry/160900"
+    },
+    {
+      "label": "Orphanet ORPHA273",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=273"
+    },
+    {
+      "label": "GeneReviews — Myotonic Dystrophy Type 1",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1466/"
+    }
+  ],
+  "aRetenir": "Trois points d'examen clinique obligatoires chez un patient Steinert : Holter ECG (mort subite), spirométrie, cataracte ; et l'anticipation congénitale se transmet par la mère."
+}

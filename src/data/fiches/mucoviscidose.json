@@ -1,0 +1,95 @@
+{
+  "id": "mucoviscidose",
+  "nom": "Mucoviscidose",
+  "synonymes": [
+    "Fibrose kystique"
+  ],
+  "omim": "219700",
+  "orpha": "ORPHA586",
+  "resume": "Maladie autosomique récessive du transport chlore (CFTR), atteinte pulmonaire et pancréatique progressive.",
+  "transmission": "AR",
+  "prevalence": "≈ 1 / 2 500 à 1 / 4 000 naissances en Europe (1/25 porteurs sains caucasiens)",
+  "ageApparition": "Petite enfance (parfois néonatal via dépistage)",
+  "genes": [
+    {
+      "symbol": "CFTR",
+      "nom": "CF Transmembrane Conductance Regulator",
+      "locus": "7q31.2",
+      "role": "Canal chlorure régulé par l'AMPc",
+      "mecanisme": "Perte de fonction ; ΔF508del (p.Phe508del) la plus fréquente, > 2 000 variants décrits"
+    }
+  ],
+  "mecanisme": "Défaut de sécrétion de chlore → mucus déshydraté et visqueux, obstruction et infection chronique des voies aériennes, insuffisance pancréatique exocrine.",
+  "penetrance": "Complète pour la maladie, expressivité variable selon les variants",
+  "anticipation": null,
+  "signesCles": [
+    "Infections pulmonaires à répétition (Pseudomonas aeruginosa, Staphylococcus aureus)",
+    "Insuffisance pancréatique exocrine : stéatorrhée, retard de croissance",
+    "Iléus méconial néonatal",
+    "Pancréatites, diabète mucoviscidosique, hépatopathie",
+    "Infertilité masculine par atrésie bilatérale des canaux déférents (formes légères isolées)"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0002090",
+      "label": "Pneumonie"
+    },
+    {
+      "id": "HP:0002019",
+      "label": "Constipation"
+    },
+    {
+      "id": "HP:0002721",
+      "label": "Immunodéficience"
+    }
+  ],
+  "diagnostic": "Test de la sueur (chlorures ≥ 60 mmol/L) + analyse moléculaire CFTR ; dépistage néonatal systématique en France (trypsinogène immunoréactif puis génétique).",
+  "tests": [
+    {
+      "nom": "Test de la sueur",
+      "detail": "Gold standard biologique, à répéter si limite"
+    },
+    {
+      "nom": "Séquençage CFTR",
+      "detail": "Panel ciblé puis séquençage complet du gène ; recherche des variantes rares et des variations de nombre de copies"
+    },
+    {
+      "nom": "Dépistage néonatal",
+      "detail": "IRT néonatale, puis génétique, puis test de la sueur"
+    }
+  ],
+  "diagnosticsDifferentiels": [],
+  "priseEnCharge": [
+    "Kinésithérapie respiratoire quotidienne et antibiothérapies itératives",
+    "Extraits pancréatiques et supplémentation nutritionnelle",
+    "Modulateurs de CFTR (elexacaftor/tézacaftor/ivacaftor) selon le génotype",
+    "Greffe pulmonaire dans les formes évoluées"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "25 % à chaque grossesse pour un couple de porteurs ; dépistage des deux parents indispensable avant conseil.",
+    "diagnosticPrenatal": "Possible par biopsie de trophoblaste (11-12 SA) ou amniocentèse si les variants familiaux sont identifiés.",
+    "depistageFamilial": "Recherche de porteurs chez les apparentés ; dépistage du conjoint (panel des variants fréquents puis séquençage si négatif) ; les hommes infertiles par ACBD doivent bénéficier d'une analyse CFTR."
+  },
+  "groupes": [],
+  "tags": [
+    "Respiratoire",
+    "Digestif",
+    "Dépistage néonatal",
+    "Endocrinien"
+  ],
+  "references": [
+    {
+      "label": "OMIM 219700",
+      "url": "https://omim.org/entry/219700"
+    },
+    {
+      "label": "Orphanet ORPHA586",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=586"
+    },
+    {
+      "label": "GeneReviews — CFTR Disorders",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1250/"
+    }
+  ],
+  "aRetenir": "Hétérogénéité allélique majeure : génotype/association aux modulateurs de CFTR, et formes paucisymptomatiques (ACBD isolée) chez l'adulte."
+}

@@ -1,0 +1,134 @@
+{
+  "Modes de transmission": [
+    {
+      "terme": "Autosomique dominante (AD)",
+      "definition": "Une seule copie mutée suffit. Un parent atteint transmet la maladie à 50 % de ses enfants, filles et garçons confondus. Risque de mutations de novo élevé dans certaines maladies (NF1, achondroplasie)."
+    },
+    {
+      "terme": "Autosomique récessive (AR)",
+      "definition": "Les deux copies du gène doivent être mutées. Les parents sont porteurs sains (hétérozygotes) : 25 % d'enfants atteints, 50 % porteurs, 25 % non porteurs à chaque grossesse. Risque majoré par la consanguinité."
+    },
+    {
+      "terme": "Récessive liée à l'X (XLR)",
+      "definition": "Gène sur le chromosome X. Les mères conductrices transmettent : 50 % de garçons atteints (hémizygotes), 50 % de filles conductrices. Pas de transmission père-fils. Ex. : Duchenne, hémophilie A."
+    },
+    {
+      "terme": "Dominante liée à l'X (XLD)",
+      "definition": "Une copie mutée suffit, sur le chromosome X. Les hommes porteurs, souvent plus sévèrement atteints, transmettent l'X muté à toutes leurs filles et à aucun de leurs fils. Ex. : X fragile, syndrome de Rett (forme létale chez beaucoup de garçons)."
+    },
+    {
+      "terme": "Mitochondriale",
+      "definition": "Transmission exclusivement maternelle via l'ADN mitochondrial (ovocyte). Expressivité très variable selon l'hétéroplasie : proportion de mitochondries mutées dans chaque tissu. Ex. : MELAS, MERRF."
+    },
+    {
+      "terme": "Anomalie chromosomique",
+      "definition": "Atteinte d'un chromosome entier ou d'un fragment : trisomie (excès), monosomie (déficit), translocation, délétion microscopique ou micro-array. Le conseil dépend du mécanisme : non-disjonction (risque lié à l'âge maternel) ou remaniement familial (caryotype parental indispensable)."
+    }
+  ],
+  "Concepts clés": [
+    {
+      "terme": "Pénétrance",
+      "definition": "Proportion de porteurs de la mutation qui présentent réellement des signes. Complète (100 %, ex. Huntington ≥ 40 CAG) ou réduite (ex. certaines mutations BRCA1). Un facteur majeur du conseil génétique."
+    },
+    {
+      "terme": "Expressivité",
+      "definition": "Variabilité de la sévérité ou des signes entre individus porteurs de la même mutation. Distincte de la pénétrance : ici tout le monde est atteint, mais différemment (ex. NF1)."
+    },
+    {
+      "terme": "Anticipation",
+      "definition": "Apparition plus précoce et plus sévère au fil des générations, typique des expansions de répétitions (Huntington, Steinert, X fragile). Souvent dépendante du parent transmetteur (paternel dans Huntington, maternel dans le Steinert congénital)."
+    },
+    {
+      "terme": "Perte de fonction",
+      "definition": "La mutation diminue ou abolit la fonction de la protéine. Se traite parfois par restauration de l'expression (atalurène, thérapie génique). Héritage souvent récessif ou haplo-insuffisant."
+    },
+    {
+      "terme": "Gain de fonction",
+      "definition": "La mutation confère à la protéine un effet toxique nouveau. Se transmet souvent en dominant (ex. Huntington : huntingtine polyQ toxique). Les thérapies visent à réduire l'expression (siARN, antisens)."
+    },
+    {
+      "terme": "Haplo-insuffisance",
+      "definition": "Une seule copie fonctionnelle du gène ne suffit pas à la fonction normale : une délétion d'un allèle suffit à provoquer la maladie (ex. NF1)."
+    },
+    {
+      "terme": "Dominant négatif",
+      "definition": "La protéine mutée perturbe celle produite par l'allèle normal au sein du même complexe (ex. collagène dans l'ostéogenèse imparfaite). Explique des héritages dominants sévères."
+    },
+    {
+      "terme": "Mosaïcisme",
+      "definition": "Coexistence de cellules au génotype différent chez un même individu. Germinatif (souches germinales uniquement) : explique des cas sporadiques récurrents dans une fratrie ; somatique : atteint seulement certains tissus (ex. NF1 segmentaire, trisomie 21 en mosaïque plus légère)."
+    },
+    {
+      "terme": "Inactivation du X (lyonisation)",
+      "definition": "Chez les femmes, un des deux X est inactivé au hasard dans chaque cellule. Explique l'expressivité variable des formes dominantes liées à l'X chez les filles (ex. X fragile) et les conductrices symptomatiques des maladies XLR."
+    },
+    {
+      "terme": "Hétérozygote composite",
+      "definition": "Deux mutations différentes, une sur chaque allèle du même gène — situation très fréquente dans les maladies AR (ex. mucoviscidose : ΔF508del + G542X)."
+    },
+    {
+      "terme": "Effet fondateur",
+      "definition": "Fréquence anormalement élevée d'une mutation dans une population isolée issue de peu d'ancêtres (ex. maladies québécoises, populations finlandaises, Ashkénazes). Oriente le dépistage de porteurs."
+    },
+    {
+      "terme": "Consanguinité",
+      "definition": "Union entre apparentés : augmente la probabilité que les deux parents portent la même mutation héritée d'un ancêtre commun, donc le risque de maladie AR. Quantifiée par le coefficient de parenté."
+    }
+  ],
+  "Expansions de répétitions": [
+    {
+      "terme": "Expansion de répétitions",
+      "definition": "Amplification anormale d'une séquence répétée (CAG, CTG, CGG…) qui devient instable à la méiotique et s'allonge entre générations — mécanisme des maladies d'anticipation."
+    },
+    {
+      "terme": "Allèle intermédiaire / prémutation",
+      "definition": "Nombre de répétitions entre le normal et le pathologique. Instable : peut s'étendre en allèle complet à la génération suivante (X fragile), ou être associé à une pathologie propre (FXTAS, FXPOI pour la prémutation FMR1)."
+    },
+    {
+      "terme": "PolyQ",
+      "definition": "Famille de maladies par expansion CAG codant une queue de glutamine : Huntington, ataxies spinocérébelleuses, dystrophie myotonique type 2. Gain de fonction toxique avec agrégats protéiques."
+    }
+  ],
+  "Techniques & dépistage": [
+    {
+      "terme": "Caryotype",
+      "definition": "Analyse visuelle de l'ensemble des chromosomes en métaphase. Détecte les anomalies de grand taille (trisomie, translocation) mais pas les variants ponctuels."
+    },
+    {
+      "terme": "FISH",
+      "definition": "Hybridation in situ fluorescente avec une sonde ciblée : rapide, pour confirmer une microdélétion/microduplication précise ou un remaniement."
+    },
+    {
+      "terme": "MLPA",
+      "definition": "Amplification multiplexe de sondes : méthode de référence pour détecter délétions et duplications d'exons (DMD, BRCA1, PMP22)."
+    },
+    {
+      "terme": "Séquençage Sanger / NGS",
+      "definition": "Sanger : lecture d'un fragment précis, référence pour valider un variant familial. NGS (haut débit) : panel de gènes, exome ou génome entier — indispensable dans l'hétérogénéité génétique."
+    },
+    {
+      "terme": "Southern blot",
+      "definition": "Historique mais encore utilisé pour les grandes expansions (Steinert, X fragile allèle complet) que la PCR seule ne mesure pas."
+    },
+    {
+      "terme": "DPNI",
+      "definition": "Dépistage prénatal non invasif : analyse de l'ADN fœtal circulant dans le sang maternel (dès ~10 SA). Dépistage, pas diagnostic : toute anomalie doit être confirmée (amniocentèse)."
+    },
+    {
+      "terme": "Diagnostic prénatal (DPN)",
+      "definition": "Biopsie de trophoblaste (11-13 SA) ou amniocentèse (15-18 SA) avec analyse moléculaire ou caryotype. Possible dès lors que la mutation familiale est identifiée."
+    },
+    {
+      "terme": "DPI",
+      "definition": "Diagnostic préimplantatoire : analyse embryonnaire après FIV avant transfert. Alternative au DPN pour les couples à risque élevé, encadrée par la loi de bioéthique."
+    },
+    {
+      "terme": "Test prédictif",
+      "definition": "Recherche d'une mutation chez une personne asymptomatique à risque (ex. Huntington). Strictement encadré : information pré-test, délai de réflexion, accompagnement, jamais chez un mineur pour une maladie sans traitement curatif."
+    },
+    {
+      "terme": "Dépistage de porteurs",
+      "definition": "Recherche chez des personnes saines de la mutation qu'elles pourraient transmettre (ex. mucoviscidose, drépanocytose). Base du conseil aux couples et du dépistage élargi (HAS)."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "syndrome-de-rett",
+  "nom": "Syndrome de Rett",
+  "synonymes": [
+    "RTT"
+  ],
+  "omim": "312750",
+  "orpha": "ORPHA778",
+  "resume": "Trouble neurodéveloppemental lié à l'X, dominant, par mutations MECP2, atteignant quasi exclusivement les filles et majoritairement de novo.",
+  "transmission": "XLD",
+  "prevalence": "≈ 1 / 10 000 à 1 / 15 000 naissances féminines",
+  "ageApparition": "Régression entre 6 et 18 mois après un développement initial normal",
+  "genes": [
+    {
+      "symbol": "MECP2",
+      "nom": "Methyl-CpG Binding Protein 2",
+      "locus": "Xq28",
+      "role": "Protéine de liaison à l'ADN méthylé, régulation transcriptionnelle",
+      "mecanisme": "Mutations dominantes (perte de fonction) ; ≈ 99 % de novo, rarement héritées d'une mère porteuse asymptomatique ou légèrement atteinte"
+    }
+  ],
+  "mecanisme": "Défaut de régulation épigénétique neuronale (maturation synaptique) ; la létalité chez les garçons hémizygotes explique la prédominance féminine (garçons survivants : mosaïque, Klinefelter ou formes de novo très précoces).",
+  "penetrance": "Complète chez les filles ; expressivité variable chez les femmes porteuses",
+  "anticipation": null,
+  "signesCles": [
+    "Régression psychomotrice après 6-18 mois de développement normal",
+    "Perte de la parole acquise et de la préhension volontaire",
+    "Stéréotypies manuelles typiques (mouvements de lavage, d'apprêtement)",
+    "Apraxie de la marche, épilepsie, respiration anormale (apnées, hyperventilation)",
+    "Microcéphalie acquise, scoliose"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001250",
+      "label": "Crises épileptiques"
+    },
+    {
+      "id": "HP:0001252",
+      "label": "Hypotonie"
+    },
+    {
+      "id": "HP:0001263",
+      "label": "Retard global du développement"
+    }
+  ],
+  "diagnostic": "Critères cliniques (RettSearch 2010) + analyse moléculaire MECP2 (séquençage + recherche de délétions de l'exon 1 et des CNV).",
+  "tests": [
+    {
+      "nom": "Séquençage MECP2 + CNV",
+      "detail": "Sensibilité > 90 % dans les formes classiques"
+    },
+    {
+      "nom": "Critères RettSearch",
+      "detail": "Critères principaux et critères d'exclusion (atteinte viscérale, atteinte neuropériphérique, antécédent de traumatisme)"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "x-fragile"
+  ],
+  "priseEnCharge": [
+    "Kinésithérapie, orthophonie, prise en charge nutritionnelle (troubles de déglutition)",
+    "Traitement antiépileptique, suivi rachidien (scoliose), orthopédique",
+    "Trofinétide (approuvé récemment aux États-Unis) ; piste de thérapie génique en développement"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "Faible (< 1 %) en cas de mutation de novo ; tester la mère (mosaïcisme germinatif, asymptomatique) et les sœurs avant d'affirmer un risque sporadique.",
+    "diagnosticPrenatal": "Possible si la mutation familiale est identifiée (rare).",
+    "depistageFamilial": "Analyse MECP2 chez la mère et les sœurs d'une patiente ; attention aux mères porteuses peu symptomatiques (forme légère, troubles du cycle menstruel)."
+  },
+  "groupes": [],
+  "tags": [
+    "Neurodéveloppemental",
+    "Lié à l'X",
+    "Épilepsie"
+  ],
+  "references": [
+    {
+      "label": "OMIM 312750",
+      "url": "https://omim.org/entry/312750"
+    },
+    {
+      "label": "Orphanet ORPHA778",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=778"
+    },
+    {
+      "label": "GeneReviews — Rett Syndrome",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1497/"
+    }
+  ],
+  "aRetenir": "Période de développement normal suivie de régression + stéréotypies manuelles = évoquer Rett ; toujours tester la mère même en l'absence d'antécédent."
+}

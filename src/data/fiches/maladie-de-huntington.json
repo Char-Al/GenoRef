@@ -1,0 +1,90 @@
+{
+  "id": "maladie-de-huntington",
+  "nom": "Maladie de Huntington",
+  "synonymes": [
+    "Chorée de Huntington"
+  ],
+  "omim": "143100",
+  "orpha": "ORPHA390",
+  "resume": "Atteinte neurodégénérative autosomique dominante par expansion CAG dans HTT, avec anticipation et létalité tardive.",
+  "transmission": "AD",
+  "prevalence": "≈ 1 / 10 000 à 1 / 20 000 en Europe",
+  "ageApparition": "30-50 ans (formes juvéniles < 20 ans si grandes expansions)",
+  "genes": [
+    {
+      "symbol": "HTT",
+      "nom": "Huntingtine",
+      "locus": "4p16.3",
+      "role": "Protéine de fonction pléiotrope (transport, transcription)",
+      "mecanisme": "Expansion CAG du premier exon → gain de fonction toxique de la huntingtine polyglutamine"
+    }
+  ],
+  "mecanisme": "Gain de fonction toxique (agrégats polyQ) → dégénérescence striatale (noyau caudé, putamen) ; ≥ 40 répétitions = pathogène, 27-35 = allèle intermédiaire instable.",
+  "penetrance": "Complète au-delà de 40 répétitions ; réduite pour 36-39",
+  "anticipation": "Instabilité méiotique paternelle : amplification à la transmission paternelle, formes juvéniles souvent paternelles",
+  "signesCles": [
+    "Troubles moteurs : chorée, dystonie, troubles de la marche, dysarthrie",
+    "Troubles psychiatriques précoces : dépression, irritabilité, troubles obsessionnels",
+    "Déclin cognitif progressif et démence",
+    "Perte de poids et cachexie au stade avancé"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001250",
+      "label": "Crises épileptiques"
+    },
+    {
+      "id": "HP:0001249",
+      "label": "Déficience intellectuelle"
+    }
+  ],
+  "diagnostic": "Test génétique moléculaire : mesure du nombre de répétitions CAG ; IRM (atrophie des noyaux caudés) d'appoint. Consultation de conseil génétique pré-test obligatoire (test prédictif encadré).",
+  "tests": [
+    {
+      "nom": "Génétique HTT (PCR + résonance d'échelle)",
+      "detail": "Compte des répétitions CAG ; distingue allèle normal, intermédiaire, réduit de pénétrance, pathogène"
+    },
+    {
+      "nom": "Test prédictif",
+      "detail": "Encadré par la loi de bioéthique : entretiens pré-test, délai de réflexion, accompagnement psychologique"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "dystrophie-myotonique-1"
+  ],
+  "priseEnCharge": [
+    "Tétrabénazine ou deutétrabénazine pour la chorée",
+    "Suivi psychiatrique et cognitif, kinésithérapie, orthophonie",
+    "Prise en charge nutritionnelle et palliative au stade avancé"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "50 % à chaque enfant si un parent porte l'allèle pathogène ; importance de l'allèle intermédiaire (27-35 CAG) chez un parent sain.",
+    "diagnosticPrenatal": "Test moléculaire sur biopsie de trophoblaste ou amniocentèse ; DPI possible pour les couples concernés.",
+    "depistageFamilial": "Test prédictif des apparentés à risque, jamais chez un mineur asymptomatique ; obligation de confidentialité absolue vis-à-vis de la famille."
+  },
+  "groupes": [
+    "Expansion de répétitions",
+    "PolyQ"
+  ],
+  "tags": [
+    "Neurologique",
+    "Anticipation",
+    "Psychiatrique",
+    "Test prédictif"
+  ],
+  "references": [
+    {
+      "label": "OMIM 143100",
+      "url": "https://omim.org/entry/143100"
+    },
+    {
+      "label": "Orphanet ORPHA390",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=390"
+    },
+    {
+      "label": "GeneReviews — Huntington Disease",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1305/"
+    }
+  ],
+  "aRetenir": "Le conseil génétique en Huntington est un modèle : test prédictif encadré par la loi, anticipation paternelle, allèles intermédiaires à ne pas ignorer."
+}

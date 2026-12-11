@@ -1,0 +1,86 @@
+{
+  "id": "syndrome-de-marfan",
+  "nom": "Syndrome de Marfan",
+  "synonymes": [
+    "MFS"
+  ],
+  "omim": "154700",
+  "orpha": "ORPHA284963",
+  "resume": "Connectivopathie autosomique dominante (FBN1) à expression multi-systémique, risque vital aortique.",
+  "transmission": "AD",
+  "prevalence": "≈ 1 / 5 000 naissances",
+  "ageApparition": "Variable ; diagnostic souvent à l'adolescence ou l'âge adulte jeune",
+  "genes": [
+    {
+      "symbol": "FBN1",
+      "nom": "Fibrilline 1",
+      "locus": "15q21.1",
+      "role": "Composant des microfibrilles du tissu conjonctif",
+      "mecanisme": "Majoritairement perte de fonction avec haplo-insuffisance ; certaines mutations faux-sens (domaine TB) donnent des formes neonatales sévères"
+    }
+  ],
+  "mecanisme": "Défaut de microfibrilles → fragilité élastique du tissu conjonctif ; dilatation anévrysmale de l'aorte ascendante, ectopie du cristallin, hyperlaxité articulaire.",
+  "penetrance": "Complète à l'âge adulte, expressivité variable",
+  "anticipation": null,
+  "signesCles": [
+    "Morphotype marfanoïde : grande taille, arachnodactylie, scoliose, pectus excavatum/carinatum",
+    "Ectopie du cristallin (superotemporale), myopie, décollement de rétine",
+    "Dilatation de l'aorte ascendante, prolapsus mitral",
+    "Pneumothorax, déhiscence durale lombaire"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0002650",
+      "label": "Scoliose"
+    },
+    {
+      "id": "HP:0001638",
+      "label": "Cardiomyopathie"
+    }
+  ],
+  "diagnostic": "Score de Ghent révisé (2010) : dilatation aortique + ectopie du cristallin ou mutation FBN1 ; imagerie cardiaque systématique.",
+  "tests": [
+    {
+      "nom": "Score de Ghent révisé",
+      "detail": "Combine signes cardiaques, oculaires, squelettiques, cutanés et pulmonaires"
+    },
+    {
+      "nom": "Séquençage FBN1 + CNV",
+      "detail": "Confirme le diagnostic, clé pour les formes incomplètes et l'étude familiale"
+    }
+  ],
+  "diagnosticsDifferentiels": [],
+  "priseEnCharge": [
+    "Bêtabloquants ou losartan (réduction du stress aortique)",
+    "Échographie aortique annuelle ; chirurgie (Bentall, valve-sparing) au-delà de 50 mm",
+    "Évitement des sports de contact et des sports d'intensité",
+    "Suivi ophtalmologique annuel"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "50 % si un parent est atteint ; ≈ 25 % des cas sont de novo.",
+    "diagnosticPrenatal": "Test moléculaire sur biopsie de trophoblaste si la mutation familiale est connue.",
+    "depistageFamilial": "Test prédictif des apparentés du premier degré ; imagerie aortique en l'attente du résultat moléculaire."
+  },
+  "groupes": [],
+  "tags": [
+    "Cardiovasculaire",
+    "Ostéo-articulaire",
+    "Ophtalmologique",
+    "Connectivopathie"
+  ],
+  "references": [
+    {
+      "label": "OMIM 154700",
+      "url": "https://omim.org/entry/154700"
+    },
+    {
+      "label": "Orphanet ORPHA284963",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=284963"
+    },
+    {
+      "label": "GeneReviews — Marfan Syndrome",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1335/"
+    }
+  ],
+  "aRetenir": "L'enjeu du conseil génétique n'est pas la gravité immédiate mais le dépistage précoce de l'aorte : imagerie des apparentés en l'absence de mutation identifiée."
+}

@@ -1,0 +1,88 @@
+{
+  "id": "drepanocytose",
+  "nom": "Drépanocytose",
+  "synonymes": [
+    "Anémie falciforme",
+    "Sickle cell disease"
+  ],
+  "omim": "603903",
+  "orpha": "ORPHA232",
+  "resume": "Hémoglobinopathie autosomique récessive due à la mutation HbS (HBB p.Glu6Val), polymérisation de l'HbS et falciformation.",
+  "transmission": "AR",
+  "prevalence": "Maladie monogénique la plus fréquente en France (≈ 1 / 2 400 naissances ; jusqu'à 1 / 150 dans certaines populations d'Afrique subsaharienne)",
+  "ageApparition": "Après 4-6 mois (chute de l'Hb fœtale)",
+  "genes": [
+    {
+      "symbol": "HBB",
+      "nom": "Hémoglobine bêta",
+      "locus": "11p15.4",
+      "role": "Chaîne bêta de l'hémoglobine adulte",
+      "mecanisme": "Mutation faux-sens p.Glu6Val (c.20A>T) : HbS, polymérisation en désoxygénation"
+    }
+  ],
+  "mecanisme": "Polymérisation de la désoxy-HbS → falciformation des hématies → hémolyse chronique et vaso-occlusion (anémie hémolytique, crises douloureuses, organes cibles).",
+  "penetrance": "Complète pour le trait biologique, expressivité clinique variable (cofacteurs : HbF, co-héritage alpha-thalassémie)",
+  "anticipation": null,
+  "signesCles": [
+    "Anémie hémolytique chronique, ictère, calc biliaire",
+    "Crises vaso-occlusives douloureuses (os, rate, poumon)",
+    "Infarctus splénique et asplénie fonctionnelle (infections à pneumocoque)",
+    "Syndrome thoracique aigu, AVC",
+    "Ulcères de jambe, ostéonécrose de hanche"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001903",
+      "label": "Anémie"
+    },
+    {
+      "id": "HP:0001638",
+      "label": "Cardiomyopathie"
+    }
+  ],
+  "diagnostic": "Électrophorèse de l'hémoglobine / HPLC (phénotypage) ; confirmation moléculaire de la mutation HBB c.20A>T. Dépistage néonatal systématique et ciblé en France.",
+  "tests": [
+    {
+      "nom": "HPLC / électrophorèse Hb",
+      "detail": "Quantifie HbA, HbS, HbF ; distingue AS (porteur), SS, SC, S-bêta-thal"
+    },
+    {
+      "nom": "Génétique HBB",
+      "detail": "Confirme le variant et détecte les co-héritages (alpha-thal, autre variant HBB) avant conseil"
+    }
+  ],
+  "diagnosticsDifferentiels": [],
+  "priseEnCharge": [
+    "Pénicilline prophylactique et vaccination (pneumocoque, méningocoque) jusqu'à l'asplénie",
+    "Hydroxyurée (augmente l'HbF)",
+    "Programmes transfusionnels, échanges transfusionnels pour l'AVC",
+    "Allogreffe de cellules souches hématopoïétiques ; thérapie génique (exagamglogène autotemcel) récente"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "25 % si les deux parents sont porteurs AS ; formes composées hétérozygotes (SC, S-bêta-thal) à considérer selon les variants des deux parents.",
+    "diagnosticPrenatal": "Biopsie de trophoblaste avec analyse HBB si les variants parentaux sont connus.",
+    "depistageFamilial": "Phénotypage Hb des parents et apparentés ; dépistage du conjoint systématique dans les populations à risque (guidelines HAS)."
+  },
+  "groupes": [
+    "Hémoglobinopathies"
+  ],
+  "tags": [
+    "Hématologique",
+    "Dépistage néonatal"
+  ],
+  "references": [
+    {
+      "label": "OMIM 603903",
+      "url": "https://omim.org/entry/603903"
+    },
+    {
+      "label": "Orphanet ORPHA232",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=232"
+    },
+    {
+      "label": "GeneReviews — Sickle Cell Disease",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1377/"
+    }
+  ],
+  "aRetenir": "Interagir sur le phénotypage Hb avant tout conseil : le même variant HbS donne SS, SC ou S-bêta-thal selon ce que porte l'autre parent."
+}
