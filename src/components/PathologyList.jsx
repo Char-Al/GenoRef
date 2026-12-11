@@ -68,7 +68,8 @@ export default function PathologyList({ onOpen }) {
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-6">
-      <div className="mb-6 flex flex-col gap-3 sm:flex-row sm:items-center">
+      <div className="sticky top-16 z-30 -mx-4 mb-4 border-b border-slate-200/60 bg-slate-50/95 px-4 pb-3 pt-1 backdrop-blur">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
         <div className="relative flex-1">
           <span className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">
             🔍
@@ -93,11 +94,12 @@ export default function PathologyList({ onOpen }) {
             </span>
           )}
         </button>
+        </div>
       </div>
 
       <div className="flex flex-col gap-6 lg:flex-row">
         {showFilters && (
-          <aside className="w-full shrink-0 space-y-4 rounded-xl border border-slate-200 bg-white p-4 shadow-sm lg:sticky lg:top-20 lg:h-fit lg:w-64">
+          <aside className="w-full shrink-0 space-y-4 rounded-xl border border-slate-200 bg-white p-4 shadow-sm lg:sticky lg:top-32 lg:max-h-[calc(100vh-8.5rem)] lg:w-64 lg:overflow-y-auto">
             <FilterSection title="Transmission">
               <div className="flex flex-wrap gap-1.5">
                 {Object.entries(TRANSMISSIONS).map(([code, meta]) => (
