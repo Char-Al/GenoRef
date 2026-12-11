@@ -48,7 +48,7 @@ export default function PathologyDetail({ pathologyId, onClose, onOpen }) {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto bg-slate-900/40 p-4 backdrop-blur-sm"
+      className="print-area fixed inset-0 z-50 flex items-start justify-center overflow-y-auto bg-slate-900/40 p-4 backdrop-blur-sm"
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
       }}
@@ -274,7 +274,7 @@ export default function PathologyDetail({ pathologyId, onClose, onOpen }) {
                 href={r.url}
                 target="_blank"
                 rel="noreferrer"
-                className="no-print rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700"
+                className="rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700"
               >
                 ↗ {r.label}
               </a>
