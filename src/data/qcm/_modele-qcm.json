@@ -1,0 +1,9 @@
+{
+  "id": "ma-question",
+  "theme": "Clinique",
+  "question": "Quel signe clinique est évocateur de cette pathologie ?",
+  "options": ["Bonne réponse", "Distracteur 1", "Distracteur 2", "Distracteur 3"],
+  "answer": 0,
+  "explication": "Pourquoi cette réponse est la bonne (affichée après la réponse).",
+  "tags": ["exemple"]
+}

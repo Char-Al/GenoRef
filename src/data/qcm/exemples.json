@@ -1,0 +1,75 @@
+[
+  {
+    "id": "mucoviscidose-gene",
+    "theme": "Génétique",
+    "question": "Quel gène est responsable de la mucoviscidose ?",
+    "options": ["CFTR", "HBB", "DMD", "HTT"],
+    "answer": 0,
+    "explication": "CFTR (7q31.2) code un canal chlore ; plus de 2 000 variants décrits, la mutation F508del est la plus fréquente."
+  },
+  {
+    "id": "huntington-mecanisme",
+    "theme": "Génétique",
+    "question": "Quel mécanisme moléculaire est en cause dans la maladie de Huntington ?",
+    "options": [
+      "Expansion d'un triplet CAG dans le gène HTT",
+      "Délétion d'un exon du gène DMD",
+      "Trisomie du chromosome 21",
+      "Expansion d'un triplet CGG dans le gène FMR1"
+    ],
+    "answer": 0,
+    "explication": "Expansion CAG au-delà de 40 répétitions dans HTT (4p16.3) : polyglutamine toxique, avec anticipation surtout par transmission paternelle."
+  },
+  {
+    "id": "duchenne-transmission",
+    "theme": "Transmission",
+    "question": "Quel est le mode de transmission de la dystrophie musculaire de Duchenne ?",
+    "options": [
+      "Récessive liée à l'X",
+      "Autosomique dominante",
+      "Autosomique récessive",
+      "Mitochondriale"
+    ],
+    "answer": 0,
+    "explication": "Récessive liée à l'X (gène DMD, Xp21) : garçons atteints, mères conductrices ; environ 1/3 des cas sont des mutations de novo."
+  },
+  {
+    "id": "clinique-marfan",
+    "theme": "Clinique",
+    "question": "Un jeune homme de 18 ans consulte pour grandes tailles, doigts longs et grêles, luxation du cristallin et souffle d'insuffisance aortique. Quelle pathologie évoquez-vous ?",
+    "options": [
+      "Syndrome de Marfan",
+      "Neurofibromatose de type 1",
+      "Maladie de Steinert",
+      "Syndrome de Rett"
+    ],
+    "answer": 0,
+    "explication": "Fibrilline-1 (FBN1, 15q21) en autosomique dominant : surveillance aortique annuelle indispensable (risque de dissection)."
+  },
+  {
+    "id": "x-fragile-mecanisme",
+    "theme": "Génétique",
+    "question": "Quelle anomalie est en cause dans le syndrome de l'X fragile ?",
+    "options": [
+      "Expansion CGG du gène FMR1 avec méthylation",
+      "Microdélétion 22q11",
+      "Mutation ponctuelle du gène MECP2",
+      "Défaut de méthylation du chromosome 15 paternel"
+    ],
+    "answer": 0,
+    "explication": "Expansion CGG > 200 répétitions (pleine mutation) dans FMR1 (Xq27) → méthylation et inactivation du gène. Transmission XLD avec anticipation."
+  },
+  {
+    "id": "trisomie21-diagnostic",
+    "theme": "Diagnostic",
+    "question": "Quel examen permet le diagnostic cytogénétique de certitude d'une trisomie 21 ?",
+    "options": [
+      "Caryotype",
+      "Recherche d'une expansion CAG",
+      "Dosage de la créatine kinase",
+      "Biopsie musculaire"
+    ],
+    "answer": 0,
+    "explication": "Le caryotype confirme la trisomie 21 libre, homogène (95 %) ou translocation, et précise le risque de récurrence."
+  }
+]
