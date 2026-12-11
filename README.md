@@ -10,6 +10,7 @@ Fiches de pathologies génétiques pensées pour les études de **conseiller en 
 - **Vue graphe des liens** : pathologies reliées par gène commun, groupe moléculaire ou diagnostic différentiel (glisser les nœuds pour réorganiser).
 - **Fiches liées** : depuis une fiche, accès direct aux pathologies reliées.
 - **Révision espacée** : flashcards avec répétition espacée (algorithme simplifié type SM-2), deux sens de révision (fiche → réflexes, clinique → diagnostic), auto-évaluation en 4 niveaux avec intervalle prédictif, progression sauvegardée en localStorage.
+- **QCM** : questions à choix multiples générées automatiquement depuis les fiches (transmission, gènes, tableaux cliniques, groupes) + banque de questions personnelles dans `src/data/qcm/`. Correction immédiate avec explication, erreurs re-passées en fin de session, même moteur de répétition espacée que les flashcards (progression distincte).
 - **Impression** : chaque fiche est imprimable (bouton « Imprimer »).
 
 ## Stack
@@ -23,6 +24,12 @@ React 18 + Vite + Tailwind CSS 4, graphe via `d3-force`. 100 % statique, déploy
 **Option B — à la main** : copier [`src/data/fiches/_modele.json`](src/data/fiches/_modele.json), renommer avec l'`id`, remplir, committer. Un fichier par fiche, détecté automatiquement — le guide complet est dans [`docs/creer-une-fiche.md`](docs/creer-une-fiche.md).
 
 `diagnosticsDifferentiels` référence les `id` d'autres fiches : le graphe et la section « Pathologies liées » se mettent à jour automatiquement.
+
+## Ajouter une question QCM
+
+**Option A — formulaire intégré** : onglet **Révision → QCM → ＋ Créer une question** → remplir (une question, 2 à 4 options, coche la bonne) → télécharger le JSON → déposer dans `src/data/qcm/` sur GitHub.
+
+**Option B — à la main** : copier [`src/data/qcm/_modele-qcm.json`](src/data/qcm/_modele-qcm.json) (un fichier = une question, ou un tableau de questions) et committer. Modèle de banque : [`src/data/qcm/exemples.json`](src/data/qcm/exemples.json).
 
 ## Développement
 

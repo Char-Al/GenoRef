@@ -9,6 +9,7 @@ import {
   savePrefs,
 } from "../data/srs.js";
 import { qcmDeck } from "../data/qcm.js";
+import QcmBuilder from "./QcmBuilder.jsx";
 
 function StatCard({ label, value, color }) {
   return (
@@ -58,6 +59,7 @@ export default function Qcm() {
   const [picked, setPicked] = useState(null);
   const [session, setSession] = useState({ correct: 0, total: 0 });
   const [, setProgressTick] = useState(0);
+  const [builderOpen, setBuilderOpen] = useState(false);
 
   const activeThemes = (prefs.qcmThemes ?? themes).filter((t) =>
     themes.includes(t)
@@ -239,16 +241,25 @@ export default function Qcm() {
             </label>
           </div>
 
-          <button
-            type="button"
-            onClick={startSession}
-            disabled={available === 0}
-            className="mt-4 w-full rounded-xl bg-indigo-600 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-40"
-          >
-            {available > 0
-              ? `Commencer la session (${Math.min(available, prefs.size)} questions)`
-              : "Rien à réviser — tout est à jour ✨"}
-          </button>
+          <div className="mt-4 grid gap-2 sm:grid-cols-[2fr_1fr]">
+            <button
+              type="button"
+              onClick={startSession}
+              disabled={available === 0}
+              className="rounded-xl bg-indigo-600 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-40"
+            >
+              {available > 0
+                ? `Commencer la session (${Math.min(available, prefs.size)} questions)`
+                : "Rien à réviser — tout est à jour ✨"}
+            </button>
+            <button
+              type="button"
+              onClick={() => setBuilderOpen(true)}
+              className="rounded-xl border border-indigo-200 bg-white px-4 py-3 text-sm font-semibold text-indigo-700 shadow-sm transition hover:bg-indigo-50"
+            >
+              ＋ Créer une question
+            </button>
+          </div>
 
           <button
             type="button"
@@ -272,6 +283,7 @@ export default function Qcm() {
           {scoped.length} questions disponibles · progression enregistrée
           localement (localStorage), indépendante des flashcards.
         </p>
+        {builderOpen && <QcmBuilder onClose={() => setBuilderOpen(false)} />}
       </div>
     );
   }
