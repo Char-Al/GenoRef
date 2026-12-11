@@ -84,11 +84,11 @@ export default function App({ view, setView }) {
 
       <main>
         {view.name === "graph" ? (
-          <GraphView onOpen={setOpenId} />
+          <GraphView onOpen={openPathology} />
         ) : view.name === "glossary" ? (
           <Glossary />
         ) : (
-          <PathologyList onOpen={setOpenId} />
+          <PathologyList onOpen={openPathology} />
         )}
       </main>
 
