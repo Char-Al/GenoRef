@@ -1,0 +1,287 @@
+import { useEffect } from "react";
+import { GeneChip, Tag, TransmissionBadge } from "./Badges.jsx";
+import {
+  byId,
+  geneSymbolsOf,
+  relatedPathologies,
+} from "../data/pathologies.js";
+
+function Section({ title, children }) {
+  return (
+    <section className="border-t border-slate-100 py-4 first:border-t-0 first:pt-0">
+      <h3 className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-400">
+        {title}
+      </h3>
+      {children}
+    </section>
+  );
+}
+
+function BulletList({ items }) {
+  return (
+    <ul className="list-inside list-disc space-y-1 text-sm text-slate-700">
+      {items.map((item) => (
+        <li key={item}>{item}</li>
+      ))}
+    </ul>
+  );
+}
+
+export default function PathologyDetail({ pathologyId, onClose, onOpen }) {
+  const p = byId[pathologyId];
+
+  useEffect(() => {
+    const handler = (e) => {
+      if (e.key === "Escape") onClose();
+    };
+    window.addEventListener("keydown", handler);
+    document.body.style.overflow = "hidden";
+    return () => {
+      window.removeEventListener("keydown", handler);
+      document.body.style.overflow = "";
+    };
+  }, [onClose]);
+
+  if (!p) return null;
+
+  const related = relatedPathologies(p);
+
+  return (
+    <div
+      className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto bg-slate-900/40 p-4 backdrop-blur-sm"
+      onClick={(e) => {
+        if (e.target === e.currentTarget) onClose();
+      }}
+    >
+      <div className="print-full my-8 w-full max-w-3xl rounded-2xl bg-white shadow-2xl">
+        <header className="flex items-start justify-between gap-4 border-b border-slate-100 p-6">
+          <div className="space-y-2">
+            <h2 className="text-2xl font-bold text-slate-900">{p.nom}</h2>
+            {(p.synonymes ?? []).length > 0 && (
+              <p className="text-sm italic text-slate-500">
+                {p.synonymes.join(" · ")}
+              </p>
+            )}
+            <div className="flex flex-wrap items-center gap-2">
+              <TransmissionBadge code={p.transmission} full />
+              {(p.tags ?? []).map((t) => (
+                <Tag key={t}>{t}</Tag>
+              ))}
+            </div>
+          </div>
+          <div className="no-print flex shrink-0 items-center gap-2">
+            <button
+              type="button"
+              onClick={() => window.print()}
+              className="rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-medium text-slate-600 hover:bg-slate-50"
+            >
+              Imprimer
+            </button>
+            <button
+              type="button"
+              onClick={onClose}
+              className="rounded-lg bg-slate-100 px-3 py-1.5 text-sm font-medium text-slate-600 hover:bg-slate-200"
+            >
+              ✕
+            </button>
+          </div>
+        </header>
+
+        <div className="p-6">
+          <p className="mb-4 rounded-lg bg-indigo-50 p-4 text-sm text-indigo-900">
+            {p.resume}
+          </p>
+
+          <dl className="mb-4 grid grid-cols-2 gap-3 text-sm sm:grid-cols-4">
+            {p.prevalence && (
+              <div className="rounded-lg border border-slate-100 bg-slate-50 p-3">
+                <dt className="text-xs text-slate-400">Prévalence</dt>
+                <dd className="mt-0.5 text-slate-700">{p.prevalence}</dd>
+              </div>
+            )}
+            {p.ageApparition && (
+              <div className="rounded-lg border border-slate-100 bg-slate-50 p-3">
+                <dt className="text-xs text-slate-400">Âge d'apparition</dt>
+                <dd className="mt-0.5 text-slate-700">{p.ageApparition}</dd>
+              </div>
+            )}
+            {p.cytogenetique && (
+              <div className="rounded-lg border border-slate-100 bg-slate-50 p-3">
+                <dt className="text-xs text-slate-400">Caryotype</dt>
+                <dd className="mt-0.5 font-mono text-xs text-slate-700">
+                  {p.cytogenetique}
+                </dd>
+              </div>
+            )}
+            {p.penetrance && (
+              <div className="rounded-lg border border-slate-100 bg-slate-50 p-3">
+                <dt className="text-xs text-slate-400">Pénétrance</dt>
+                <dd className="mt-0.5 text-slate-700">{p.penetrance}</dd>
+              </div>
+            )}
+          </dl>
+
+          <Section title="Génétique">
+            {(p.genes ?? []).length > 0 ? (
+              <div className="space-y-3">
+                {p.genes.map((g) => (
+                  <div
+                    key={g.symbol}
+                    className="rounded-lg border border-slate-100 bg-slate-50 p-3 text-sm"
+                  >
+                    <div className="flex flex-wrap items-center gap-2">
+                      <GeneChip symbol={g.symbol} />
+                      <span className="text-xs text-slate-500">{g.locus}</span>
+                    </div>
+                    <p className="mt-1 text-slate-700">{g.nom}</p>
+                    {g.role && <p className="text-xs text-slate-500">{g.role}</p>}
+                    {g.mecanisme && (
+                      <p className="mt-1 text-xs text-slate-600">
+                        <span className="font-medium">Mécanisme :</span>{" "}
+                        {g.mecanisme}
+                      </p>
+                    )}
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <p className="text-sm text-slate-500">
+                Aucun gène unique — atteinte chromosomique.
+              </p>
+            )}
+            <p className="mt-3 text-sm text-slate-700">{p.mecanisme}</p>
+            {p.anticipation && (
+              <p className="mt-2 rounded-lg bg-orange-50 p-3 text-sm text-orange-800">
+                <span className="font-semibold">Anticipation :</span>{" "}
+                {p.anticipation}
+              </p>
+            )}
+          </Section>
+
+          <Section title="Signes cliniques clés">
+            <BulletList items={p.signesCles ?? []} />
+            {(p.hpo ?? []).length > 0 && (
+              <div className="mt-3 flex flex-wrap gap-1.5">
+                {p.hpo.map((h) => (
+                  <a
+                    key={h.id}
+                    href={`https://hpo.jax.org/app/browse/term/${h.id}`}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center rounded-md bg-slate-100 px-2 py-0.5 text-xs text-slate-600 hover:bg-slate-200"
+                    title="Voir sur Human Phenotype Ontology"
+                  >
+                    {h.label}{" "}
+                    <span className="ml-1 font-mono text-[10px] text-slate-400">
+                      {h.id}
+                    </span>
+                  </a>
+                ))}
+              </div>
+            )}
+          </Section>
+
+          <Section title="Diagnostic & tests">
+            <p className="mb-3 text-sm text-slate-700">{p.diagnostic}</p>
+            <div className="space-y-2">
+              {(p.tests ?? []).map((t) => (
+                <div
+                  key={t.nom}
+                  className="rounded-lg border border-slate-100 bg-slate-50 p-3 text-sm"
+                >
+                  <span className="font-medium text-slate-800">{t.nom}</span>
+                  <p className="text-xs text-slate-600">{t.detail}</p>
+                </div>
+              ))}
+            </div>
+          </Section>
+
+          <Section title="Prise en charge">
+            <BulletList items={p.priseEnCharge ?? []} />
+          </Section>
+
+          <Section title="Conseil génétique">
+            <div className="space-y-2 text-sm">
+              <div className="rounded-lg bg-amber-50 p-3">
+                <span className="font-semibold text-amber-800">
+                  Risque de récurrence
+                </span>
+                <p className="mt-0.5 text-amber-900">
+                  {p.conseilGenetique?.risqueRecurrence}
+                </p>
+              </div>
+              <div className="rounded-lg bg-slate-50 p-3">
+                <span className="font-semibold text-slate-700">
+                  Diagnostic prénatal / préimplantatoire
+                </span>
+                <p className="mt-0.5 text-slate-700">
+                  {p.conseilGenetique?.diagnosticPrenatal}
+                </p>
+              </div>
+              <div className="rounded-lg bg-slate-50 p-3">
+                <span className="font-semibold text-slate-700">
+                  Dépistage familial
+                </span>
+                <p className="mt-0.5 text-slate-700">
+                  {p.conseilGenetique?.depistageFamilial}
+                </p>
+              </div>
+            </div>
+          </Section>
+
+          {related.length > 0 && (
+            <Section title="Pathologies liées">
+              <div className="space-y-2">
+                {related.map((r) => (
+                  <button
+                    key={r.pathology.id}
+                    type="button"
+                    onClick={() => onOpen(r.pathology.id)}
+                    className="no-print flex w-full items-center justify-between rounded-lg border border-slate-200 p-3 text-left text-sm hover:border-indigo-300 hover:bg-indigo-50/40"
+                  >
+                    <span className="font-medium text-slate-800">
+                      {r.pathology.nom}
+                    </span>
+                    <span className="flex flex-wrap justify-end gap-1.5 text-xs">
+                      {r.sharedGenes.map((g) => (
+                        <GeneChip key={g} symbol={g} />
+                      ))}
+                      {r.sharedGroupes.map((g) => (
+                        <Tag key={g}>{g}</Tag>
+                      ))}
+                      {r.isDifferentiel && (
+                        <span className="rounded-md bg-amber-100 px-2 py-0.5 text-amber-700">
+                          Différentiel
+                        </span>
+                      )}
+                    </span>
+                  </button>
+                ))}
+              </div>
+            </Section>
+          )}
+
+          <div className="mt-4 rounded-xl border-l-4 border-indigo-500 bg-indigo-50/60 p-4">
+            <p className="text-sm font-medium text-indigo-900">
+              💡 À retenir — {p.aRetenir}
+            </p>
+          </div>
+
+          <footer className="mt-4 flex flex-wrap gap-2 border-t border-slate-100 pt-4">
+            {(p.references ?? []).map((r) => (
+              <a
+                key={r.url}
+                href={r.url}
+                target="_blank"
+                rel="noreferrer"
+                className="no-print rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-medium text-slate-600 hover:border-indigo-300 hover:text-indigo-700"
+              >
+                ↗ {r.label}
+              </a>
+            ))}
+          </footer>
+        </div>
+      </div>
+    </div>
+  );
+}
