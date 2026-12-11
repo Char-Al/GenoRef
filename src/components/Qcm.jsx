@@ -61,9 +61,11 @@ export default function Qcm() {
   const [, setProgressTick] = useState(0);
   const [builderOpen, setBuilderOpen] = useState(false);
 
-  const activeThemes = (prefs.qcmThemes ?? themes).filter((t) =>
-    themes.includes(t)
-  );
+  const storedThemes =
+    Array.isArray(prefs.qcmThemes) && prefs.qcmThemes.length > 0
+      ? prefs.qcmThemes
+      : themes;
+  const activeThemes = storedThemes.filter((t) => themes.includes(t));
   const themeKey = activeThemes.join("|");
   const scoped = useMemo(
     () => deck.filter((q) => themeKey.split("|").includes(q.theme)),
@@ -82,7 +84,8 @@ export default function Qcm() {
   };
 
   const toggleTheme = (theme) => {
-    const base = prefs.qcmThemes ?? themes;
+    const base = storedThemes;
+    if (base.length <= 1 && base.includes(theme)) return;
     setPref(
       "qcmThemes",
       base.includes(theme) ? base.filter((t) => t !== theme) : [...base, theme]
@@ -197,20 +200,26 @@ export default function Qcm() {
           <div className="flex flex-col gap-3">
             <div className="flex flex-wrap items-center gap-2">
               <span className="text-sm text-slate-600">Thèmes :</span>
-              {themes.map((t) => (
-                <button
-                  key={t}
-                  type="button"
-                  onClick={() => toggleTheme(t)}
-                  className={`rounded-full border px-3 py-1.5 text-xs font-medium transition ${
-                    activeThemes.includes(t)
-                      ? "border-indigo-300 bg-indigo-50 text-indigo-700"
-                      : "border-slate-200 bg-white text-slate-400 hover:border-slate-300"
-                  }`}
-                >
-                  {t}
-                </button>
-              ))}
+              {themes.map((t) => {
+                const active = activeThemes.includes(t);
+                const locked = active && activeThemes.length <= 1;
+                return (
+                  <button
+                    key={t}
+                    type="button"
+                    onClick={() => toggleTheme(t)}
+                    disabled={locked}
+                    title={locked ? "Au moins un thème doit rester actif" : undefined}
+                    className={`rounded-full border px-3 py-1.5 text-xs font-medium transition ${
+                      active
+                        ? "border-indigo-300 bg-indigo-50 text-indigo-700"
+                        : "border-slate-200 bg-white text-slate-400 hover:border-slate-300"
+                    } ${locked ? "cursor-not-allowed opacity-80" : ""}`}
+                  >
+                    {t}
+                  </button>
+                );
+              })}
             </div>
             <div className="flex flex-wrap items-center gap-2">
               <span className="text-sm text-slate-600">Taille de session :</span>
