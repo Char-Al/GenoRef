@@ -5,11 +5,13 @@ import { byId } from "./data/pathologies.js";
 import GraphView from "./components/GraphView.jsx";
 import Glossary from "./components/Glossary.jsx";
 import FicheBuilder from "./components/FicheBuilder.jsx";
+import Revision from "./components/Revision.jsx";
 
 function Header({ view, setView, onNewFiche }) {
   const tabs = [
     { id: "list", label: "Fiches", icon: "🗂️" },
     { id: "graph", label: "Graphe des liens", icon: "🕸️" },
+    { id: "revision", label: "Révision", icon: "🃏" },
     { id: "glossary", label: "Glossaire", icon: "📖" },
   ];
   return (
@@ -85,6 +87,8 @@ export default function App({ view, setView }) {
       <main>
         {view.name === "graph" ? (
           <GraphView onOpen={openPathology} />
+        ) : view.name === "revision" ? (
+          <Revision />
         ) : view.name === "glossary" ? (
           <Glossary />
         ) : (

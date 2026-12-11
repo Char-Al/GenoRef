@@ -9,6 +9,7 @@ Fiches de pathologies génétiques pensées pour les études de **conseiller en 
 - **Filtres** : mode de transmission, groupes (expansions de répétitions, hémoglobinopathies…), tags.
 - **Vue graphe des liens** : pathologies reliées par gène commun, groupe moléculaire ou diagnostic différentiel (glisser les nœuds pour réorganiser).
 - **Fiches liées** : depuis une fiche, accès direct aux pathologies reliées.
+- **Révision espacée** : flashcards avec répétition espacée (algorithme simplifié type SM-2), deux sens de révision (fiche → réflexes, clinique → diagnostic), auto-évaluation en 4 niveaux avec intervalle prédictif, progression sauvegardée en localStorage.
 - **Impression** : chaque fiche est imprimable (bouton « Imprimer »).
 
 ## Stack
@@ -38,5 +39,5 @@ Le workflow `.github/workflows/deploy.yml` déploie automatiquement sur GitHub P
 
 ## Roadmap
 
-- **V1.5** : mode flashcards avec répétition espacée, comparaison côte à côte de deux fiches.
+- **V1.5** : comparaison côte à côte de deux fiches, métadonnées de fiabilité par fiche (date, auteur, validateur), glossaire cliquable dans les fiches, collections thématiques.
 - **V2** : backend Supabase (auth, édition en ligne, progression de révision) sur hébergement propre — le schéma JSON actuel est conçu pour être migré tel quel vers les tables Supabase.
