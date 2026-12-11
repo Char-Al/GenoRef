@@ -1,6 +1,7 @@
 import { useState } from "react";
 import PathologyList from "./components/PathologyList.jsx";
 import PathologyDetail from "./components/PathologyDetail.jsx";
+import { byId } from "./data/pathologies.js";
 import GraphView from "./components/GraphView.jsx";
 import Glossary from "./components/Glossary.jsx";
 import FicheBuilder from "./components/FicheBuilder.jsx";
@@ -64,8 +65,14 @@ function Header({ view, setView, onNewFiche }) {
 }
 
 export default function App({ view, setView }) {
-  const [openId, setOpenId] = useState(null);
+  const [openStack, setOpenStack] = useState([]);
   const [builderOpen, setBuilderOpen] = useState(false);
+  const openId = openStack[openStack.length - 1] ?? null;
+  const previousId = openStack.length > 1 ? openStack[openStack.length - 2] : null;
+
+  const openPathology = (id) => setOpenStack((stack) => [...stack, id]);
+  const backPathology = () => setOpenStack((stack) => stack.slice(0, -1));
+  const closePathologies = () => setOpenStack([]);
 
   return (
     <div className="min-h-screen">
@@ -93,8 +100,10 @@ export default function App({ view, setView }) {
       {openId && (
         <PathologyDetail
           pathologyId={openId}
-          onClose={() => setOpenId(null)}
-          onOpen={setOpenId}
+          previous={previousId ? byId[previousId] : null}
+          onClose={closePathologies}
+          onOpen={openPathology}
+          onBack={openStack.length > 1 ? backPathology : null}
         />
       )}
 

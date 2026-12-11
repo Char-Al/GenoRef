@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { GeneChip, Tag, TransmissionBadge } from "./Badges.jsx";
 import {
   byId,
@@ -27,12 +27,22 @@ function BulletList({ items }) {
   );
 }
 
-export default function PathologyDetail({ pathologyId, onClose, onOpen }) {
+export default function PathologyDetail({
+  pathologyId,
+  previous,
+  onClose,
+  onOpen,
+  onBack,
+}) {
   const p = byId[pathologyId];
+  const scrollRef = useRef(null);
 
   useEffect(() => {
     const handler = (e) => {
-      if (e.key === "Escape") onClose();
+      if (e.key === "Escape") {
+        if (onBack) onBack();
+        else onClose();
+      }
     };
     window.addEventListener("keydown", handler);
     document.body.style.overflow = "hidden";
@@ -40,7 +50,11 @@ export default function PathologyDetail({ pathologyId, onClose, onOpen }) {
       window.removeEventListener("keydown", handler);
       document.body.style.overflow = "";
     };
-  }, [onClose]);
+  }, [onClose, onBack]);
+
+  useEffect(() => {
+    scrollRef.current?.scrollTo({ top: 0 });
+  }, [pathologyId]);
 
   if (!p) return null;
 
@@ -48,6 +62,7 @@ export default function PathologyDetail({ pathologyId, onClose, onOpen }) {
 
   return (
     <div
+      ref={scrollRef}
       className="print-area fixed inset-0 z-50 flex items-start justify-center overflow-y-auto bg-slate-900/40 p-4 backdrop-blur-sm"
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
@@ -56,6 +71,15 @@ export default function PathologyDetail({ pathologyId, onClose, onOpen }) {
       <div className="print-full my-8 w-full max-w-3xl rounded-2xl bg-white shadow-2xl">
         <header className="flex items-start justify-between gap-4 border-b border-slate-100 p-6">
           <div className="space-y-2">
+            {previous && onBack && (
+              <button
+                type="button"
+                onClick={onBack}
+                className="no-print inline-flex items-center gap-1.5 rounded-full bg-indigo-50 px-3 py-1 text-xs font-semibold text-indigo-700 transition hover:bg-indigo-100"
+              >
+                ← Retour à {previous.nom}
+              </button>
+            )}
             <h2 className="text-2xl font-bold text-slate-900">{p.nom}</h2>
             {(p.synonymes ?? []).length > 0 && (
               <p className="text-sm italic text-slate-500">
@@ -254,6 +278,7 @@ export default function PathologyDetail({ pathologyId, onClose, onOpen }) {
                           Différentiel
                         </span>
                       )}
+                      <span className="ml-1 font-semibold text-indigo-500">→</span>
                     </span>
                   </button>
                 ))}
