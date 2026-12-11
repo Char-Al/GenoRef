@@ -70,7 +70,7 @@ function computeNext(card, rating, now) {
   return next;
 }
 
-export function rateCard(id, rating) {
+export function rateCard(id, rating, { dueNow = false } = {}) {
   const progress = loadProgress();
   const now = Date.now();
   const card = progress[id] ?? {
@@ -83,6 +83,7 @@ export function rateCard(id, rating) {
   };
   const next = computeNext(card, rating, now);
   if (!next) return null;
+  if (dueNow) next.due = now;
   progress[id] = next;
   persist(progress);
   return next;

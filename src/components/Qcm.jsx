@@ -110,7 +110,8 @@ export default function Qcm() {
     (index) => {
       if (!queue || finished || picked !== null || !current) return;
       const correct = index === current.answer;
-      rateCard(current.id, correct ? "good" : "again");
+      if (correct) rateCard(current.id, "good");
+      else rateCard(current.id, "again", { dueNow: true });
       setProgressTick((t) => t + 1);
       setSession((s) => ({
         correct: s.correct + (correct ? 1 : 0),

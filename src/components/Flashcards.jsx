@@ -65,7 +65,7 @@ export default function Flashcards() {
   const rate = useCallback(
     (rating) => {
       if (!queue || finished || !current) return;
-      rateCard(current.id, rating);
+      rateCard(current.id, rating, rating === "again" ? { dueNow: true } : {});
       setSessionCounts((c) => ({ ...c, [rating]: (c[rating] ?? 0) + 1 }));
       setProgress(deckStats(pathologies));
       setPos((i) => i + 1);
