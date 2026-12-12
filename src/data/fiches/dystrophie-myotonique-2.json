@@ -1,0 +1,95 @@
+{
+  "id": "dystrophie-myotonique-2",
+  "nom": "Dystrophie myotonique type 2 (DM2)",
+  "synonymes": [
+    "DM2",
+    "Myopathie myotonique proximale",
+    "PROMM",
+    "Dystrophie myotonique de type Ricker"
+  ],
+  "omim": "602668",
+  "orpha": "ORPHA606",
+  "resume": "Expansion CCTG du gène CNBP (3q21), transmission dominante ; myopathie proximale, myotonie et atteintes multisystémiques plus modérées que la DM1, sans forme congénitale ni anticipation marquée.",
+  "transmission": "AD",
+  "prevalence": "≈ 1 / 10 000 en Europe (sous-estimée) ; plus fréquente en Allemagne et dans le nord de l'Europe",
+  "ageApparition": "Adulte (20-60 ans), classiquement plus tardif que la DM1",
+  "genes": [
+    {
+      "symbol": "CNBP",
+      "nom": "CCHC-Type Zinc Nucleic Acid Binding Protein (ex-ZNF9)",
+      "locus": "3q21.3",
+      "role": "Protéine de liaison aux ARN et à l'ADN, impliquée dans la traduction et le métabolisme cellulaire",
+      "mecanisme": "Expansion d'un quadruplet CCTG en intron 1 (75 à plus de 11 000 répétitions ; norme < 75) → ARN toxique séquestrant MBNL, même mécanisme d'ARN toxique que la DM1"
+    }
+  ],
+  "mecanisme": "ARN toxique issus de l'expansion CCTG → séquestration de la protéine MBNL et dysrégulation de l'épissage alternatif (splicing) → myotonie, cataracte, atteintes musculaires et multisystémiques ; pas de toxicité de la protéine CNBP elle-même.",
+  "penetrance": "Complète mais expressivité variable et début tardif fréquent",
+  "anticipation": "Non typique (contrairement à la DM1) : l'expansion CCTG est assez stable à la transmission ; l'agrandissement maternel est possible mais sans forme congénitale",
+  "signesCles": [
+    "Myopathie proximale et axiale (flexeurs du cou, fléchisseurs des doigts), dominante dans les formes PROMM",
+    "Myotonie modérée (prise de la main, percussion) parfois difficile à mettre en évidence",
+    "Cataracte sous-capsulaire postérieure précoce (signe quasi constant avec l'âge)",
+    "Douleurs musculaires, fatigue chronique",
+    "Atteintes multisystémiques : diabète, cardiopathie rythmique, hypersomnie, dysfonction thyroïdienne"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    }
+  ],
+  "diagnostic": "Adulte + myotonie/cataracte + atteinte proximale → PCR et Southern blot de l'expansion CCTG de CNBP ; l'EMG montre des décharges myotoniques ; à distinguer de la DM1 (test DMPK négatif avant de conclure).",
+  "tests": [
+    {
+      "nom": "PCR + Southern blot CNBP",
+      "detail": "Détection et estimation de la taille de l'expansion CCTG (75 à plusieurs milliers de répétitions)"
+    },
+    {
+      "nom": "Électromyogramme",
+      "detail": "Décharges myotoniques, parfois moins marquées que dans la DM1"
+    },
+    {
+      "nom": "Bilan multisystémique",
+      "detail": "Glycémie/HbA1c, ECG-Holter, échographie cardiaque, dosage TSH, bilan ophtalmologique (cataracte)"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "dystrophie-myotonique-1",
+    "lgmd-r1-calpainopathie",
+    "maladie-de-kennedy"
+  ],
+  "priseEnCharge": [
+    "Suivi cardiaque systématique (ECG annuel, Holter) du fait du risque de trouble du rythme",
+    "Dépistage et traitement du diabète et des troubles endocriniens",
+    "Kinésithérapie douce, orthèses si atteinte distale",
+    "Prise en charge de la douleur musculaire et de la fatigue (mexilétine pour la myotonie, à évaluer)",
+    "Information génétique : pas d'anticipation marquée, mais transmission dominante à 50 %"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "50 % si un parent est porteur ; l'expansion est relativement stable, l'agrandissement à la transmission est possible mais sans forme congénitale (contrairement à la DM1).",
+    "diagnosticPrenatal": "Possible si le variant familial est connu ; rarement demandé (début tardif, évolution lentement progressive).",
+    "depistageFamilial": "Test prédictif possible pour les apparentés adultes ; à encadrer en consultation de conseil génétique (pas de traitement curatif)."
+  },
+  "groupes": ["Neuromusculaire", "Expansion de répétitions"],
+  "tags": [
+    "Musculaire",
+    "Cardiovasculaire",
+    "Endocrinien",
+    "ARN toxique"
+  ],
+  "references": [
+    {
+      "label": "OMIM 602668",
+      "url": "https://omim.org/entry/602668"
+    },
+    {
+      "label": "Orphanet ORPHA606",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=606"
+    },
+    {
+      "label": "GeneReviews — Myotonic Dystrophy Type 2",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1466/"
+    }
+  ],
+  "aRetenir": "DM2 = même mécanisme d'ARN toxique que la DM1 (expansion CCTG de CNBP au lieu de CTG de DMPK), mais tableau proximal, plus tardif, sans forme congénitale ni anticipation marquée. Cataracte + myotonie + proximal chez l'adulte → pensez DM2 et testez CNBP si DMPK est négatif."
+}

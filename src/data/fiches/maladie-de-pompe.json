@@ -1,0 +1,100 @@
+{
+  "id": "maladie-de-pompe",
+  "nom": "Maladie de Pompe (glycogénose II)",
+  "synonymes": [
+    "Glycogénose de type II",
+    "Déficit en alpha-glucosidase acide",
+    "Déficit en GAA",
+    "Glycogénose lysosomiale"
+  ],
+  "omim": "232300",
+  "orpha": "ORPHA365",
+  "resume": "Glycogénose lysosomiale par déficit en alpha-glucosidase acide (GAA) ; deux formes — infantile cardiomyopathique sévère et tardive myopathie proximale — traitées par enzymothérapie substitutive.",
+  "transmission": "AR",
+  "prevalence": "≈ 1 / 40 000 (toutes formes) ; la forme infantile est plus fréquente dans certaines populations",
+  "ageApparition": "Forme infantile : premiers mois ; forme tardive : enfance à âge adulte (30-60 ans)",
+  "genes": [
+    {
+      "symbol": "GAA",
+      "nom": "Alpha-Glucosidase Acide",
+      "locus": "17q25.2-q25.3",
+      "role": "Enzyme lysosomale dégradant le glycogène en glucose (alpha-1,4 et alpha-1,6 glucosidase)",
+      "mecanisme": "Variants bialléliques perte de fonction ; variant c.-32-13T>G fréquent dans la forme tardive (allèle « sévère » + allèle « tardif »)"
+    }
+  ],
+  "mecanisme": "Accumulation lysosomale de glycogène dans les fibres musculaires (surtout type I) → vacuoles autophagiques, dysfonction contractile et apoptose ; le cœur et le muscle squelettique proximal sont les plus touchés.",
+  "penetrance": "Complète pour les variants sévères bialléliques ; expressivité variable pour les allèles tardifs",
+  "anticipation": null,
+  "signesCles": [
+    "Forme infantile : hypotonie, cardiomyopathie hypertrophique massive, détresse respiratoire, difficultés de succion",
+    "Forme tardive : myopathie proximale progressive (marche dandy, difficultés d'escaliers), atteinte des muscles axiaux (scoliose, lordose)",
+    "Insuffisance respiratoire restrictive souvent précoce (diaphragme) dans la forme tardive",
+    "Vasculopathie basilaire (anévrysmes intracrâniens) possible dans les formes tardives",
+    "CK modérément élevée"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    },
+    {
+      "id": "HP:0001638",
+      "label": "Cardiomyopathie"
+    }
+  ],
+  "diagnostic": "Dosage de l'activité GAA sur goutte de sang séchée (dépistage néonatal) ou leucocytes/lymphocytes → confirmation par biologie moléculaire GAA ; la biopsie musculaire (vacuoles PAS+) n'est plus nécessaire.",
+  "tests": [
+    {
+      "nom": "Dosage d'activité GAA",
+      "detail": "Sur sang séché (dépistage néonatal) ou leucocytes ; activité résiduelle < 5 % (infantile) ou partielle (tardive)"
+    },
+    {
+      "nom": "Séquençage GAA",
+      "detail": "Identification des deux variants, utile pour le conseil génétique et la prévision du phénotype"
+    },
+    {
+      "nom": "Échographie/IRM cardiaque",
+      "detail": "Cardiomyopathie hypertrophique de la forme infantile, à surveiller sous traitement"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "maladie-de-mcardle",
+    "lgmd-r1-calpainopathie",
+    "myopathie-de-becker"
+  ],
+  "priseEnCharge": [
+    "Enzymothérapie substitutive (alglucosidase alfa, IV toutes les 2 semaines) : AMM pour toutes les formes, efficace surtout si précoce",
+    "Dépistage néonatal de la maladie de Pompe (généralisé en France) pour traiter avant l'atteinte cardiaque",
+    "Suivi cardiologique (forme infantile) et respiratoire (épreuves fonctionnelles, VNI) systématique",
+    "Kinésithérapie respiratoire et motrice adaptée",
+    "Prise en charge diététique (hypocalorique dans la forme infantile, fréquence des repas)"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "25 % pour chaque grossesse si les deux parents sont porteurs ; corrélation génotype-phénotype utile (allèles sévères vs tardifs) pour prévoir la sévérité.",
+    "diagnosticPrenatal": "Possible si les deux variants sont connus : dosage d'activité GAA ou biologie moléculaire sur trophoblaste/amniocytes.",
+    "depistageFamilial": "Test enzymatique et/ou moléculaire chez les apparentés ; le conjoint de la fratrie peut être dépisté avant une grossesse (fréquence des porteurs ~1/100)."
+  },
+  "groupes": ["Neuromusculaire"],
+  "tags": [
+    "Musculaire",
+    "Cardiovasculaire",
+    "Respiratoire",
+    "Métabolique",
+    "Traitement ciblé"
+  ],
+  "references": [
+    {
+      "label": "OMIM 232300",
+      "url": "https://omim.org/entry/232300"
+    },
+    {
+      "label": "Orphanet ORPHA365",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=365"
+    },
+    {
+      "label": "GeneReviews — Pompe Disease",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1261/"
+    }
+  ],
+  "aRetenir": "Deux visages de la maladie de Pompe : nourrisson cardiomyopathique (urgence, dépistage néonatal) et adulte myopathie proximale + atteinte diaphragmatique précoce. Le dosage GAA sur carton (goutte de sang séchée) est le test simple à connaître — l'enzymothérapie a changé le pronostic."
+}

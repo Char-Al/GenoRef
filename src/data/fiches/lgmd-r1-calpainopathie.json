@@ -1,0 +1,94 @@
+{
+  "id": "lgmd-r1-calpainopathie",
+  "nom": "LGMD R1 (calpaïnopathie, ex-LGMD2A)",
+  "synonymes": [
+    "LGMD2A",
+    "Calpaïnopathie",
+    "Dystrophie musculaire des ceintures type 2A",
+    "Déficit en calpaïne-3"
+  ],
+  "omim": "253600",
+  "orpha": "ORPHA267",
+  "resume": "Dystrophie musculaire des ceintures récessive par déficit en calpaïne-3 (CAPN3), forme la plus fréquente de LGMD en Europe (~40 %) ; atteinte proximale symétrique, hypotrophie des ischio-jambiers.",
+  "transmission": "AR",
+  "prevalence": "≈ 1 / 15 000 à 1 / 50 000 selon les populations ; ~40 % des LGMD en Europe",
+  "ageApparition": "2 à 40 ans, le plus souvent adolescence ou adulte jeune",
+  "genes": [
+    {
+      "symbol": "CAPN3",
+      "nom": "Calpaïne-3 (calpaine musculaire spécifique)",
+      "locus": "15q15.1-q21.1",
+      "role": "Protéase calcium-dépendante spécifique du muscle, rôle dans le turnover des protéines sarcomériques",
+      "mecanisme": "Variants bialléliques perte de fonction (missense, non-sens, épissage) → déficit enzymatique et désorganisation sarcomérique"
+    }
+  ],
+  "mecanisme": "Absence de calpaïne-3 → perturbation du remaniement des protéines du sarcomère → atrophie et dystrophie musculaire progressive, prédominant aux ceintures et aux ischio-jambiers, sans atteinte cardiaque significative.",
+  "penetrance": "Complète à l'âge adulte ; expressivité variable selon les variants",
+  "anticipation": null,
+  "signesCles": [
+    "Faiblesse proximale symétrique des membres (marche dandy, difficulté à monter les escaliers)",
+    "Hypotrophie marquée des ischio-jambiers et des muscles postérieurs de cuisse",
+    "Scapulae alatae, hyperlordose lombaire",
+    "Réflexes ostéotendineux conservés longtemps",
+    "CK élevée (5 à 80 fois la normale), pas d'atteinte cardiaque"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    }
+  ],
+  "diagnostic": "Myopathie des ceintures + CK élevée → panel génétique LGMD (diagnostic moléculaire de première intention) ; le Western blot calpaïne-3 sur biopsie (absence de bande 94 kDa) oriente, mais la confirmation est génétique.",
+  "tests": [
+    {
+      "nom": "Panel génétique LGMD",
+      "detail": "Séquençage haut débit des gènes de LGMD, incluant CAPN3 ; méthode de référence"
+    },
+    {
+      "nom": "Western blot calpaïne-3",
+      "detail": "Absence ou réduction de la bande 94 kDa sur la biopsie musculaire, oriente le diagnostic"
+    },
+    {
+      "nom": "Imagerie musculaire (IRM)",
+      "detail": "Atrophie prédominante des ischio-jambiers et muscles adducteurs, très évocatrice du profil calpaïnopathie"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "myopathie-de-becker",
+    "maladie-de-pompe",
+    "dystrophie-facio-scapulo-humerale"
+  ],
+  "priseEnCharge": [
+    "Kinésithérapie douce, maintien de la mobilité articulaire (pas de renforcement intensif)",
+    "Appareillage et ergothérapie selon l'évolution",
+    "Suivi respiratoire dans les formes évoluées",
+    "Aucun traitement spécifique actuellement ; recherche sur la thérapie génique en cours",
+    "Information génétique et planification familiale"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "25 % pour chaque grossesse si les deux parents sont hétérozygotes ; l'enfant atteint transmet un allèle muté (les enfants seront porteurs si l'autre parent est sain).",
+    "diagnosticPrenatal": "Possible si les deux variants familiaux sont connus ; rarement demandé (début variable, évolution lente).",
+    "depistageFamilial": "Analyse des deux variants chez les apparentés ; test prédictif possible (pas de traitement préventif) à encadrer en consultation de conseil génétique."
+  },
+  "groupes": ["Neuromusculaire"],
+  "tags": [
+    "Musculaire",
+    "Ceintures",
+    "Récessive"
+  ],
+  "references": [
+    {
+      "label": "OMIM 253600",
+      "url": "https://omim.org/entry/253600"
+    },
+    {
+      "label": "Orphanet ORPHA267",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=267"
+    },
+    {
+      "label": "GeneReviews — Limb-Girdle Muscular Dystrophy Overview",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK3213/"
+    }
+  ],
+  "aRetenir": "LGMD la plus fréquente en Europe (~40 %) : CAPN3, autosomique récessive. CK élevée, ischio-jambiers très atrophiés à l'IRM, pas d'atteinte cardiaque — clé pour différencier des autres LGMD et de Becker."
+}

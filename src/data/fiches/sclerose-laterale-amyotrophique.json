@@ -1,0 +1,115 @@
+{
+  "id": "sclerose-laterale-amyotrophique",
+  "nom": "Sclérose latérale amyotrophique (forme familiale)",
+  "synonymes": [
+    "SLA",
+    "Maladie de Charcot",
+    "Maladie du motoneurone",
+    "SLF (forme familiale)"
+  ],
+  "omim": "105400",
+  "orpha": "ORPHA803",
+  "resume": "Dégénérescence des motoneurones centraux et périphériques ; 5-10 % des SLA sont familiales (C9orf72, SOD1, TARDBP, FUS), transmission le plus souvent autosomique dominante.",
+  "transmission": "AD",
+  "prevalence": "≈ 3-5 / 100 000 (toutes formes) ; 5-10 % des SLA sont familiales",
+  "ageApparition": "Adulte (50-70 ans) ; les formes C9orf72 débutent plus tard et associent volontiers démence fronto-temporale",
+  "genes": [
+    {
+      "symbol": "C9orf72",
+      "nom": "Chromosome 9 Open Reading Frame 72",
+      "locus": "9p21.2",
+      "role": "Régulation du trafic endosomal et de l'autophagie",
+      "mecanisme": "Expansion d'un hexanucléotide GGGGCC (plusieurs centaines à milliers de répétitions) ; première cause de SLA familiale (~40 %) et de DFT+SLA"
+    },
+    {
+      "symbol": "SOD1",
+      "nom": "Superoxide Dismutase 1",
+      "locus": "21q22.11",
+      "role": "Enzyme antioxydante cytosolique",
+      "mecanisme": "Variants missense avec effet toxique de gain de fonction ; ~20 % des SLA familiales"
+    },
+    {
+      "symbol": "TARDBP",
+      "nom": "TDP-43",
+      "locus": "1p36.22",
+      "role": "Protéine de liaison à l'ARN",
+      "mecanisme": "Variants missense, agrégats cytoplasmiques de TDP-43"
+    },
+    {
+      "symbol": "FUS",
+      "nom": "Fused in Sarcoma",
+      "locus": "16p11.2",
+      "role": "Protéine de liaison à l'ARN nucléaire",
+      "mecanisme": "Variants missense, formes juvéniles agressives"
+    }
+  ],
+  "mecanisme": "Aggrégation protéique toxique, stress oxydatif et dysfonction mitochondriale → dégénérescence du motoneurone central (voies pyramidales) et périphérique (cornes antérieures), sans atteinte sensitive ni sphère intellectuelle (hors C9orf72).",
+  "penetrance": "Dépendante de l'âge et du gène : quasi complète pour SOD1 et FUS après 70 ans, incomplète pour C9orf72 (l'échappement est fréquent)",
+  "anticipation": null,
+  "signesCles": [
+    "Syndrome du motoneurone central (spasticité, ROT vifs, Babinski) et périphérique (amyotrophie, fasciculations, crampes)",
+    "Début limbique (mains, pieds) ou bulbaire (dysarthrie, dysphagie)",
+    "Absence d'atteinte sensitive, oculomotrice et sphinctérienne",
+    "Dyspnée d'insuffisance respiratoire restrictive",
+    "Démence fronto-temporale associée (dans ~50 % des SLA C9orf72)"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    }
+  ],
+  "diagnostic": "Diagnostic clinique (syndrome du motoneurone central et périphérique, sans atteinte sensitive) + EMG — exclusion des autres causes ; recherche génétique si antécédents familiaux ou début jeune : panel SLA (C9orf72 par PCR repeat-primed, SOD1, TARDBP, FUS…).",
+  "tests": [
+    {
+      "nom": "Analyse C9orf72",
+      "detail": "Détection de l'expansion GGGGCC par PCR repeat-primed (test de première intention en cas de forme familiale)"
+    },
+    {
+      "nom": "Panel SLA haut débit",
+      "detail": "Séquençage de SOD1, TARDBP, FUS et autres gènes de SLA si C9orf72 négatif"
+    },
+    {
+      "nom": "Électromyogramme",
+      "detail": "Traces de dénervation active dans plusieurs territoires ; normalise la classification d'El Escorial"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "maladie-de-kennedy",
+    "amyotrophie-spinale-5q",
+    "myasthenie-congenitale"
+  ],
+  "priseEnCharge": [
+    "Riluzole (ralentit modestement l'évolution) ; édaravone et thérapies antisens (tofersen pour les SLA SOD1) selon les cas",
+    "Suivi pluridisciplinaire en centre de référence SLA (consultation mémoire, kiné, orthophoniste, nutritionniste)",
+    "Assistance respiratoire (VNI), gastrostomie si perte de poids/dysphagie",
+    "Soutien psychologique et soins palliatifs précoces",
+    "Conseil génétique systématique dans les formes familiales (et recherche des variants même sans antécédent si début jeune)"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "50 % pour un parent porteur d'un variant dominant ; pénétrance incomplète pour C9orf72 (un apparenté porteur peut rester asymptomique) — annuaire de risque à personnaliser.",
+    "diagnosticPrenatal": "Techniquement possible si le variant familial est identifié, mais rarement demandé (début tardif, absence de traitement curatif) ; DPI à discuter.",
+    "depistageFamilial": "Test prédictif possible pour les variants à pénétrance élevée (SOD1, FUS) avec protocole pluridisciplinaire ; à proposer avec grande prudence et selon les volontés de la famille."
+  },
+  "groupes": ["Neuromusculaire", "Expansion de répétitions"],
+  "tags": [
+    "Neurologique",
+    "Respiratoire",
+    "C9orf72"
+  ],
+  "references": [
+    {
+      "label": "OMIM 105400",
+      "url": "https://omim.org/entry/105400"
+    },
+    {
+      "label": "Orphanet ORPHA803",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=803"
+    },
+    {
+      "label": "GeneReviews — Amyotrophic Lateral Sclerosis Overview",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1201/"
+    }
+  ],
+  "aRetenir": "SLA = motoneurone central + périphérique, sans atteinte sensitive. 5-10 % familiales : C9orf72 (expansion, associée à la DFT) > SOD1 > TARDBP/FUS. Penser à proposer une consultation de conseil génétique dès qu'il y a un antécédent ou un début jeune."
+}

@@ -1,0 +1,97 @@
+{
+  "id": "myopathie-de-becker",
+  "nom": "Dystrophie musculaire de Becker",
+  "synonymes": [
+    "BMD",
+    "Dystrophinopathie de Becker",
+    "Dystrophie musculaire bénigne de Becker-Kiener"
+  ],
+  "omim": "300376",
+  "orpha": "ORPHA98895",
+  "resume": "Dystrophinopathie liée à l'X par mutations in-frame de DMD, plus tardive et moins sévère que la maladie de Duchenne ; myopathie proximale, cardiomyopathie et hyper-CKémie.",
+  "transmission": "XLR",
+  "prevalence": "≈ 1 / 18 000 à 1 / 31 000 garçons nouveau-nés",
+  "ageApparition": "Enfance à adolescence (crampes, intolérance à l'effort), parfois à l'âge adulte (cardiomyopathie isolée)",
+  "genes": [
+    {
+      "symbol": "DMD",
+      "nom": "Dystrophine",
+      "locus": "Xp21.2",
+      "role": "Protéine du cytosquelette reliant l'actine au complexe dystrophine-glycoprotéine",
+      "mecanisme": "Mutations in-frame (délétions/duplications d'exons ou faux-sens) → dystrophine tronquée mais partiellement fonctionnelle, à la différence de la maladie de Duchenne (mutations out-of-frame)"
+    }
+  ],
+  "mecanisme": "Dystrophine réduite en quantité et/ou taille → fragilité membranaire modérée des fibres musculaires → nécrose et régénération lente ; atteinte myocardique possible (dystrophinopathie cardiaque isolée).",
+  "penetrance": "Complète chez l'homme ; les femmes conductrices peuvent présenter une cardiomyopathie (suivi nécessaire)",
+  "anticipation": null,
+  "signesCles": [
+    "Faiblesse musculaire proximale progressive (marche conservée au-delà de 16 ans)",
+    "Crampes et myoglobinuries à l'effort dès l'enfance",
+    "Hypertrophie des mollets",
+    "Cardiomyopathie dilatée (peut précéder l'atteinte musculaire)",
+    "Hyper-CKémie 10 à 100 fois la normale"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    },
+    {
+      "id": "HP:0001638",
+      "label": "Cardiomyopathie"
+    }
+  ],
+  "diagnostic": "Hyper-CKémie + clinique → analyse génétique DMD : MLPA (délétions/duplications, ~70 %) puis séquençage ; le pronostic (Duchenne vs Becker) repose sur la lecture de la mutation (in-frame vs out-of-frame) et la biologie (dystrophine partielle).",
+  "tests": [
+    {
+      "nom": "MLPA DMD",
+      "detail": "Détecte les délétions et duplications d'exons (~70 % des dystrophinopathies)"
+    },
+    {
+      "nom": "Séquençage DMD",
+      "detail": "Identifie les variants ponctuels, splicing et petites indels"
+    },
+    {
+      "nom": "Biopsie musculaire",
+      "detail": "Immunohistochimie : dystrophine diminuée et/ou de taille anormale (au lieu d'absente dans DMD)"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "duchenne",
+    "lgmd-r1-calpainopathie",
+    "maladie-de-pompe"
+  ],
+  "priseEnCharge": [
+    "Suivi cardiologique systématique (ECG, échographie, IRM) et traitement de l'insuffisance cardiaque (IEC, bêtabloquants)",
+    "Kinésithérapie, maintien d'une activité physique adaptée (éviter le sport intensif en hyper-CKémie)",
+    "Suivi orthopédique et respiratoire (dans les formes évoluées)",
+    "Corticoïdes et thérapies modifiant la progression moins systématiques que dans DMD, à discuter au cas par cas",
+    "Information sur les agents anesthésiques et myotoxiques (statines) à éviter"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "50 % de garçons atteints et 50 % de filles conductrices si la mère est conductrice ; ~30 % des cas sont de novo (mosaïque germinative possible).",
+    "diagnosticPrenatal": "Détermination du sexe fœtal puis test moléculaire si garçon, si la mutation familiale est connue ; DPI possible.",
+    "depistageFamilial": "Test des femmes de la lignée maternelle (sœurs, tantes) et suivi cardiologique des conductrices confirmées."
+  },
+  "groupes": ["Neuromusculaire"],
+  "tags": [
+    "Musculaire",
+    "Cardiovasculaire",
+    "Lié à l'X"
+  ],
+  "references": [
+    {
+      "label": "OMIM 300376",
+      "url": "https://omim.org/entry/300376"
+    },
+    {
+      "label": "Orphanet ORPHA98895",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=98895"
+    },
+    {
+      "label": "GeneReviews — Dystrophinopathies",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1219/"
+    }
+  ],
+  "aRetenir": "Becker = dystrophinopathie « in-frame » : même gène que Duchenne, mais dystrophine partielle → marche conservée au-delà de 16 ans et cardiomyopathie pouvant dominer le tableau. Ne jamais oublier le suivi cardiaque des conductrices."
+}

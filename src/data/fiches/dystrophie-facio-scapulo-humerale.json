@@ -1,0 +1,100 @@
+{
+  "id": "dystrophie-facio-scapulo-humerale",
+  "nom": "Dystrophie facio-scapulo-humérale",
+  "synonymes": [
+    "FSHD",
+    "Maladie de Landouzy-Dejerine",
+    "FSHD1 (délétion D4Z4) / FSHD2 (SMCHD1)"
+  ],
+  "omim": "158900",
+  "orpha": "ORPHA269",
+  "resume": "Myopathie par expression toxique de DUX4 dans le muscle (contraction du tandem D4Z4 en 4q35 sur un haplotype permissif 4qA) ; atteinte topographique singulière : face, épaules, humérus, souvent asymétrique.",
+  "transmission": "AD",
+  "prevalence": "≈ 1 / 8 000 à 1 / 15 000",
+  "ageApparition": "Adolescence ou adulte jeune (souvent 15-30 ans) ; expressivité très variable selon l'âge",
+  "genes": [
+    {
+      "symbol": "D4Z4",
+      "nom": "Répétition en tandem D4Z4 (locus DUX4)",
+      "locus": "4q35.2",
+      "role": "Séquence répétée méthylation-sensible hébergeant le gène DUX4 (facteur de transcription germinatif)",
+      "mecanisme": "FSHD1 : contraction à < 10 répétitions (norme 11-150) sur un haplotype permissif 4qA → hypométhylation → expression ectopique de DUX4 toxique"
+    },
+    {
+      "symbol": "SMCHD1",
+      "nom": "Structural Maintenance of Chromosomes Hinge Domain Containing 1",
+      "locus": "18p11.32",
+      "role": "Régulateur de la méthylation des régions télomériques",
+      "mecanisme": "FSHD2 : variants bialléliques (SMCHD1 + contraction D4Z4 légère) → hypométhylation D4Z4 et expression de DUX4"
+    }
+  ],
+  "mecanisme": "DUX4 exprimé ectopiquement dans les noyaux musculaires → activation de gènes germinatifs et rétroéléments → stress oxydatif, apoptose des fibres musculaires, avec une topographie caractéristique (faciale, scapulaire, humérale, puis abdominale et distale).",
+  "penetrance": "Incomplète (~30 % des porteurs non manifestants) et expressivité très variable, même intrafamiliale",
+  "anticipation": null,
+  "signesCles": [
+    "Atteinte faciale : sourire en « trait », difficulté à siffler, fermer les yeux",
+    "Atteinte scapulaire : scapulae alatae (décollement des omoplates), impossibilité de porter les bras",
+    "Atteinte humérale : biceps/triceps touchés avant l'avant-bras (déficit « huméral »)",
+    "Asymétrie frappante entre les deux côtés",
+    "Atteinte abdominale (ventre proéminent), pied creux, très rarement respiratoire"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    }
+  ],
+  "diagnostic": "Clinique évocatrice (topographie facio-scapulo-humérale, asymétrie) → biologie moléculaire : étude du locus D4Z4 (Southern blot / méthode d'évaluation de la méthylation) pour FSHD1 ; séquençage SMCHD1 si négatif (FSHD2).",
+  "tests": [
+    {
+      "nom": "Étude D4Z4 (Southern blot / BSS)",
+      "detail": "Mesure de la taille du fragment D4Z4 (< 10 répétitions = FSHD1) et de l'haplotype 4qA, évaluation de la méthylation"
+    },
+    {
+      "nom": "Séquençage SMCHD1",
+      "detail": "Recherche des variants bialléliques quand le test D4Z4 est négatif ou discordant (FSHD2)"
+    },
+    {
+      "nom": "Biologie musculaire",
+      "detail": "CK normale ou modérément élevée, biopsie non spécifique ; pas indispensable au diagnostic"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "myopathie-cores-centraux",
+    "lgmd-r1-calpainopathie",
+    "charcot-marie-tooth-1a"
+  ],
+  "priseEnCharge": [
+    "Kinésithérapie adaptée (renforcement modéré ; éviter l'hyper-sollicitation)",
+    "Chirurgie de stabilisation scapulaire (arthrodèse scapulothoracique) dans les cas sélectionnés",
+    "Suivi respiratoire (formes rares avec atteinte diaphragmatique) et ophtalmologique (sécrétions lacrymales réduites)",
+    "Appareillage (orthèses, corset) et ergothérapie",
+    "Information génétique : pénétrance incomplète et expressivité variable, à expliquer clairement aux familles"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "50 % si un parent est porteur, mais pénétrance incomplète (~30 % d'asymptomatiques) et expressivité très variable — un test génétique chez le parent est nécessaire pour affiner le risque ; ~10-30 % de novo.",
+    "diagnosticPrenatal": "Possible si le variant familial est identifié ; à discuter avec précaution vu la variabilité du pronostic.",
+    "depistageFamilial": "Test prédictif possible dès l'âge adulte (pas de traitement préventif) ; à encadrer avec une consultation de conseil génétique."
+  },
+  "groupes": ["Neuromusculaire"],
+  "tags": [
+    "Musculaire",
+    "Épigénétique",
+    "Pénétrance incomplète"
+  ],
+  "references": [
+    {
+      "label": "OMIM 158900",
+      "url": "https://omim.org/entry/158900"
+    },
+    {
+      "label": "Orphanet ORPHA269",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=269"
+    },
+    {
+      "label": "GeneReviews — FSHD Overview",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1843/"
+    }
+  ],
+  "aRetenir": "Scapulae alatae + atteinte faciale + asymétrie = FSHD. Mécanisme épigénétique : contraction D4Z4 (< 10 répétitions sur haplotype 4qA) → DUX4 toxique. Pénétrance incomplète ~70 % : absence de signes chez un parent n'élimine pas la transmission dominante."
+}

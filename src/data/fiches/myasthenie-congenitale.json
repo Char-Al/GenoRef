@@ -1,0 +1,118 @@
+{
+  "id": "myasthenie-congenitale",
+  "nom": "Syndrome myasthénique congénital",
+  "synonymes": [
+    "SMC",
+    "Myasthénie congénitale",
+    "Congenital Myasthenic Syndrome (CMS)"
+  ],
+  "omim": "608931",
+  "orpha": "ORPHA590",
+  "resume": "Groupe hétérogène de maladies de la transmission neuromusculaire (gènes CHRNE, COLQ, CHAT, DOK7…) à début infantile ou congénital ; à distinguer de la myasthénie auto-immune : pas d'anticorps, traitement dépendant du sous-type génétique.",
+  "transmission": "AR",
+  "prevalence": "≈ 1 / 200 000 à 1 / 500 000 (sous-estimée)",
+  "ageApparition": "Néonatale (hypotonie, difficultés de succion, syndrome du bébé mou) à l'enfance ; parfois découverte à l'âge adulte",
+  "genes": [
+    {
+      "symbol": "CHRNE",
+      "nom": "Sous-unité epsilon du récepteur à l'acétylcholine",
+      "locus": "17p13.2",
+      "role": "Composant du récepteur nicotinique postsynaptique à l'acétylcholine (plaque motrice)",
+      "mecanisme": "Variants perte de fonction → déficit en récepteurs postsynaptiques (forme la plus fréquente)"
+    },
+    {
+      "symbol": "COLQ",
+      "nom": "Sous-unité d'ancrage de l'acétylcholinestérase",
+      "locus": "3p25.1",
+      "role": "Ancrage de l'acétylcholinestérase dans la fente synaptique",
+      "mecanisme": "Variants perte de fonction → excès d'acétylcholine et dégradation du récepteur (myasthénie synaptique)"
+    },
+    {
+      "symbol": "CHAT",
+      "nom": "Choline acétyltransférase",
+      "locus": "10q11.23",
+      "role": "Synthèse de l'acétylcholine dans le nerf présynaptique",
+      "mecanisme": "Variants perte de fonction → épisodes apnéiques récurrents (déficit présynaptique)"
+    },
+    {
+      "symbol": "DOK7",
+      "nom": "Docking protein 7",
+      "locus": "4p16.3",
+      "role": "Protéine adaptatrice de la maturation de la plaque motrice",
+      "mecanisme": "Variants perte de fonction → petite plaque motrice, faiblesse proximale prédominante"
+    }
+  ],
+  "mecanisme": "Défaut de transmission neuromusculaire selon le compartiment atteint : présynaptique (CHAT), synaptique (COLQ), postsynaptique (CHRNE, RAPSN) ou de maturation (DOK7) → faiblesse fluctuant à l'effort, sans destruction auto-immune.",
+  "penetrance": "Complète pour la plupart des variants bialléliques ; expressivité variable selon le gène",
+  "anticipation": null,
+  "signesCles": [
+    "Faiblesse musculaire fluctuante aggravée par l'effort (fatigabilité)",
+    "Début néonatal : hypotonie, difficultés de succion, syndrome du bébé mou, détresse respiratoire",
+    "Ptosis et ophtalmoparésie fréquentes",
+    "Épisodes apnéiques/crisi respiratoires (formes CHAT)",
+    "Pas d'anticorps anti-récepteur ni anti-MuSK (contrairement à la myasthénie auto-immune)"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001252",
+      "label": "Hypotonie"
+    },
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    }
+  ],
+  "diagnostic": "Fatigabilité + début infantile + anticorps négatifs → EMG avec stimulation répétitive (décrément typique) → panel génétique des syndromes myasthéniques congénitaux (plus de 30 gènes connus) ; la biopsie n'est pas systématique.",
+  "tests": [
+    {
+      "nom": "Panel génétique SMC",
+      "detail": "Séquençage haut débit des gènes de la transmission neuromusculaire (CHRNE, COLQ, CHAT, DOK7, RAPSN…) ; méthode de référence"
+    },
+    {
+      "nom": "EMG à stimulation répétitive",
+      "detail": "Décrément (> 10 %) de l'amplitude de la réponse motrice à basse fréquence, corrigé partiellement après effort"
+    },
+    {
+      "nom": "Dosage des anticorps",
+      "detail": "Négatif (anti-AChR, anti-MuSK, anti-LRP4) : point clé pour exclure une myasthénie auto-immune"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "myopathie-cores-centraux",
+    "amyotrophie-spinale-5q"
+  ],
+  "priseEnCharge": [
+    "Traitement selon le sous-type : pyridostigmine (utile dans CHRNE, CHAT), salbutamol/éphédrine (efficace dans DOK7, COLQ) — un traitement peut être néfaste selon le gène",
+    "Information anesthésique : prudence avec les curares, ventilation postopératoire",
+    "Kinésithérapie respiratoire et suivi ORL/orthophonique (déglutition)",
+    "Éducation à reconnaître les crises de détresse respiratoire (formes CHAT notamment)",
+    "Suivi pluridisciplinaire en centre de référence des maladies neuromusculaires (FILNEMUS)"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "25 % pour la plupart des sous-types (autosomique récessif) ; rarement dominant (ex. SCN4A) — à préciser selon le gène identifié.",
+    "diagnosticPrenatal": "Possible si les deux variants familiaux sont connus ; à discuter selon la sévérité du sous-type familial.",
+    "depistageFamilial": "Analyse des deux variants chez les apparentés ; utile pour la planification familiale et l'information anesthésique."
+  },
+  "groupes": ["Neuromusculaire"],
+  "tags": [
+    "Neurologique",
+    "Respiratoire",
+    "Pédiatrique",
+    "Hétérogène"
+  ],
+  "references": [
+    {
+      "label": "OMIM 608931",
+      "url": "https://omim.org/entry/608931"
+    },
+    {
+      "label": "Orphanet ORPHA590",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=590"
+    },
+    {
+      "label": "GeneReviews — Congenital Myasthenic Syndrome Overview",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1168/"
+    }
+  ],
+  "aRetenir": "Bébé mou + ptosis + fatigabilité + anticorps négatifs = syndrome myasthénique congénital. Le traitement dépend du gène : pyridostigmine (CHRNE, CHAT) mais salbutamol (DOK7, COLQ) — connaître le sous-type avant de traiter, certains traitements peuvent aggraver."
+}

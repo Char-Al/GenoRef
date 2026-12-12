@@ -1,0 +1,96 @@
+{
+  "id": "charcot-marie-tooth-1a",
+  "nom": "Charcot-Marie-Tooth type 1A",
+  "synonymes": [
+    "CMT1A",
+    "Neuropathie héréditaire motrice et sensitive hypertrophique",
+    "Délétion-duplication du PMP22"
+  ],
+  "omim": "118220",
+  "orpha": "ORPHA101081",
+  "resume": "Neuropathie périphérique démyélinisante héréditaire par duplication de PMP22, forme la plus fréquente de CMT (~70 % des CMT1) ; pieds creux, déficit moteur distal et détection de la VCN ralentie.",
+  "transmission": "AD",
+  "prevalence": "≈ 1 / 2 500 à 1 / 5 000 (toutes formes de CMT) ; CMT1A représente ~70 % des CMT1",
+  "ageApparition": "Enfance ou adolescence (difficultés sportives, chutes, pieds creux) ; formes plus tardives possibles",
+  "genes": [
+    {
+      "symbol": "PMP22",
+      "nom": "Peripheral Myelin Protein 22",
+      "locus": "17p11.2",
+      "role": "Protéine structurale de la gaine de myéline des nerfs périphériques",
+      "mecanisme": "Duplication en tandem de 1,4 Mb (trois copies) → surexpression de PMP22 → démyélinisation ; la délétion du même locus donne le syndrome de tomaculaire (HNPP, ORPHA640)"
+    }
+  ],
+  "mecanisme": "Surexpression de PMP22 → stress du réticulum endoplasmique dans les cellules de Schwann → démyélinisation segmentaire → conduction nerveuse ralentie, atrophie musculaire distale secondaire.",
+  "penetrance": "Complète mais expressivité très variable, même au sein d'une même famille (du pied creux isolé au handicap moteur)",
+  "anticipation": null,
+  "signesCles": [
+    "Pieds creux, steppage (déficit des releveurs), chutes fréquentes",
+    "Déficit moteur distal des membres inférieurs puis supérieurs (mains en griffe)",
+    "Atteinte sensitive modérée (hypoesthésie distale, paresthésies)",
+    "Réflexes ostéotendineux abolis ou diminués",
+    "Absence d'atteinte des nerfs crâniens et de la marche aux agonistes"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001761",
+      "label": "Pied creux"
+    },
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    }
+  ],
+  "diagnostic": "Clinique + électroneuromyogramme (VCN < 38 m/s dans les nerfs moteurs → démyélinisation) → MLPA PMP22 en première intention (détecte la duplication dans ~70 % des CMT1) ; séquençage d'un panel de neuropathies si négatif.",
+  "tests": [
+    {
+      "nom": "MLPA PMP22",
+      "detail": "Met en évidence la duplication 17p11.2 (CMT1A) ou la délétion (HNPP) ; rendu en première intention"
+    },
+    {
+      "nom": "Électroneuromyogramme",
+      "detail": "Ralentissement majeur et homogène des vitesses de conduction (< 38 m/s), blocs de conduction absents"
+    },
+    {
+      "nom": "Panel de neuropathies",
+      "detail": "Séquençage haut débit (PMP22 séquence, MPZ, GJB1, MFN2…) si la duplication est absente"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "amyotrophie-spinale-5q",
+    "dystrophie-facio-scapulo-humerale"
+  ],
+  "priseEnCharge": [
+    "Kinésithérapie et étirements réguliers, orthèses de steppage (releveurs)",
+    "Chirurgie orthopédique des pieds creux si nécessaire",
+    "Suivi podologique et choix de chaussures adaptées",
+    "Information sur les médicaments neurotoxiques à éviter (vincristine, isoniazide…)",
+    "Ergothérapie et adaptations pour la marche (canne, fauteuil dans les formes évoluées)"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "50 % si un parent est porteur ; la plupart des cas ont un antécédent familial, mais ~10 % surviennent de novo (duplication pendant la méiose) — risque élevé pour la descendance du porteur de novo.",
+    "diagnosticPrenatal": "Possible si le variant familial est connu : test moléculaire sur trophoblaste ou amniocytes ; à discuter au cas par cas (pronostic de vie relativement préservé).",
+    "depistageFamilial": "Examen clinique (pieds creux, ROT) et MLPA ciblée chez les apparentés asymptomatiques pour la planification familiale."
+  },
+  "groupes": ["Neuromusculaire"],
+  "tags": [
+    "Neurologique",
+    "Ortopédique",
+    "Le plus fréquent"
+  ],
+  "references": [
+    {
+      "label": "OMIM 118220",
+      "url": "https://omim.org/entry/118220"
+    },
+    {
+      "label": "Orphanet ORPHA101081",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=101081"
+    },
+    {
+      "label": "GeneReviews — Charcot-Marie-Tooth Neuropathy Overview",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1205/"
+    }
+  ],
+  "aRetenir": "Pieds creux + déficit distal + VCN < 38 m/s = CMT démyélinisant : pensez CMT1A et demandez une MLPA PMP22 (même locus que le syndrome de tomaculaire HNPP, avec délétion au lieu de duplication). Transmission dominante : examinez les parents, même asymptomatiques."
+}

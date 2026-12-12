@@ -1,0 +1,104 @@
+{
+  "id": "amyotrophie-spinale-5q",
+  "nom": "Amyotrophie spinale proximale 5q",
+  "synonymes": [
+    "SMA",
+    "Amyotrophie spinale proximale",
+    "Maladie de Werdnig-Hoffmann (type I)"
+  ],
+  "omim": "253300",
+  "orpha": "ORPHA70",
+  "resume": "Atteinte dégénérative des cornes antérieures médullaires par déficit en protéine SMN ; hypotonie et amyotrophie proximale de sévérité inversement proportionnelle au nombre de copies de SMN2.",
+  "transmission": "AR",
+  "prevalence": "≈ 1 / 6 000 à 1 / 10 000 naissances ; ~1 porteur sur 40 à 60",
+  "ageApparition": "Selon le type : I (forme sévère) < 6 mois, II < 18 mois, III enfance/adolescence, IV adulte jeune",
+  "genes": [
+    {
+      "symbol": "SMN1",
+      "nom": "Survival Motor Neuron 1",
+      "locus": "5q12.2-q13.3",
+      "role": "Protéine SMN : assemblage des ribonucléoprotéines snRNP, essentielle à la survie du motoneurone",
+      "mecanisme": "Délétion homozygote (exons 7-8) dans ~95 % des cas, ou variant ponctuel sur l'allèle restant"
+    },
+    {
+      "symbol": "SMN2",
+      "nom": "Survival Motor Neuron 2",
+      "locus": "5q13",
+      "role": "Copie quasi identique produisant peu de protéine SMN pleine longueur (épissage aberrant exon 7)",
+      "mecanisme": "Modificateur : le nombre de copies (0 à 5+) corrèle inversement à la sévérité (1 copie = type I, 4+ = type IV)"
+    }
+  ],
+  "mecanisme": "Déficit en SMN → défaut de maturation des snRNP → dégénérescence des motoneurones des cornes antérieures → dénervation des muscles proximaux, sans atteinte sensitive ni intellectuelle.",
+  "penetrance": "Complète pour les individus sans copie fonctionnelle de SMN1 ; l'expression dépend du nombre de copies de SMN2",
+  "anticipation": null,
+  "signesCles": [
+    "Hypotonie et faiblesse musculaire proximale symétrique",
+    "Amyotrophie des membres > souches, fasciculations linguales",
+    "Réflexes ostéotendineux abolis, atteinte purement motrice",
+    "Toux inefficace et insuffisance respiratoire (type I et II)",
+    "Intelligence normale, sociabilité caractéristique (type I)"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001252",
+      "label": "Hypotonie"
+    },
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    }
+  ],
+  "diagnostic": "Suspicion clinique (hypotonie + amyotrophie + ROT abolis) → biologie moléculaire : recherche de la délétion homozygote SMN1 par MLPA (déplétion homozygote de l'exon 7) ; dosage des copies SMN2 pour la classification et la stratégie thérapeutique.",
+  "tests": [
+    {
+      "nom": "MLPA SMN1/SMN2",
+      "detail": "Met en évidence la délétion homozygote de SMN1 et quantifie le nombre de copies de SMN2"
+    },
+    {
+      "nom": "Séquençage SMN1",
+      "detail": "Recherche d'un variant ponctuel sur l'allèle non délété dans les ~5 % restants"
+    },
+    {
+      "nom": "Électromyogramme",
+      "detail": "Traces de dénervation (fibrillations, potentiels de fasciculation) ; normalise la démarche diagnostique mais reste accessoire"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "sclerose-laterale-amyotrophique",
+    "maladie-de-kennedy"
+  ],
+  "priseEnCharge": [
+    "Traitements modificateurs : nusinersen (intrathécal, AMM 2017), risdiplam (oral, AMM 2021), onasemnogène abéparvovec (thérapie génique IV, type I)",
+    "Dépistage néonatal de la SMA (généralisé en France) pour traiter avant la dénervation",
+    "Kinésithérapie respiratoire, assistance à la toux, ventilation non invasive",
+    "Suivi nutritionnel et gastrostomie si troubles de déglutition",
+    "Appareillage, soutien orthopédique (scoliose, luxations de hanche)"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "25 % pour chaque grossesse si les deux parents sont porteurs ; les parents d'un enfant atteint ont presque toujours une délétion à l'état hétérozygote ; ~2 % des cas de novo ou mosaïque germinative.",
+    "diagnosticPrenatal": "Possible si les deux variants familiaux sont connus : biopsie de trophoblaste (11-12 SA) ou amniocentèse (14-18 SA).",
+    "depistageFamilial": "Dépistage des porteurs chez la fratrie et les apparentés ; dépistage populationnel des couples de plus en plus proposé (fréquence des porteurs ~1/40 à 1/60)."
+  },
+  "groupes": ["Neuromusculaire"],
+  "tags": [
+    "Musculaire",
+    "Respiratoire",
+    "Pédiatrique",
+    "Traitement ciblé"
+  ],
+  "references": [
+    {
+      "label": "OMIM 253300",
+      "url": "https://omim.org/entry/253300"
+    },
+    {
+      "label": "Orphanet ORPHA70",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=70"
+    },
+    {
+      "label": "GeneReviews — SMA Overview",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1352/"
+    }
+  ],
+  "aRetenir": "Hypotonie + ROT abolis + fasciculations linguales = SMA jusqu'à preuve du contraire : MLPA SMN1 en première intention. Le nombre de copies de SMN2 prédit la sévérité et les traitements modificateurs ont transformé le pronostic — dépistage néonatal oblige, penser SMA avant tout."
+}

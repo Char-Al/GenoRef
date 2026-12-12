@@ -1,0 +1,93 @@
+{
+  "id": "myopathie-cores-centraux",
+  "nom": "Myopathie congénitale à cores centraux",
+  "synonymes": [
+    "CCD",
+    "Central Core Disease",
+    "Myopathie congénitale à cores (RYR1)"
+  ],
+  "omim": "117000",
+  "orpha": "ORPHA597",
+  "resume": "Myopathie congénitale par variants RYR1 (canal calcique du réticulum sarcoplasmique) ; hypotonie et faiblesse axiale depuis la naissance, cores centraux à la biopsie, et risque majeur d'hyperthermie maligne peropératoire.",
+  "transmission": "AD",
+  "prevalence": "≈ 1 / 100 000 (la myopathie congénitale la plus fréquente dans les séries européennes)",
+  "ageApparition": "Néonatale ou petite enfance (hypotonie, retard moteur) ; formes plus tardives possibles",
+  "genes": [
+    {
+      "symbol": "RYR1",
+      "nom": "Ryanodine Receptor 1",
+      "locus": "19q13.2",
+      "role": "Canal calcique du réticulum sarcoplasmique, libère le Ca²⁺ lors de la contraction musculaire",
+      "mecanisme": "Variants dominants (majoritaires) ou récessifs ; le même gène en hétérozygote prédispose à l'hyperthermie maligne (susceptibilité MH, allélique)"
+    }
+  ],
+  "mecanisme": "Dysfonction du canal RYR1 → fuite calcique du réticulum sarcoplasmique → désorganisation centrale des myofibrilles (cores dépourvus de mitochondries, visibles en COX/SDH) → faiblesse musculaire, avec instabilité calcique à l'origine du risque d'hyperthermie maligne.",
+  "penetrance": "Complète ou quasi complète pour les variants dominants, mais expressivité très variable (de l'hypotonie néonatale au tableau très léger découvert à l'âge adulte)",
+  "anticipation": null,
+  "signesCles": [
+    "Hypotonie et retard des acquisitions motrices dès la petite enfance",
+    "Faiblesse axiale et proximale, scoliose, pieds creux",
+    "Atteinte des muscles oculaires possible (ptosis, ophtalmoplégie limitée)",
+    "Cores centraux bien visibles à la biopsie (colorations oxydatives)",
+    "Risque vital peropératoire : hyperthermie maligne (dantrolène nécessaire en salle)"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001252",
+      "label": "Hypotonie"
+    },
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    }
+  ],
+  "diagnostic": "Hypotonie congénitale + CK normale ou modérément élevée + IRM musculaire évocatrice (atteinte axiale, sartorius épargné) → séquençage RYR1 ; la biopsie (cores centraux) oriente mais n'est plus indispensable.",
+  "tests": [
+    {
+      "nom": "Séquençage RYR1",
+      "detail": "Identification du variant (dominant ou récessif) ; gène de très grande taille (106 exons)"
+    },
+    {
+      "nom": "Biopsie musculaire",
+      "detail": "Cores centraux dépourvus d'activité oxydative (COX/SDH négatifs) sur coupe transversale"
+    },
+    {
+      "nom": "Test de contracture in vitro (IVCT)",
+      "detail": "Historique pour le diagnostic de susceptibilité MH ; désormais le variant RYR1 suffit en pratique"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "myasthenie-congenitale",
+    "amyotrophie-spinale-5q",
+    "lgmd-r1-calpainopathie"
+  ],
+  "priseEnCharge": [
+    "ALERTES ANESTHÉSIQUES : port de la carte d'hyperthermie maligne, éviter les agents halogénés et la succinylcholine, dantrolène disponible",
+    "Kinésithérapie douce, suivi orthopédique (scoliose, pieds creux)",
+    "Suivi respiratoire (atteinte diaphragmatique possible dans les formes récessives)",
+    "Suivi ophtalmologique si atteinte oculaire",
+    "Information familiale : tout apparenté opéré doit être informé du risque MH"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "50 % si un parent est porteur (transmission dominante) ; les formes récessives donnent 25 % ; à noter que la susceptibilité MH (même gène) se transmet aussi de façon dominante.",
+    "diagnosticPrenatal": "Possible si le variant familial est connu ; rarement demandé (évolution lente) — l'enjeu principal est l'information anesthésique.",
+    "depistageFamilial": "Analyse ciblée du variant familial chez les apparentés : l'enjeu n'est pas le traitement mais la prévention du risque d'hyperthermie maligne (carte MH, information anesthésique)."
+  },
+  "groupes": ["Neuromusculaire"],
+  "tags": [
+    "Musculaire",
+    "Anesthésique",
+    "Congénital"
+  ],
+  "references": [
+    {
+      "label": "OMIM 117000",
+      "url": "https://omim.org/entry/117000"
+    },
+    {
+      "label": "Orphanet ORPHA597",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=597"
+    }
+  ],
+  "aRetenir": "Hypotonie congénitale + CK normale = penser myopathie congénitale ; cores centraux → RYR1. Le point vital : risque d'hyperthermie maligne allélique (même gène) — information anesthésique et carte MH pour toute la famille, avant toute chirurgie."
+}

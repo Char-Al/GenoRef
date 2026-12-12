@@ -1,0 +1,88 @@
+{
+  "id": "maladie-de-mcardle",
+  "nom": "Maladie de McArdle (glycogénose V)",
+  "synonymes": [
+    "Glycogénose de type V",
+    "Déficit en myophosphorylase",
+    "Déficit en PYGM"
+  ],
+  "omim": "232600",
+  "orpha": "ORPHA368",
+  "resume": "Glycogénose musculaire par déficit en myophosphorylase (PYGM) : intolérance à l'effort, contractures douloureuses et myoglobinuries, avec « second souffle » caractéristique après quelques minutes d'effort.",
+  "transmission": "AR",
+  "prevalence": "≈ 1 / 100 000 (la glycogénose musculaire la plus fréquente) ; plus élevée en Espagne (~1/5 000)",
+  "ageApparition": "Enfance ou adolescence (fatigue et crampes à l'effort), souvent diagnostiquée à l'âge adulte après des myoglobinuries",
+  "genes": [
+    {
+      "symbol": "PYGM",
+      "nom": "Myophosphorylase (glycogène phosphorylase musculaire)",
+      "locus": "11q13.1",
+      "role": "Enzyme clé de la glycogénolyse musculaire : libère le glucose-1-phosphate à partir du glycogène",
+      "mecanisme": "Variants bialléliques perte de fonction (variant p.R50X fréquent en Europe) → absence totale de glycogénolyse au départ du glycogène musculaire"
+    }
+  ],
+  "mecanisme": "Blocage de la glycogénolyse musculaire → incapacité à mobiliser le glycogène à l'effort → dépendance exclusive au glucose sanguin et aux acides gras → fatigue précoce, contractures douloureuses sans lactate produit, rhabdomyolyse à l'effort intense.",
+  "penetrance": "Complète, mais expressivité très variable selon le mode de vie et l'entraînement",
+  "anticipation": null,
+  "signesCles": [
+    "Intolérance à l'effort avec fatigabilité et contractures musculaires douloureuses",
+    "« Second souffle » après 8-10 minutes d'effort modéré (bascule sur les acides gras et le glucose sanguin)",
+    "Myoglobinuries (urines brunes) après effort intense — risque d'insuffisance rénale aiguë",
+    "Tolérance normale des efforts brefs et intenses (quelques secondes), blocage dès l'effort soutenu",
+    "CK élevée au repos, myostatisme léger possible"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    }
+  ],
+  "diagnostic": "Intolérance à l'effort + myoglobinurie → test d'effort sur ergomètre sans montée du lactate (montée paradoxale de l'ammoniak) → séquençage PYGM (variant p.R50X homozygote fréquent) ; le dosage enzymatique sur biopsie est historique.",
+  "tests": [
+    {
+      "nom": "Séquençage PYGM",
+      "detail": "Identification des deux variants ; le variant c.148C>T (p.R50X) est le plus fréquent en Europe"
+    },
+    {
+      "nom": "Test d'effort non ischémique",
+      "detail": "Pas de montée du lactate veineux à l'effort (chute de la production énergétique glycolytique), montée de l'ammoniak"
+    },
+    {
+      "nom": "Dosage CK",
+      "detail": "Élevée au repos (2-10 fois la normale), très élevée après rhabdomyolyse"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "maladie-de-pompe",
+    "lgmd-r1-calpainopathie"
+  ],
+  "priseEnCharge": [
+    "Rééducation à l'effort aérobie (entraînement progressif améliore le second souffle)",
+    "Apport glucidique avant l'effort (fructose ou sucrose) selon les protocoles",
+    "Éviter les efforts intenses non préparés (risque de rhabdomyolyse et d'insuffisance rénale aiguë)",
+    "Information sur les médicaments myotoxiques (statines) à éviter",
+    "Information génétique : aucun traitement curatif, prise en charge symptomatique et diététique"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "25 % pour chaque grossesse si les deux parents sont porteurs ; les enfants d'un patient sont porteurs obligatoires si l'autre parent est sain.",
+    "diagnosticPrenatal": "Possible si les deux variants familiaux sont connus ; très rarement demandé (bonne qualité de vie avec adaptation).",
+    "depistageFamilial": "Analyse ciblée des variants (p.R50X) chez les apparentés ; le test génétique permet surtout l'information sur l'effort et les médicaments myotoxiques."
+  },
+  "groupes": ["Neuromusculaire"],
+  "tags": [
+    "Musculaire",
+    "Métabolique",
+    "Effort"
+  ],
+  "references": [
+    {
+      "label": "OMIM 232600",
+      "url": "https://omim.org/entry/232600"
+    },
+    {
+      "label": "Orphanet ORPHA368",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=368"
+    }
+  ],
+  "aRetenir": "Contractures à l'effort + urines brunes + second souffle = maladie de McArdle : PYGM (glycogénose V), AR. Test d'effort sans montée du lactate ; le traitement est l'entraînement aérobie et l'apport glucidique, jamais l'effort brutal."
+}

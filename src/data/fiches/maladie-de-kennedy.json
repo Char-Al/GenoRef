@@ -1,0 +1,90 @@
+{
+  "id": "maladie-de-kennedy",
+  "nom": "Maladie de Kennedy (SBMA)",
+  "synonymes": [
+    "Amyotrophie spinobulbaire liée à l'X",
+    "SBMA",
+    "Atrophie musculaire spinobulbaire"
+  ],
+  "omim": "313200",
+  "orpha": "ORPHA481",
+  "resume": "Expansion CAG du récepteur aux androgènes (Xq11-q12), XLR, touchant l'homme adulte : amyotrophie proximale et bulbaire, fasciculations, gynécomastie et insuffisance androgénique.",
+  "transmission": "XLR",
+  "prevalence": "≈ 1 / 30 000 à 1 / 40 000 hommes (plus élevée dans certaines régions, ~1/6 000 en Finlande occidentale)",
+  "ageApparition": "Adulte (30-60 ans), souvent par crampes puis fasciculations avant l'amyotrophie",
+  "genes": [
+    {
+      "symbol": "AR",
+      "nom": "Récepteur aux androgènes",
+      "locus": "Xq11-q12",
+      "role": "Récepteur nucléaire à la testostérone, facteur de transcription hormono-dépendant",
+      "mecanisme": "Expansion CAG en exon 1 (40-62 répétitions ; norme < 36) → gain de fonction toxique du récepteur polyglutamine, agrégats nucléaires dans le motoneurone"
+    }
+  ],
+  "mecanisme": "Gain de fonction toxique du récepteur aux androgènes polyglutaminé (mécanisme de type PolyQ, proche de Huntington) : dégénérescence du motoneurone bulbaire et spinal + perturbation hormonale androgénique (gynécomastie, hypofertilité).",
+  "penetrance": "Complète chez l'homme porteur (> 40 CAG) ; les femmes conductrices restent asymptomatiques ou très paucisymptomatiques (crampes)",
+  "anticipation": "Modérée, plus marquée lors des transmissions paternelles (instabilité de l'expansion CAG dans la spermatogenèse) : le fils peut être atteint plus tôt que le grand-père porteur",
+  "signesCles": [
+    "Amyotrophie proximale lente (marche conservée longtemps)",
+    "Fasciculations périorales et linguales (signe très évocateur)",
+    "Crampes fréquentes, souvent premières manifestations",
+    "Gynécomastie, atrophie testiculaire, hypofertilité (déficit androgénique)",
+    "Dysphagie et dysarthrie bulbaire à un stade avancé"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    }
+  ],
+  "diagnostic": "Homme adulte + fasciculations + gynécomastie → PCR de l'exon 1 du gène AR : détection de l'expansion CAG (40-62 répétitions) ; les ROT sont diminués, l'EMG montre une dénervation chronique.",
+  "tests": [
+    {
+      "nom": "PCR expansion CAG du gène AR",
+      "detail": "Quantification des répétitions en exon 1 : > 40 CAG = diagnostic ; contrôle de qualité pour les très grandes expansions"
+    },
+    {
+      "nom": "Dosage hormonal",
+      "detail": "Élévation des gonadotrophines (LH, FSH) et légère baisse de la testostérone, gynécomastie histologiquement bénigne"
+    },
+    {
+      "nom": "Électromyogramme",
+      "detail": "Dénervation chronique avec fasciculations dans les territoires bulbares et des membres"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "sclerose-laterale-amyotrophique",
+    "amyotrophie-spinale-5q",
+    "dystrophie-myotonique-2"
+  ],
+  "priseEnCharge": [
+    "Aucun traitement curatif ; kinésithérapie et maintien de l'activité physique adaptée",
+    "Suivi de la dysphagie (orthophoniste, adaptation des textures, gastrostomie si nécessaire)",
+    "Suivi endocrinien (gynécomastie, ostéoporose, hypofertilité)",
+    "Ventilation non invasive dans les formes évoluées",
+    "Information génétique pour les femmes conductrices (dépistage ciblé avant grossesse)"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "Filles de conductrices : 50 % conductrices ; fils de conductrices : 50 % atteints. Un homme atteint transmet son chromosome X à toutes ses filles (conductrices obligatoires) et rien à ses fils ; l'expansion s'agrandit surtout lors des transmissions paternelles → anticipation.",
+    "diagnosticPrenatal": "Possible si la mutation familiale est connue ; à discuter avec la famille vu le début tardif et l'évolution lente.",
+    "depistageFamilial": "Test des femmes de la lignée maternelle ; diagnostic préimplantatoire possible pour éviter la transmission d'expansions plus longues."
+  },
+  "groupes": ["Neuromusculaire", "Expansion de répétitions", "PolyQ"],
+  "tags": [
+    "Neurologique",
+    "Endocrinien",
+    "Polyglutamine",
+    "Lié à l'X"
+  ],
+  "references": [
+    {
+      "label": "OMIM 313200",
+      "url": "https://omim.org/entry/313200"
+    },
+    {
+      "label": "Orphanet ORPHA481",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=481"
+    }
+  ],
+  "aRetenir": "Homme adulte + fasciculations périorales + gynécomastie = maladie de Kennedy : expansion CAG (40-62) du récepteur aux androgènes, XLR. Les filles d'un homme atteint sont conductrices obligatoires ; l'anticipation est paternelle — même logique PolyQ que Huntington."
+}
