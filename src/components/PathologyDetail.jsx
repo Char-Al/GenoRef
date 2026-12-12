@@ -33,6 +33,7 @@ export default function PathologyDetail({
   onClose,
   onOpen,
   onBack,
+  onCompare,
 }) {
   const p = byId[pathologyId];
   const scrollRef = useRef(null);
@@ -94,6 +95,16 @@ export default function PathologyDetail({
             </div>
           </div>
           <div className="no-print flex shrink-0 items-center gap-2">
+            {onCompare && (
+              <button
+                type="button"
+                onClick={() => onCompare(pathologyId)}
+                className="rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-medium text-slate-600 hover:bg-slate-50"
+                title="Comparer cette fiche avec une autre"
+              >
+                ⚖️ Comparer
+              </button>
+            )}
             <button
               type="button"
               onClick={() => window.print()}

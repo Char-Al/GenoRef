@@ -11,6 +11,7 @@ Fiches de pathologies génétiques pensées pour les études de **conseiller en 
 - **Fiches liées** : depuis une fiche, accès direct aux pathologies reliées.
 - **Révision espacée** : flashcards avec répétition espacée (algorithme simplifié type SM-2), deux sens de révision (fiche → réflexes, clinique → diagnostic), auto-évaluation en 4 niveaux avec intervalle prédictif, progression sauvegardée en localStorage.
 - **QCM** : questions à choix multiples générées automatiquement depuis les fiches (transmission, gènes, tableaux cliniques, groupes) + banque de questions personnelles dans `src/data/qcm/`. Correction immédiate avec explication ; les sessions font exactement la taille choisie et les erreurs reviennent dès la session suivante (même moteur de répétition espacée que les flashcards, progression distincte).
+- **Comparaison côte à côte** : deux fiches comparées point par point (génétique, clinique, diagnostic, conseil génétique…), différences surlignées, accessible depuis l'onglet Comparer ou le bouton « ⚖️ Comparer » d'une fiche.
 - **Impression** : chaque fiche est imprimable (bouton « Imprimer »).
 
 ## Stack
@@ -46,5 +47,5 @@ Le workflow `.github/workflows/deploy.yml` déploie automatiquement sur GitHub P
 
 ## Roadmap
 
-- **V1.5** : comparaison côte à côte de deux fiches, métadonnées de fiabilité par fiche (date, auteur, validateur), glossaire cliquable dans les fiches, collections thématiques.
+- **V1.5** : métadonnées de fiabilité par fiche (date, auteur, validateur), glossaire cliquable dans les fiches, collections thématiques.
 - **V2** : backend Supabase (auth, édition en ligne, progression de révision) sur hébergement propre — le schéma JSON actuel est conçu pour être migré tel quel vers les tables Supabase.

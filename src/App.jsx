@@ -6,12 +6,14 @@ import GraphView from "./components/GraphView.jsx";
 import Glossary from "./components/Glossary.jsx";
 import FicheBuilder from "./components/FicheBuilder.jsx";
 import Revision from "./components/Revision.jsx";
+import Compare from "./components/Compare.jsx";
 
 function Header({ view, setView, onNewFiche }) {
   const tabs = [
     { id: "list", label: "Fiches", icon: "🗂️" },
     { id: "graph", label: "Graphe des liens", icon: "🕸️" },
     { id: "revision", label: "Révision", icon: "🃏" },
+    { id: "compare", label: "Comparer", icon: "⚖️" },
     { id: "glossary", label: "Glossaire", icon: "📖" },
   ];
   return (
@@ -89,6 +91,8 @@ export default function App({ view, setView }) {
           <GraphView onOpen={openPathology} />
         ) : view.name === "revision" ? (
           <Revision />
+        ) : view.name === "compare" ? (
+          <Compare initialA={view.a} initialB={view.b} />
         ) : view.name === "glossary" ? (
           <Glossary />
         ) : (
@@ -108,6 +112,10 @@ export default function App({ view, setView }) {
           onClose={closePathologies}
           onOpen={openPathology}
           onBack={openStack.length > 1 ? backPathology : null}
+          onCompare={(id) => {
+            closePathologies();
+            setView({ name: "compare", a: id });
+          }}
         />
       )}
 
