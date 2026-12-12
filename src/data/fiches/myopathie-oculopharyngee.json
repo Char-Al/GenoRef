@@ -1,0 +1,93 @@
+{
+  "id": "myopathie-oculopharyngee",
+  "nom": "Myopathie oculopharyngée",
+  "synonymes": [
+    "OPMD",
+    "Dystrophie musculaire oculopharyngée",
+    "OPMD1"
+  ],
+  "omim": "164300",
+  "orpha": "ORPHA270",
+  "resume": "Dystrophie musculaire tardive par expansion GCN de PABPN1 : ptosis progressif + dysphagie dominent le tableau, début vers 50 ans, transmission autosomique dominante (forme récessive rare).",
+  "transmission": "AD",
+  "prevalence": "≈ 1 / 100 000 (plus fréquente chez les Québécois francophones ~1/1 000, les Boukhariotes d'Ouzbékistan et certaines populations isolées)",
+  "ageApparition": "Adulte (début moyen 48-50 ans) ; ptosis vers 48 ans, dysphagie vers 50 ans",
+  "genes": [
+    {
+      "symbol": "PABPN1",
+      "nom": "Poly(A)-Binding Protein Nuclear 1 (PABP2)",
+      "locus": "14q11.2",
+      "role": "Protéine de liaison au poly(A) des ARNm, régule la longueur des queues polyadénylées",
+      "mecanisme": "Expansion d'un triplet GCN dans l'exon 1 (11 à 18 répétitions ; norme 10) → extension du tract polyalanine → agrégats nucléaires intranucléaires toxiques dans les fibres musculaires"
+    }
+  ],
+  "mecanisme": "Extension du tract polyalanine de PABPN1 → agrégation nucléaire de la protéine et séquestration de facteurs nucléaires → dégénérescence progressive des muscles des paupières, du pharynx et (dans les formes sévères) des ceintures ; sélectivité tissulaire mal expliquée.",
+  "penetrance": "Complète mais tardive ; le nombre de répétitions (≥ 13) corrèle avec une début plus précoce et une sévérité accrue",
+  "anticipation": "Modeste et variable : légère instabilité de l'expansion à la transmission, sans forme congénitale ni anticipation marquée (contrairement aux expansions CAG/CTG)",
+  "signesCles": [
+    "Ptosis bilatéral progressif (signe cardinal, début ~48 ans)",
+    "Dysphagie progressive (fausses routes, régurgitations nasales) — risque de dénutrition et pneumopathies",
+    "Atteinte des muscles oculomoteurs (diplopie possible, à distinguer de la myasthénie)",
+    "Faiblesse proximale et des ceintures dans 5-10 % des formes sévères",
+    "Expression variable : certains porteurs restent paucisymptomatiques longtemps"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    }
+  ],
+  "diagnostic": "Ptosis + dysphagie tardifs + antécédents familiaux → PCR et séquençage de l'exon 1 de PABPN1 (comptage GCN : 11-18 répétitions en hétérozygote ~95 %, biallélique ~5 %) ; l'EMG et la biopsie ne sont pas spécifiques.",
+  "tests": [
+    {
+      "nom": "Comptage GCN de PABPN1",
+      "detail": "PCR + séquençage de l'exon 1 : expansion de 11 à 18 répétitions ; l'allèle normal porte 10 répétitions"
+    },
+    {
+      "nom": "Vidéodéglutition / orthophonie",
+      "detail": "Évaluation de la dysphagie et du risque de fausse route ; guide la prise en charge"
+    },
+    {
+      "nom": "Test à l'édrophonium / anticorps anti-AChR",
+      "detail": "Pour exclure une myasthénie (differential principal devant un ptosis isolé)"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "dystrophie-myotonique-1",
+    "myasthenie-congenitale"
+  ],
+  "priseEnCharge": [
+    "Prise en charge de la dysphagie : orthophonie, adaptation des textures, gastrostomie si dénutrition",
+    "Chirurgie du ptosis (lévator résection) quand la gêne visuelle est installée",
+    "Suivi nutritionnel systématique (poids, albumine)",
+    "Kinésithérapie respiratoire (faiblesse respiratoire possible dans les formes avancées)",
+    "Information génétique : transmission dominante à 50 %, expression tardive"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "50 % si un parent est porteur de l'expansion ; forme récessive rare (biaillélique) à connaître dans les populations à forte consanguinité ; les porteurs asymptomatiques peuvent transmettre avant leur propre début.",
+    "diagnosticPrenatal": "Possible si le variant familial est connu ; rarement demandé (début tardif et évolution lente).",
+    "depistageFamilial": "Test prédictif possible pour les apparentés adultes ; à encadrer en consultation de conseil génétique (pas de traitement curatif)."
+  },
+  "groupes": ["Neuromusculaire", "Expansion de répétitions"],
+  "tags": [
+    "Musculaire",
+    "Oculaire",
+    "Polyalanine",
+    "Tardif"
+  ],
+  "references": [
+    {
+      "label": "OMIM 164300",
+      "url": "https://omim.org/entry/164300"
+    },
+    {
+      "label": "Orphanet ORPHA270",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=270"
+    },
+    {
+      "label": "GeneReviews — Oculopharyngeal Muscular Dystrophy",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1126/"
+    }
+  ],
+  "aRetenir": "Ptosis + dysphagie après 50 ans + antécédents familiaux = myopathie oculopharyngée : expansion GCN de PABPN1 (11-18 répétitions), AD. Distinguer de la myasthénie (test pharmacologique et anticorps) et de la DM1 — le comptage GCN tranche. La dénutrition par dysphagie est le principal enjeu."
+}

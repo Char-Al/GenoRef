@@ -1,0 +1,113 @@
+{
+  "id": "emery-dreifuss",
+  "nom": "Dystrophie musculaire d'Emery-Dreifuss",
+  "synonymes": [
+    "EDMD",
+    "EDMD1 (liée à l'X, émérine)",
+    "EDMD2/EDMD3 (LMNA)",
+    "Dystrophie musculaire d'Emery-Dreifuss hétérogène"
+  ],
+  "omim": "181350",
+  "orpha": "ORPHA261",
+  "resume": "Dystrophie musculaire par atteinte des protéines de l'enveloppe nucléaire (émérine, lamin A/C, FHL1) : triade contractures précoces + faiblesse huméro-péronière + cardiopathie rythmique, quelle que soit la forme génétique.",
+  "transmission": "AD",
+  "prevalence": "≈ 1 / 400 000 (toutes formes confondues)",
+  "ageApparition": "Enfance (contractures) à l'adolescence ; atteinte cardiaque souvent à l'âge adulte",
+  "genes": [
+    {
+      "symbol": "LMNA",
+      "nom": "Laminine A/C (lamine A/C)",
+      "locus": "1q22",
+      "role": "Protéine du feuillet nucléaire interne, structure du noyau et mécanotransduction",
+      "mecanisme": "Variants hétérozygotes (EDMD2, dominant) ou bialléliques (EDMD3, récessif) ; spectre très large (laminopathies : lipodystrophie, cardiomyopathie, progeria)"
+    },
+    {
+      "symbol": "EMD",
+      "nom": "Émérine",
+      "locus": "Xq28",
+      "role": "Protéine de l'enveloppe nucléaire ancrée à la lamine",
+      "mecanisme": "Variants perte de fonction → forme classique EDMD1 récessive liée à l'X ; immunodétection de l'émérine négative (cellules buccales, peau)"
+    },
+    {
+      "symbol": "FHL1",
+      "nom": "Four and a Half LIM Domains 1",
+      "locus": "Xq26.3",
+      "role": "Protéine LIM de l'enveloppe nucléaire et du sarcomère",
+      "mecanisme": "Variants liés à l'X → EDMD-like avec myopathie scapulo-péronière et cardiomyopathie"
+    }
+  ],
+  "mecanisme": "Défaut des protéines de l'enveloppe nucléaire → fragilité mécanique des noyaux des cellules musculaires et défaut de mécanotransduction → dégénérescence progressive des muscles huméro-péroniers et atteinte du tissu de conduction cardiaque (fibrose).",
+  "penetrance": "Complète pour EMD et FHL1 ; pénétrance incomplète décrite dans certaines formes LMNA ; les conductrices EMD/FHL1 risquent une cardiopathie après 50 ans",
+  "anticipation": null,
+  "signesCles": [
+    "Contractures précoces (coude, tendon d'Achille, muscles fléchisseurs du cou → raideur de la nuque)",
+    "Faiblesse musculaire huméro-péronière (biceps, triceps, releveurs du pied)",
+    "Cardiopathie rythmique quasi constante à l'âge adulte (troubles de conduction, fibrillation auriculaire, dystrophie cardiaque) — risque de mort subite",
+    "Scoliose et hyperlordose fréquentes",
+    "CK normale à modérément élevée (distinction d'avec les autres dystrophies)"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    },
+    {
+      "id": "HP:0001638",
+      "label": "Cardiomyopathie"
+    }
+  ],
+  "diagnostic": "Contractures précoces + atteinte huméro-péronière + anomalie cardiaque → ECG/Holter systématiques → panel génétique EDMD (LMNA, EMD, FHL1, SYNE1/2, TMEM43) ; l'immunodétection de l'émérine sur cellules buccales peut orienter vers EMD ; la biopsie n'est plus indispensable.",
+  "tests": [
+    {
+      "nom": "Panel génétique EDMD",
+      "detail": "Séquençage haut débit de LMNA, EMD, FHL1, SYNE1/2, TMEM43 ; méthode de référence"
+    },
+    {
+      "nom": "Immunodétection de l'émérine",
+      "detail": "Absence d'émérine sur cellules buccales ou peau → oriente vers EMD (forme liée à l'X)"
+    },
+    {
+      "nom": "ECG + Holter + échographie",
+      "detail": "Troubles de conduction et arythmies ; bilan cardiaque systématique dès le diagnostic"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "dystrophie-facio-scapulo-humerale",
+    "myopathie-de-becker",
+    "lgmd-r1-calpainopathie"
+  ],
+  "priseEnCharge": [
+    "Suivi cardiaque très rapproché (ECG annuel, Holter, échographie, IRM) — enjeu vital",
+    "Traitement des troubles du rythme : bêtabloquants, stimulateur cardiaque / défibrillateur selon l'évaluation du risque",
+    "Kinésithérapie et étirements précoces pour limiter les contractures ; chirurgie des rétractions (tendon d'Achille)",
+    "Suivi respiratoire dans les formes évoluées",
+    "Information familiale : les conductrices EMD/FHL1 ont un risque cardiaque propre après 50 ans (suivi systématique)"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "Selon le gène : 50 % (LMNA dominant, EMD/FHL1 pour les fils d'une conductrice), 25 % pour EDMD3 récessif ; les filles d'un homme atteint de la forme liée à l'X sont conductrices obligatoires (risque cardiaque).",
+    "diagnosticPrenatal": "Possible si le variant familial est identifié ; à discuter selon le sous-type et la sévérité.",
+    "depistageFamilial": "Test ciblé des apparentés dès que le gène est connu ; l'enjeu principal est cardiologique (stimulateur préventif possible chez les apparentés porteurs avant tout symptôme)."
+  },
+  "groupes": ["Neuromusculaire"],
+  "tags": [
+    "Musculaire",
+    "Cardiovasculaire",
+    "Laminopathie",
+    "Hétérogène"
+  ],
+  "references": [
+    {
+      "label": "OMIM 181350 (EDMD2)",
+      "url": "https://omim.org/entry/181350"
+    },
+    {
+      "label": "OMIM 310300 (EDMD1, X-linked)",
+      "url": "https://omim.org/entry/310300"
+    },
+    {
+      "label": "Orphanet ORPHA261",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=261"
+    }
+  ],
+  "aRetenir": "Contractures précoces + atteinte huméro-péronière + trouble du rythme = Emery-Dreifuss, quelle que soit la forme (LMNA AD/AR, EMD ou FHL1 liée à l'X). Le cœur tue avant le muscle : ECG, Holter et discussion de stimulateur/défibrillateur dès le diagnostic, pour le patient ET les apparentés porteurs."
+}

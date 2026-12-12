@@ -16,7 +16,7 @@ Fiches de pathologies génétiques pensées pour les études de **conseiller en 
 
 ## Stack
 
-React 18 + Vite + Tailwind CSS 4, graphe via `d3-force`. 100 % statique, déployé sur GitHub Pages via GitHub Actions. Les fiches sont des données JSON versionnées dans le repo, un fichier par pathologie dans `src/data/fiches/` (22 fiches disponibles, dont un lot FILNEMUS de 12 pathologies neuromusculaires).
+React 18 + Vite + Tailwind CSS 4, graphe via `d3-force`. 100 % statique, déployé sur GitHub Pages via GitHub Actions. Les fiches sont des données JSON versionnées dans le repo, un fichier par pathologie dans `src/data/fiches/` (28 fiches disponibles, dont deux lots FILNEMUS de pathologies neuromusculaires).
 
 ## Ajouter une fiche
 

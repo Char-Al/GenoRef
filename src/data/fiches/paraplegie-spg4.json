@@ -1,0 +1,93 @@
+{
+  "id": "paraplegie-spg4",
+  "nom": "Paraplégie spastique familiale type 4 (SPG4)",
+  "synonymes": [
+    "SPG4",
+    "Hérédospasticité type Strümpell-Lorrain",
+    "Paraplégie spastique dominante due à la spastine",
+    "HSP-SPAST"
+  ],
+  "omim": "182601",
+  "orpha": "ORPHA100985",
+  "resume": "Forme la plus fréquente (~45 %) des paraplégies spastiques dominantes : déficit spastique des membres inférieurs d'évolution très lente, phénotype « pur » ou complexe, due à la spastine (SPAST, 2p22).",
+  "transmission": "AD",
+  "prevalence": "≈ 1 / 20 000 à 1 / 50 000 (toutes paraplégies spastiques héréditaires ; SPG4 en représente jusqu'à 45 % des formes dominantes)",
+  "ageApparition": "Adulte (3e-5e décennie, mais possible à tout âge), avec forte variabilité intrafamiliale",
+  "genes": [
+    {
+      "symbol": "SPAST",
+      "nom": "Spastine (ex-SPG4)",
+      "locus": "2p22.3",
+      "role": "ATPase AAA qui sectionne (sépare) les microtubules, régule leur longueur et le transport axonal",
+      "mecanisme": "Variants perte de fonction (non-sens, épissage, délétions d'exons ~20 %) → haploinsuffisance ; dégénérescence axonale des voies cortico-spinales (longs axones touchés en premier)"
+    }
+  ],
+  "mecanisme": "Haploinsuffisance en spastine → défaut de dynamique des microtubules et du transport axoplasmique → dégénérescence distale des axones des voies pyramidales (longs axones fragilisés) → spasticité progressive des membres inférieurs, sans atteinte des neurones antérieurs ni sensitive.",
+  "penetrance": "Réduite et dépendante de l'âge (~80-85 % à 60 ans) ; forte variabilité intrafamiliale (du signe de Babinski isolé au handicap de marche)",
+  "anticipation": null,
+  "signesCles": [
+    "Spasticité progressive des membres inférieurs (marche spastique, pointes de pieds, genoux en extension)",
+    "ROT vifs, clonus, Babinski bilatéral",
+    "Faiblesse discrète prédominant sur les releveurs",
+    "Troubles urinaires (impériosités) fréquents, signe d'appel classique",
+    "Formes complexes rares : ataxie, épilepsie, troubles cognitifs, neuropathie"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    }
+  ],
+  "diagnostic": "Paraplégie spastique familiale sans cause acquise (IRM médullaire normale) → panel génétique des paraplégies spastiques (SPAST en tête, plus de 80 gènes connus) ; l'EMG et l'IRM permettent d'exclure les causes acquises ; la forme pure reste un diagnostic d'exclusion clinique + moléculaire.",
+  "tests": [
+    {
+      "nom": "Panel génétique paraplégies spastiques",
+      "detail": "Séquençage haut débit des gènes HSP (SPAST, ATL1, REEP1…) + MLPA SPAST (délétions d'exons ~20 %)"
+    },
+    {
+      "nom": "IRM médullaire et cérébrale",
+      "detail": "Normale dans la forme pure ; sert à exclure une cause acquise (compression, sclérose en plaques, malformation)"
+    },
+    {
+      "nom": "Évaluation urodynamique",
+      "detail": "Troubles urinaires fréquents, à dépister et traiter (impact sur la qualité de vie)"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "sclerose-laterale-amyotrophique"
+  ],
+  "priseEnCharge": [
+    "Kinésithérapie régulière et étirements (prévention des rétractions, aide à la marche)",
+    "Traitements antispastiques : baclofène, tizanidine, toxine botulique, pompe à baclofène dans les formes sévères",
+    "Orthèses de marche (releveurs), cannes, aide à la mobilité",
+    "Prise en charge des troubles urinaires (urologue, anticholinergiques)",
+    "Information génétique : pénétrance réduite (~80 % à 60 ans), forte variabilité intrafamiliale à expliquer"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "50 % si un parent est porteur, mais pénétrance réduite (~80 % à 60 ans) et expressivité très variable — un parent « non atteint » peut être porteur ; le test du parent est nécessaire pour affiner le risque.",
+    "diagnosticPrenatal": "Techniquement possible si le variant familial est identifié ; demande rare vu l'évolution très lente et la bonne préservation de la marche.",
+    "depistageFamilial": "Test prédictif possible pour les apparentés adultes, à encadrer (pas de traitement préventif) ; à proposer avec prudence vu la variabilité."
+  },
+  "groupes": ["Neuromusculaire"],
+  "tags": [
+    "Neurologique",
+    "Pyramidal",
+    "Tardif",
+    "Le plus fréquent"
+  ],
+  "references": [
+    {
+      "label": "OMIM 182601",
+      "url": "https://omim.org/entry/182601"
+    },
+    {
+      "label": "Orphanet ORPHA100985",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=100985"
+    },
+    {
+      "label": "GeneReviews — Spastic Paraplegia 4",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1160/"
+    }
+  ],
+  "aRetenir": "Paraplégie spastique d'évolution lente + antécédents familiaux + IRM médullaire normale = hérédospasticité : SPG4/SPAST en tête du panel (haploinsuffisance, délétions d'exons ~20 %). Pénétrance réduite et variabilité intrafamiliale — le conseil génétique est central, pas seulement le test."
+}

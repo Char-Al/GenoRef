@@ -1,0 +1,108 @@
+{
+  "id": "myopathie-nemaline",
+  "nom": "Myopathie némaline",
+  "synonymes": [
+    "Nemaline myopathy",
+    "Myopathie congénitale à bâtonnets",
+    "NEM (nemaline rods)"
+  ],
+  "omim": "161800",
+  "orpha": "ORPHA171436",
+  "resume": "Myopathie congénitale par atteinte des filaments fins du sarcomère (NEB, ACTA1, TPM2, TPM3…) : faiblesse faciale et axiale, myopathie faciale caractéristique, atteinte respiratoire, bâtonnets némalines à la biopsie.",
+  "transmission": "AR",
+  "prevalence": "≈ 1 / 50 000 (incidence ~1 / 50 000 naissances en Finlande) ; la plus fréquente des myopathies congénitales après le cores centraux",
+  "ageApparition": "Néonatale à petite enfance pour les formes typiques ; formes juvéniles ou adultes possibles selon le gène",
+  "genes": [
+    {
+      "symbol": "NEB",
+      "nom": "Nebuline",
+      "locus": "2q22",
+      "role": "Protéine géante régulant la longueur des filaments fins du sarcomère",
+      "mecanisme": "Variants bialléliques perte de fonction ; première cause de myopathie némaline (~50 % des cas), transmission autosomique récessive"
+    },
+    {
+      "symbol": "ACTA1",
+      "nom": "Actine alpha-1 squelettique",
+      "locus": "1q42.13",
+      "role": "Composant principal du filament fin du muscle squelettique",
+      "mecanisme": "Variants le plus souvent dominants et de novo (~90 %) ; deuxième cause, plus souvent sévère"
+    },
+    {
+      "symbol": "TPM2",
+      "nom": "Tropomyosine beta",
+      "locus": "9p13.3",
+      "role": "Protéine du filament fin régulant la contraction",
+      "mecanisme": "Variants dominants ou récessifs ; formes associées aux pieds bots et à l'arthrogrypose"
+    }
+  ],
+  "mecanisme": "Défaut du filament fin (actine, nébuline, tropomyosines) → perturbation de la génération de force et de la structure sarcomérique → inclusions rod-shaped (« némalines ») dérivées de la ligne Z, visibles en microscopie électronique ; atteinte musculaire proximale et axiale, souvent non évolutive.",
+  "penetrance": "Complète pour les formes néonatales ; expressivité très variable selon le gène (du tableau sévère avec détresse respiratoire à la forme modérée de l'adulte)",
+  "anticipation": null,
+  "signesCles": [
+    "Myopathie faciale caractéristique (face allongée, palais ogival, voix nasale)",
+    "Faiblesse proximale et axiale (tête tombante, flexion du cou), hypotonie",
+    "Atteinte respiratoire souvent disproportionnée par rapport à la force musculaire",
+    "Difficultés de succion et de déglutition (formes néonatales)",
+    "Déformations : scoliose, pieds creux, arthrogrypose (formes sévères) ; cardiomyopathie rare (ACTA1, TPM2)"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001252",
+      "label": "Hypotonie"
+    },
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    }
+  ],
+  "diagnostic": "Hypotonie + faiblesse axiale et faciale + CK normale ou discrètement élevée → biopsie musculaire (bâtonnets némalines en coloration de Gomori trichrome, confirmation en microscopie électronique) → panel génétique des myopathies congénitales (NEB, ACTA1, TPM2, TPM3, KLHL40…) ; de plus en plus, le panel est réalisé en première intention.",
+  "tests": [
+    {
+      "nom": "Panel génétique myopathies congénitales",
+      "detail": "Séquençage haut débit (NEB, ACTA1, TPM2, TPM3, KLHL40, KBTBD13…) ; rendu de première intention"
+    },
+    {
+      "nom": "Biopsie musculaire",
+      "detail": "Bâtonnets némalines (Gomori trichrome), confirmation en microscopie électronique (inclusions rhomboïdes en continuité avec la ligne Z)"
+    },
+    {
+      "nom": "Bilan respiratoire",
+      "detail": "EFR, polysomnographie — l'atteinte respiratoire peut précéder l'atteinte motrice"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "myopathie-cores-centraux",
+    "myasthenie-congenitale",
+    "dystrophie-musculaire-congenitale-lama2"
+  ],
+  "priseEnCharge": [
+    "Suivi respiratoire rigoureux (VNI nocturne, assistance à la toux) — enjeu principal",
+    "Kinésithérapie douce, maintien de la mobilité, appareillage",
+    "Suivi orthopédique (scoliose, pieds creux) et chirurgie si nécessaire",
+    "Suivi nutritionnel et orthophonique (troubles de déglutition)",
+    "Échographie cardiaque au diagnostic puis surveillance (ACTA1, TPM2) ; aucun traitement curatif"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "25 % si transmission autosomique récessive (NEB) ; 50 % si dominant (ACTA1) — mais la plupart des variants ACTA1 sont de novo (risque faible pour la fratrie, élevé pour la descendance du porteur).",
+    "diagnosticPrenatal": "Possible si les deux variants (ou le variant dominant) sont identifiés dans la famille ; à discuter selon la sévérité du sous-type.",
+    "depistageFamilial": "Analyse ciblée des variants familiaux chez les apparentés ; attention à la pénétrance incomplète dans certaines formes dominantes légères."
+  },
+  "groupes": ["Neuromusculaire"],
+  "tags": [
+    "Musculaire",
+    "Respiratoire",
+    "Congénital",
+    "Hétérogène"
+  ],
+  "references": [
+    {
+      "label": "OMIM 161800",
+      "url": "https://omim.org/entry/161800"
+    },
+    {
+      "label": "Orphanet ORPHA171436",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=171436"
+    }
+  ],
+  "aRetenir": "Face myopathique + faiblesse axiale + CK normale + atteinte respiratoire disproportionnée = penser myopathie némaline. NEB (récessif, ~50 %) et ACTA1 (dominant, souvent de novo) dominent le panel génétique ; la biopsie montre les bâtonnets némalines mais n'est plus indispensable."
+}

@@ -1,0 +1,96 @@
+{
+  "id": "hnpp",
+  "nom": "Neuropathie héréditaire avec hypersensibilité à la pression (HNPP)",
+  "synonymes": [
+    "HNPP",
+    "Syndrome de tomaculaire",
+    "Neuropathie tomaculaire",
+    "Tomaculous neuropathy"
+  ],
+  "omim": "162500",
+  "orpha": "ORPHA640",
+  "resume": "Neuropathie périphérique par délétion de PMP22 (le même locus que CMT1A, en délétion au lieu de duplication) : parésies récidivantes au moindre appui sur un nerf, récupération spontanée progressive.",
+  "transmission": "AD",
+  "prevalence": "≈ 1 / 50 000 à 1 / 100 000 (sous-diagnostiquée)",
+  "ageApparition": "Adolescence ou adulte jeune (20-40 ans), parfois à l'occasion d'une immobilisation ou d'un geste chirurgical",
+  "genes": [
+    {
+      "symbol": "PMP22",
+      "nom": "Peripheral Myelin Protein 22",
+      "locus": "17p11.2",
+      "role": "Protéine structurale de la gaine de myéline des nerfs périphériques",
+      "mecanisme": "Délétion hétérozygote de 1,4 Mb (une seule copie) → sous-expression de PMP22 → fragilité de la myéline ; la duplication du même segment donne le CMT1A et des variants ponctuels peuvent donner l'un ou l'autre"
+    }
+  ],
+  "mecanisme": "Sous-expression de PMP22 → épaississements focaux de la gaine de myéline (« tomacules », saucisses en coupe histologique) → myéline sensible à la compression : une simple pression prolongée (coude sur table, sac à dos, genoux accroupis) provoque une parésie focale démyélinisante réversible.",
+  "penetrance": "Incomplète (~80 % des porteurs sont symptomatiques) ; expressivité très variable, de quelques épisodes isolés à une polyneuropathie évoluée",
+  "anticipation": null,
+  "signesCles": [
+    "Parésies focales récidivantes après compression anodine (nerf fibulaire au col du péroné, cubital au coude, médian au poignet, plexus brachial)",
+    "Récupération spontanée en jours à semaines, déficit permanent possible après épisodes répétés",
+    "Abolition des ROT distaux, pieds creux chez certains patients",
+    "Paresthésies et hypoesthésie dans le territoire du nerf comprimé",
+    "Évolution possible vers une polyneuropathie symétrique à l'âge adulte"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    },
+    {
+      "id": "HP:0001761",
+      "label": "Pied creux"
+    }
+  ],
+  "diagnostic": "Parésie focale récidivante sur sites de compression + antécédents familiaux → électroneuromyogramme (retards distaux aux sites de compression, vitesses de conduction normales ou peu ralenties) → MLPA PMP22 : délétion 17p11.2 dans ~80 % des cas, séquençage si négatif (~20 % de variants ponctuels).",
+  "tests": [
+    {
+      "nom": "MLPA PMP22",
+      "detail": "Met en évidence la délétion 17p11.2 (~80 % des cas) ; même test que pour le CMT1A (duplication)"
+    },
+    {
+      "nom": "Séquençage PMP22",
+      "detail": "Recherche d'un variant ponctuel dans les ~20 % restants"
+    },
+    {
+      "nom": "Électroneuromyogramme",
+      "detail": "Retards distaux marqués aux sites de compression, conduction normale ailleurs — profil très évocateur"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "charcot-marie-tooth-1a"
+  ],
+  "priseEnCharge": [
+    "Prévention des compressions : éviter les positions prolongées, les appuis, les bandages serrés ; carte d'information pour le patient",
+    "Information anesthésique et chirurgicale : prudence avec les positions opératoires et les garrots",
+    "Kinésithérapie et attelles pendant les déficits",
+    "Traitement de la douleur neuropathique si présente",
+    "Éviter les médicaments neurotoxiques (vincristine)"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "50 % si un parent est porteur ; ~20 % des cas sont de novo — le parent porteur peut être asymptomatique (pénétrance incomplète).",
+    "diagnosticPrenatal": "Possible si le variant familial est connu ; rarement demandé (pronostic favorable et invalidité souvent modeste).",
+    "depistageFamilial": "MLPA ciblée chez les apparentés ; l'enjeu principal est la prévention des compressions et l'information anesthésique."
+  },
+  "groupes": ["Neuromusculaire"],
+  "tags": [
+    "Neurologique",
+    "Le plus fréquent",
+    "Compression"
+  ],
+  "references": [
+    {
+      "label": "OMIM 162500",
+      "url": "https://omim.org/entry/162500"
+    },
+    {
+      "label": "Orphanet ORPHA640",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=640"
+    },
+    {
+      "label": "GeneReviews — HNPP",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1392/"
+    }
+  ],
+  "aRetenir": "Parésie du nerf fibulaire après un accroupissement + ROT distaux abolis + antécédents familiaux = HNPP : délétion PMP22 (MLPA). Miroir exact du CMT1A (duplication du même segment) — deux phénotypes opposés pour un même locus."
+}

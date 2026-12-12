@@ -1,0 +1,102 @@
+{
+  "id": "dystrophie-musculaire-congenitale-lama2",
+  "nom": "Dystrophie musculaire congénitale LAMA2 (MDC1A)",
+  "synonymes": [
+    "MDC1A",
+    "Dystrophie musculaire congénitale par déficit en mérosine",
+    "Dystrophie musculaire LAMA2 (LAMA2-MD)",
+    "LGMD R23 (forme tardive)"
+  ],
+  "omim": "607855",
+  "orpha": "ORPHA258",
+  "resume": "Dystrophie congénitale par déficit en laminine alpha-2 (mérosine) : hypotonie néonatale sévère, contractures précoces, atteinte de la substance blanche cérébrale à l'IRM, évolution vers la perte de la marche et l'insuffisance respiratoire.",
+  "transmission": "AR",
+  "prevalence": "≈ 1 / 50 000 à 1 / 400 000 (forme la plus fréquente des dystrophies musculaires congénitales, ~30-40 % des séries)",
+  "ageApparition": "Néonatale ou premiers mois (forme sévère MDC1A) ; enfance/adulte jeune pour les formes partielles tardives",
+  "genes": [
+    {
+      "symbol": "LAMA2",
+      "nom": "Laminine sous-unité alpha-2 (mérosine, laminine-211)",
+      "locus": "6q22.33",
+      "role": "Composant de la lame basale musculaire, relie la matrice extracellulaire au complexe dystrophine-glycoprotéine via l'alpha-dystroglycane",
+      "mecanisme": "Variants bialléliques perte de fonction → absence complète (forme sévère) ou partielle (forme tardive) de mérosine sur l'immunohistochimie"
+    }
+  ],
+  "mecanisme": "Absence de laminine-211 → rupture du lien matrice-sarcolemme → fragilité membranaire, nécrose et fibrose musculaire ; la mérosine est aussi exprimée dans le SNC (atteinte de la substance blanche à l'IRM, sans retard intellectuel habituel) et les nerfs périphériques.",
+  "penetrance": "Complète ; sévérité corrélée au niveau d'expression résiduelle de la mérosine (déficit complet = forme congénitale sévère)",
+  "anticipation": null,
+  "signesCles": [
+    "Hypotonie néonatale sévère, syndrome du bébé mou, difficultés de succion",
+    "Contractures multiples précoces (hanches, genoux, coudes) et torticolis congénital",
+    "Perte de la marche ou marche jamais acquise (forme sévère) ; marche acquise puis perdue dans les formes partielles",
+    "Hypersignal de la substance blanche cérébrale à l'IRM (constant au-delà de 6 mois), sans déficit intellectuel marqué",
+    "Insuffisance respiratoire restrictive précoce et risque de défaillance cardiaque"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001252",
+      "label": "Hypotonie"
+    },
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    },
+    {
+      "id": "HP:0001638",
+      "label": "Cardiomyopathie"
+    }
+  ],
+  "diagnostic": "Bébé mou + CK très élevée (4 à 15 fois la normale) → IRM cérébrale (hypersignal substance blanche) → immunohistochimie de la mérosine sur biopsie (absente ou réduite) et/ou panel génétique des dystrophies congénitales (LAMA2) ; l'approche actuelle est souvent directe par panel haut débit.",
+  "tests": [
+    {
+      "nom": "Panel génétique dystrophies congénitales",
+      "detail": "Séquençage haut débit incluant LAMA2 ; méthode de référence en 2024"
+    },
+    {
+      "nom": "Immunohistochimie mérosine",
+      "detail": "Absence ou réduction de la laminine alpha-2 sur la biopsie musculaire ; oriente fortement le diagnostic"
+    },
+    {
+      "nom": "IRM cérébrale",
+      "detail": "Hypersignal diffus de la substance blanche périventriculaire, caractéristique, sans malformation"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "myopathie-cores-centraux",
+    "amyotrophie-spinale-5q"
+  ],
+  "priseEnCharge": [
+    "Suivi respiratoire rigoureux dès le diagnostic (EFR, saturation nocturne, VNI, assistance à la toux)",
+    "Kinésithérapie et mobilisation précoces pour limiter les contractures ; chirurgie orthopédique si nécessaire",
+    "Suivi cardiaque (échographie, ECG) et traitement de la défaillance cardiaque",
+    "Suivi nutritionnel (gastrostomie si troubles de déglutition) et orthophonique",
+    "Dépistage et traitement de l'épilepsie (crises possibles dans quelques cas) ; aucun traitement curatif, thérapies en développement"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "25 % pour chaque grossesse si les deux parents sont porteurs ; les enfants d'un patient seront porteurs si l'autre parent est sain.",
+    "diagnosticPrenatal": "Possible si les deux variants familiaux sont connus (biologie moléculaire sur trophoblaste ou amniocytes) ; recommandé pour les familles concernées.",
+    "depistageFamilial": "Analyse des deux variants chez les apparentés ; porteuse/porteur de variant à informer avant une grossesse."
+  },
+  "groupes": ["Neuromusculaire"],
+  "tags": [
+    "Musculaire",
+    "Respiratoire",
+    "Congénital",
+    "Neurologique"
+  ],
+  "references": [
+    {
+      "label": "OMIM 607855",
+      "url": "https://omim.org/entry/607855"
+    },
+    {
+      "label": "Orphanet ORPHA258",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=258"
+    },
+    {
+      "label": "GeneReviews — LAMA2 Muscular Dystrophy",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK97333/"
+    }
+  ],
+  "aRetenir": "Bébé mou + CK très élevée + hypersignal de la substance blanche à l'IRM = MDC1A : déficit en mérosine (LAMA2), autosomique récessif. Le déficit complet donne la forme sévère congénitale, le déficit partiel une forme des ceintures (LGMD R23) — la sévérité suit l'expression résiduelle de la protéine."
+}
