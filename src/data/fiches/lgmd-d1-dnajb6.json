@@ -1,0 +1,90 @@
+{
+  "id": "lgmd-d1-dnajb6",
+  "nom": "LGMD D1 (DNAJB6)",
+  "synonymes": [
+    "LGMD1D (ex-1E)",
+    "Myofibrillaire DNAJB6",
+    "Déficit en DNAJB6 (Hsp40)"
+  ],
+  "omim": "603511",
+  "orpha": "ORPHA34516",
+  "resume": "LGMD dominante rare par variants du co-chaperone DNAJB6 : faiblesse proximale d'adulte avec vacuoles bordées et inclusions protéiques (TDP-43/p62), évolution lente, rarement avec atteinte respiratoire.",
+  "transmission": "AD",
+  "prevalence": "Très rare (< 1 / 1 000 000) ; quelques familles décrites dans le monde",
+  "ageApparition": "Adulte (30-60 ans), évolution lente",
+  "genes": [
+    {
+      "symbol": "DNAJB6",
+      "nom": "DnaJ Heat Shock Protein Family (Hsp40) Member B6",
+      "locus": "7q36.3",
+      "role": "Co-chaperone (Hsp40) : prévention de l'agrégation des protéines et maintien de l'homéostasie protéique du muscle",
+      "mecanisme": "Variants faux-sens hétérozygotes dans le domaine de liaison (ex. F89I, F93L, F100V) → effet de gain de fonction toxique → agrégats protéiques et myopathie myofibrillaire"
+    }
+  ],
+  "mecanisme": "Variant toxique de DNAJB6 → défaut du système chaperone-assisted selective autophagy (CASA, avec BAG3) → agrégation de protéines (TDP-43, p62) dans le muscle → vacuoles bordées et dégénérescence myofibrillaire, atteinte proximale prédominante.",
+  "penetrance": "Complète ou quasi complète, avec forte variabilité d'âge de début intrafamiliale",
+  "anticipation": null,
+  "signesCles": [
+    "Faiblesse proximale progressive (ceintures), parfois distale dans les formes atypiques",
+    "Crampes musculaires fréquentes, CK normale à modérément élevée",
+    "Vacuoles bordées et inclusions TDP-43/p62 sur la biopsie (profil myofibrillaire)",
+    "Évolution lente, marche conservée longtemps",
+    "Atteinte respiratoire possible mais rare et tardive"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    }
+  ],
+  "diagnostic": "Adulte + faiblesse proximale dominante + vacuoles bordées sur la biopsie → panel génétique LGMD (DNAJB6) ; l'histoire familiale dominante (plusieurs générations) oriente vers les LGMD D.",
+  "tests": [
+    {
+      "nom": "Panel génétique LGMD",
+      "detail": "Séquençage haut débit incluant DNAJB6 ; identification du variant faux-sens (dominant)"
+    },
+    {
+      "nom": "Biopsie musculaire",
+      "detail": "Vacuoles bordées, inclusions positives pour TDP-43 et p62 — profil de myopathie myofibrillaire"
+    },
+    {
+      "nom": "EFR",
+      "detail": "Dépistage de l'insuffisance respiratoire (rare mais possible)"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "emery-dreifuss",
+    "dystrophie-facio-scapulo-humerale",
+    "lgmd-r1-calpainopathie"
+  ],
+  "priseEnCharge": [
+    "Kinésithérapie douce, maintien de l'activité (évolution lente)",
+    "Suivi respiratoire (EFR) et cardiaque de routine",
+    "Appareillage selon l'évolution",
+    "Aucun traitement curatif ; prise en charge symptomatique",
+    "Information génétique : transmission dominante (50 %), dans une famille avec plusieurs générations touchées"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "50 % pour un parent porteur ; la variabilité d'âge de début (30-60 ans) peut donner l'impression d'une saut de génération.",
+    "diagnosticPrenatal": "Possible si le variant familial est connu ; rarement demandé (début tardif, évolution lente).",
+    "depistageFamilial": "Test ciblé du variant chez les apparentés adultes ; à encadrer (pas de traitement préventif)."
+  },
+  "groupes": ["Neuromusculaire"],
+  "tags": [
+    "Musculaire",
+    "Myofibrillaire",
+    "Dominant",
+    "Chaperone"
+  ],
+  "references": [
+    {
+      "label": "OMIM 603511",
+      "url": "https://omim.org/entry/603511"
+    },
+    {
+      "label": "Orphanet ORPHA34516",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=34516"
+    }
+  ],
+  "aRetenir": "Faiblesse proximale d'adulte + vacuoles bordées + transmission dominante = LGMD D1 : DNAJB6, co-chaperone Hsp40. Faisant partie des myopathies myofibrillaires (inclusions TDP-43/p62) — à distinguer des autres myopathies vacuolaires par le panel génétique."
+}

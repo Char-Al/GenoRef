@@ -1,0 +1,95 @@
+{
+  "id": "lgmd-r2-dysferlinopathie",
+  "nom": "LGMD R2 (dysferlinopathie)",
+  "synonymes": [
+    "LGMD2B",
+    "Dysferlinopathie",
+    "Myopathie de Miyoshi (forme distale)",
+    "Déficit en dysferline"
+  ],
+  "omim": "253601",
+  "orpha": "ORPHA268",
+  "resume": "LGMD récessive par déficit en dysferline, protéine de réparation membranaire : début à l'adolescence/âge adulte avec CK très élevée, et spectre clinique allant de l'atteinte des ceintures (LGMD2B) à la myopathie distale de Miyoshi.",
+  "transmission": "AR",
+  "prevalence": "≈ 1 / 1 000 000 (plus élevée dans certaines populations : juifs libyens, gitans espagnols, Caucase du Nord)",
+  "ageApparition": "Adolescence ou adulte jeune (15-25 ans), parfois plus tard",
+  "genes": [
+    {
+      "symbol": "DYSF",
+      "nom": "Dysferline",
+      "locus": "2p13.2",
+      "role": "Protéine ferline de réparation membranaire : recapture des membranes après lésion sarcolemmique (réparation par bourgeonnement membranaire)",
+      "mecanisme": "Variants bialléliques perte de fonction → défaut de réparation du sarcolemme après l'effort → nécrose musculaire"
+    }
+  ],
+  "mecanisme": "Déficit en dysferline → incapacité à réparer les lésions membranaires provoquées par la contraction → nécrose et inflammation progressive ; la localisation de la faiblesse (proximale ou distale) varie au sein d'une même famille, indépendamment du variant.",
+  "penetrance": "Complète ; le phénotype (proximal vs distal) n'est pas corrélé au variant — intrafamilial et interfamilial",
+  "anticipation": null,
+  "signesCles": [
+    "LGMD2B : faiblesse proximale des ceintures, marche dandy, chutes",
+    "Myopathie de Miyoshi : faiblesse distale des membres inférieurs (gastrocnémiens — impossible de se lever sur la pointe des pieds)",
+    "Hyper-CKémie asymptomatique possible (forme mineure)",
+    "CK très élevée (10 à 100 fois la normale, souvent > 10 000 UI/L)",
+    "Myoglobinuries à l'effort, début précoce et évolution lente vers la perte de la marche (~20-30 ans après le début)"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    }
+  ],
+  "diagnostic": "Adolescent + CK très élevée + atteinte proximale OU distale → immunohistochimie de la dysferline sur biopsie (absence de marquage sarcolemmique) et/ou panel génétique LGMD (DYSF) ; la dysferline est quantifiée par Western blot.",
+  "tests": [
+    {
+      "nom": "Immunohistochimie / Western blot dysferline",
+      "detail": "Absence ou forte réduction du marquage sarcolemmique — oriente fortement le diagnostic"
+    },
+    {
+      "nom": "Panel génétique LGMD",
+      "detail": "Séquençage haut débit incluant DYSF ; confirme le diagnostic et permet le conseil génétique"
+    },
+    {
+      "nom": "Dosage CK",
+      "detail": "Très élevée (souvent > 10 000 UI/L) dès le début, bien avant toute faiblesse significative"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "lgmd-r1-calpainopathie",
+    "lgmd-r12-anoctaminopathie",
+    "myopathie-de-becker"
+  ],
+  "priseEnCharge": [
+    "Kinésithérapie et activité physique adaptée (éviter l'effort maximal : aggrave la nécrose membranaire)",
+    "Suivi respiratoire et orthopédique selon l'évolution",
+    "Éviter les médicaments myotoxiques (statines)",
+    "Aucun traitement curatif ; registres patients (Jain Foundation) et essais de thérapie génique en cours",
+    "Information génétique et planification familiale (consanguinité possible dans certaines populations)"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "25 % si les deux parents sont porteurs ; les enfants d'un patient seront porteurs si l'autre parent est sain ; la consanguinité augmente le risque.",
+    "diagnosticPrenatal": "Possible si les deux variants familiaux sont connus ; à discuter au cas par cas.",
+    "depistageFamilial": "Recherche des variants chez les apparentés ; les porteurs sains ont une CK normale (contrairement aux autres porteurs de dystrophies) — l'hyper-CKémie ne s'observe que chez les bialléliques."
+  },
+  "groupes": ["Neuromusculaire"],
+  "tags": [
+    "Musculaire",
+    "Ceintures",
+    "Distal",
+    "Réparation membranaire"
+  ],
+  "references": [
+    {
+      "label": "OMIM 253601",
+      "url": "https://omim.org/entry/253601"
+    },
+    {
+      "label": "Orphanet ORPHA268",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=268"
+    },
+    {
+      "label": "GeneReviews — Dysferlinopathy",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1303/"
+    }
+  ],
+  "aRetenir": "Adolescent + CK très élevée (> 10 000) + atteinte proximale ou distale (Miyoshi) = dysferlinopathie : DYSF, AR, protéine de réparation membranaire. Le phénotype proximal (LGMD2B) et distal (Miyoshi) coexiste dans les mêmes familles — c'est le même gène."
+}

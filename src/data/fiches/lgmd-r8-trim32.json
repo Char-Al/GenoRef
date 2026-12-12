@@ -1,0 +1,88 @@
+{
+  "id": "lgmd-r8-trim32",
+  "nom": "LGMD R8 (TRIM32)",
+  "synonymes": [
+    "LGMD2H",
+    "Myopathie sarcotubulaire",
+    "Déficit en TRIM32"
+  ],
+  "omim": "254110",
+  "orpha": "ORPHA1878",
+  "resume": "LGMD récessive rare par déficit en TRIM32 (E3 ubiquitine-ligase) : forme généralement légère et lentement progressive des ceintures, décrite chez les Huttérites ; même gène que le syndrome de Bardet-Biedl type 11.",
+  "transmission": "AR",
+  "prevalence": "Très rare (< 1 / 1 000 000) ; fondation chez les Huttérites (Saskatchewan, ~1/500 dans cette population)",
+  "ageApparition": "Enfance à l'âge adulte (selon le variant), évolution très lente",
+  "genes": [
+    {
+      "symbol": "TRIM32",
+      "nom": "Tripartite Motif Containing 32",
+      "locus": "9q33.1",
+      "role": "E3 ubiquitine-ligase : dégradation des protéines (turnover) et régulation du stress cellulaire dans le muscle",
+      "mecanisme": "Variants bialléliques (variant p.D487N chez les Huttérites) → défaut de dégradation des protéines musculaires → myopathie sarcotubulaire avec vacuoles"
+    }
+  ],
+  "mecanisme": "Défaut de l'ubiquitine-ligase TRIM32 → accumulation de protéines mal dégradées, tubules aggregates et vacuoles bordées sur la biopsie (myopathie sarcotubulaire) → faiblesse musculaire lentement progressive ; le même gène est impliqué dans le syndrome de Bardet-Biedl type 11 (rétinopathie, polydactylie, obésité, insuffisance rénale) selon le type de variant.",
+  "penetrance": "Complète mais expressivité variable ; forme légère dans la plupart des cas",
+  "anticipation": null,
+  "signesCles": [
+    "Faiblesse proximale lentement progressive (ceintures scapulaire et pelvienne)",
+    "Atteinte faciale possible ; hypotrophie des muscles de la main dans certaines formes",
+    "Évolution très lente, marche souvent conservée jusqu'à l'âge adulte avancé",
+    "CK modérément élevée",
+    "Penser au syndrome de Bardet-Biedl (rétinopathie, polydactylie, obésité, rein) dans les formes avec signes extra-musculaires"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    }
+  ],
+  "diagnostic": "Faiblesse proximale lente + CK modérée → panel génétique LGMD (TRIM32) ; la biopsie (vacuoles bordées, tubules aggregates) est évocatrice mais non spécifique.",
+  "tests": [
+    {
+      "nom": "Panel génétique LGMD",
+      "detail": "Séquençage haut débit incluant TRIM32 ; variant p.D487N typique des Huttérites"
+    },
+    {
+      "nom": "Biopsie musculaire",
+      "detail": "Vacuoles bordées, tubules aggregates (myopathie sarcotubulaire) — oriente mais n'est pas spécifique"
+    },
+    {
+      "nom": "Bilan extra-musculaire",
+      "detail": "Si suspicion de Bardet-Biedl : fond d'œil (rétinopathie), échographie rénale, examen des doigts"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "lgmd-r1-calpainopathie",
+    "lgmd-r12-anoctaminopathie"
+  ],
+  "priseEnCharge": [
+    "Kinésithérapie et maintien de l'activité (évolution très lente)",
+    "Suivi ophtalmologique et rénal si suspicion de Bardet-Biedl (TRIM32)",
+    "Appareillage rarement nécessaire",
+    "Aucun traitement curatif ; prise en charge symptomatique",
+    "Information génétique (récessive, rare)"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "25 % si les deux parents sont porteurs ; fréquence accrue chez les Huttérites (consanguinité/fondation).",
+    "diagnosticPrenatal": "Possible si les deux variants familiaux sont connus ; rarement demandé.",
+    "depistageFamilial": "Recherche ciblée des variants chez les apparentés ; à coupler avec un examen ophtalmologique si les variants évoquent un risque de Bardet-Biedl."
+  },
+  "groupes": ["Neuromusculaire"],
+  "tags": [
+    "Musculaire",
+    "Rare",
+    "Ubiquitine"
+  ],
+  "references": [
+    {
+      "label": "OMIM 254110",
+      "url": "https://omim.org/entry/254110"
+    },
+    {
+      "label": "Orphanet ORPHA1878",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=1878"
+    }
+  ],
+  "aRetenir": "TRIM32 : un gène, deux syndromes — LGMD R8 (myopathie sarcotubulaire légère, AR) et syndrome de Bardet-Biedl type 11 (rétinopathie + polydactylie + obésité + rein). Devant une LGMD légère, penser à rechercher des signes extra-musculaires."
+}

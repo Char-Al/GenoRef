@@ -1,0 +1,95 @@
+{
+  "id": "lgmd-r10-titinopathie",
+  "nom": "LGMD R10 (titinopathie)",
+  "synonymes": [
+    "LGMD2J",
+    "Titinopathie récessive",
+    "Myopathie musculaire tibiale (TMD, forme dominante apparentée)",
+    "HMERF (insuffisance respiratoire précoce)"
+  ],
+  "omim": "608807",
+  "orpha": "ORPHA140922",
+  "resume": "Titinopathie par variants du gène TTN (le plus grand gène humain) : formes récessives des ceintures (R10) et dominantes (myopathie tibiale, HMERF avec insuffisance respiratoire précoce).",
+  "transmission": "AR",
+  "prevalence": "< 1 / 1 000 000 (fondations finlandaises pour les formes dominantes apparentées)",
+  "ageApparition": "Adulte jeune (20-40 ans) pour la forme récessive ; adulte (35-50 ans) pour les formes dominantes",
+  "genes": [
+    {
+      "symbol": "TTN",
+      "nom": "Titine",
+      "locus": "2q31.2",
+      "role": "Plus grande protéine humaine : élastique du sarcomère (du disque Z à la ligne M), senseur mécanique et échafaudage pour les voies de signalisation",
+      "mecanisme": "Forme récessive (LGMD R10) : variants perte de fonction bialléliques ; formes dominantes (TMD, HMERF) : variants faux-sens dans les domaines d'assemblage des lignes M (ex. C30071R pour HMERF)"
+    }
+  ],
+  "mecanisme": "Déficit en titine → altération de l'élasticité et de l'assemblage sarcomérique → dégénérescence des fibres musculaires avec vacuoles bordées ; certains variants touchent aussi le cœur (cardiomyopathie dilatée TTN — l'un des gènes les plus fréquents en cardiologie).",
+  "penetrance": "Complète pour les formes récessives ; pénétrance incomplète possible dans les formes dominantes (TMD)",
+  "anticipation": null,
+  "signesCles": [
+    "Faiblesse proximale progressive des ceintures (forme récessive R10)",
+    "Atteinte distale : tibial antérieur (myopathie tibiale TMD, forme dominante) — pied tombant",
+    "Insuffisance respiratoire précoce et disproportionnée (HMERF : hereditary myopathy with early respiratory failure)",
+    "Cardiomyopathie dilatée possible (TTN est aussi un gène majeur de cardiomyopathie)",
+    "CK normale à modérément élevée ; IRM avec atteinte sélective des muscles (tibial antérieur, semi-membraneux)"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    },
+    {
+      "id": "HP:0001638",
+      "label": "Cardiomyopathie"
+    }
+  ],
+  "diagnostic": "Faiblesse proximale ou distale + CK normale ou discrète + insuffisance respiratoire inexpliquée → panel génétique LGMD incluant TTN (techniquement délicat : gène géant, 363 exons) ; l'IRM musculaire (atteinte sélective tibial antérieur / semi-membraneux) oriente fortement.",
+  "tests": [
+    {
+      "nom": "Panel génétique incluant TTN",
+      "detail": "Séquençage haut débit du gène TTN (grand gène, 363 exons) ; l'interprétation des variants faux-sens reste difficile"
+    },
+    {
+      "nom": "IRM musculaire",
+      "detail": "Atteinte sélective (tibial antérieur, semi-membraneux, adducteurs) — profil évocateur de titinopathie"
+    },
+    {
+      "nom": "EFR et polysomnographie",
+      "detail": "Dépistage de l'insuffisance respiratoire précoce (HMERF) — enjeu pronostique majeur"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "lgmd-r1-calpainopathie",
+    "lgmd-r2-dysferlinopathie",
+    "dystrophie-facio-scapulo-humerale"
+  ],
+  "priseEnCharge": [
+    "Suivi respiratoire rigoureux (EFR, saturation nocturne, VNI) — l'insuffisance respiratoire peut précéder la faiblesse musculaire",
+    "Suivi cardiaque (échographie, IRM) du fait du risque de cardiomyopathie dilatée",
+    "Kinésithérapie, orthèses de steppage (atteinte tibiale), appareillage",
+    "Aucun traitement curatif ; prise en charge symptomatique et support",
+    "Information génétique : distinguer formes récessives (R10) et dominantes (TMD, HMERF)"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "25 % pour les formes récessives (R10) ; 50 % pour les formes dominantes (TMD, HMERF) avec pénétrance incomplète possible — à préciser selon le variant identifié.",
+    "diagnosticPrenatal": "Possible si le(s) variant(s) familial(aux) est(sont) identifié(s) ; rarement demandé.",
+    "depistageFamilial": "Test ciblé des apparentés ; dans les formes dominantes, rechercher les signes (pied tombant, dyspnée) chez les porteurs."
+  },
+  "groupes": ["Neuromusculaire"],
+  "tags": [
+    "Musculaire",
+    "Respiratoire",
+    "Cardiovasculaire",
+    "Sarcomère"
+  ],
+  "references": [
+    {
+      "label": "OMIM 608807",
+      "url": "https://omim.org/entry/608807"
+    },
+    {
+      "label": "Orphanet ORPHA140922",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=140922"
+    }
+  ],
+  "aRetenir": "TTN = le plus grand gène humain : un même gène, plusieurs visages — LGMD R10 (récessive), myopathie tibiale TMD (dominante, pied tombant) et HMERF (dominante, insuffisance respiratoire précoce). L'atteinte respiratoire disproportionnée est le signe d'alarme à connaître."
+}

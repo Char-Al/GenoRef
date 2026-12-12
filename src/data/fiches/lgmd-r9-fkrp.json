@@ -1,0 +1,95 @@
+{
+  "id": "lgmd-r9-fkrp",
+  "nom": "LGMD R9 (FKRP)",
+  "synonymes": [
+    "LGMD2I",
+    "Dystroglycanopathie FKRP",
+    "Déficit en fukutine-related protein",
+    "MDDGC5 (forme congénitale sévère)"
+  ],
+  "omim": "607155",
+  "orpha": "ORPHA34515",
+  "resume": "LGMD récessive par déficit en FKRP (glycosylation de l'alpha-dystroglycane) : spectre de sévérité très large, du tableau congénital sévère à la forme des ceintures de l'adulte, avec cardiomyopathie fréquente.",
+  "transmission": "AR",
+  "prevalence": "≈ 1 / 50 000 en Europe du Nord (fondation c.826C>A) ; < 1 / 1 000 000 ailleurs",
+  "ageApparition": "Très variable : de la période néonatale (formes sévères) à l'adulte (formes des ceintures, le plus souvent 10-30 ans)",
+  "genes": [
+    {
+      "symbol": "FKRP",
+      "nom": "Fukutin-Related Protein",
+      "locus": "19q13.32",
+      "role": "Enzyme impliquée dans la glycosylation de l'alpha-dystroglycane, médiateur du lien matrice-sarcolemme",
+      "mecanisme": "Variants bialléliques (fondation c.826C>A / p.L276I en Europe du Nord) → hypoglycosylation de l'alpha-dystroglycane → mauvaise fixation de la laminine et fragilité musculaire"
+    }
+  ],
+  "mecanisme": "Hypoglycosylation de l'alpha-dystroglycane → perte du pont entre matrice extracellulaire (laminine 211) et cytosquelette → nécrose musculaire ; la sévérité suit le degré d'hypoglycosylation : formes congénitales sévères (MDC1C, Walker-Warburg) vs formes des ceintures plus tardives.",
+  "penetrance": "Complète ; expressivité très variable selon les variants (corrélation génotype-phénotype modeste)",
+  "anticipation": null,
+  "signesCles": [
+    "Faiblesse proximale progressive, prédominance des membres inférieurs",
+    "CK très élevée (souvent > 1 000 UI/L, jusqu'à 10 000), myoglobinuries possibles",
+    "Cardiomyopathie dilatée fréquente, pouvant précéder l'atteinte musculaire de plusieurs années",
+    "Insuffisance respiratoire progressive (diaphragme)",
+    "Hypertrophie des mollets possible ; perte de la marche vers 20-25 ans après le début (moyenne)"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    },
+    {
+      "id": "HP:0001638",
+      "label": "Cardiomyopathie"
+    }
+  ],
+  "diagnostic": "Faiblesse des ceintures + CK très élevée + cardiomyopathie → panel génétique LGMD (FKRP) ; la biopsie (hypoglycosylation de l'alpha-dystroglycane en immunohistochimie, anticorps IIH6/VIA4) oriente mais n'est plus indispensable.",
+  "tests": [
+    {
+      "nom": "Panel génétique LGMD",
+      "detail": "Séquençage haut débit incluant FKRP ; identification des deux variants bialléliques"
+    },
+    {
+      "nom": "Immunohistochimie alpha-dystroglycane",
+      "detail": "Hypoglycosylation (réduction du marquage IIH6/VIA4) sur la biopsie — oriente vers les dystroglycanopathies"
+    },
+    {
+      "nom": "Suivi cardiaque et respiratoire",
+      "detail": "Échographie/IRM cardiaque, EFR : l'atteinte cardiaque et respiratoire guide le pronostic"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "sarcoglycanopathies",
+    "dystrophie-musculaire-congenitale-lama2",
+    "lgmd-r1-calpainopathie"
+  ],
+  "priseEnCharge": [
+    "Suivi cardiaque très rapproché (échographie, IRM, Holter) — la cardiomyopathie peut précéder l'atteinte musculaire",
+    "Traitement de l'insuffisance cardiaque (IEC, bêtabloquants) ; transplantation cardiaque rarement nécessaire",
+    "Suivi respiratoire (EFR, VNI nocturne)",
+    "Kinésithérapie et appareillage selon l'évolution",
+    "Information génétique ; aucune thérapie curative validée à ce jour"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "25 % si les deux parents sont porteurs ; attention : les deux variants peuvent être d'intensité différente (un sévère + un modéré) et moduler la sévérité de l'enfant.",
+    "diagnosticPrenatal": "Possible si les deux variants familiaux sont connus ; recommandé pour les formes sévères de la famille.",
+    "depistageFamilial": "Recherche des variants chez les apparentés ; le variant c.826C>A est fréquent en Europe du Nord (porteurs ~1/50 à 1/100)."
+  },
+  "groupes": ["Neuromusculaire"],
+  "tags": [
+    "Musculaire",
+    "Cardiovasculaire",
+    "Dystroglycanopathie",
+    "Respiratoire"
+  ],
+  "references": [
+    {
+      "label": "OMIM 607155",
+      "url": "https://omim.org/entry/607155"
+    },
+    {
+      "label": "Orphanet ORPHA34515",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=34515"
+    }
+  ],
+  "aRetenir": "Faiblesse des ceintures + CK très élevée + cardiomyopathie = LGMD R9 : FKRP, AR, hypoglycosylation de l'alpha-dystroglycane. Le spectre est très large (formes congénitales sévères à formes tardives) — le cœur peut dominer le pronostic, d'où un suivi cardiologique dès le diagnostic."
+}

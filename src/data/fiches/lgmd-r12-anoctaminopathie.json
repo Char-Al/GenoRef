@@ -1,0 +1,95 @@
+{
+  "id": "lgmd-r12-anoctaminopathie",
+  "nom": "LGMD R12 (anoctaminopathie)",
+  "synonymes": [
+    "LGMD2L",
+    "Anoctaminopathie",
+    "Déficit en ANO5",
+    "Myopathie de Miyoshi type 3 (MMD3, forme distale)"
+  ],
+  "omim": "611307",
+  "orpha": "ORPHA206549",
+  "resume": "LGMD récessive par déficit en ANO5, de début adulte (4e-5e décennie), prédominance masculine, évolution très lente ; spectre allant de l'hyper-CKémie à la faiblesse proximale ou distale (Miyoshi-like).",
+  "transmission": "AR",
+  "prevalence": "≈ 1 / 100 000 (l'une des LGMD les plus fréquentes ; fondation dans l'exon 5 — c.191dupA — en Europe du Nord)",
+  "ageApparition": "Adulte (4e-5e décennie, extrêmes 15-70 ans), plus précoce et plus sévère chez l'homme",
+  "genes": [
+    {
+      "symbol": "ANO5",
+      "nom": "Anoctamine-5 (TMEM16E)",
+      "locus": "11p14.2",
+      "role": "Scramblase lipidique impliquée dans la réparation membranaire et le métabolisme osseux",
+      "mecanisme": "Variants bialléliques perte de fonction (fondation c.191dupA exon 5 en Europe du Nord) → défaut de réparation membranaire du muscle"
+    }
+  ],
+  "mecanisme": "Déficit en ANO5 → défaut de réparation des membranes musculaires (mécanisme proche de la dysferlinopathie) et perturbation du remodelage lipidique → nécrose progressive, avec infiltration graisseuse sélective à l'IRM (grands adducteurs, semi-membraneux) ; même gène responsable de la dysplasie cémento-ossifiante familiale (gnathodiaphyseal dysplasia) — deux phénotypes d'un même gène.",
+  "penetrance": "Complète mais expressivité variable ; les femmes sont souvent plus légèrement atteintes",
+  "anticipation": null,
+  "signesCles": [
+    "Faiblesse proximale des membres inférieurs d'installation très lente (4e-5e décennie)",
+    "Atteinte distale possible (Miyoshi-like : gastrocnémiens, MMD3)",
+    "Hyper-CKémie et myalgies à l'effort, souvent longtemps isolées",
+    "IRM : infiltration graisseuse sélective des grands adducteurs et du semi-membraneux",
+    "Cardiomyopathie et troubles du rythme possibles ; marche conservée très tardivement"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    }
+  ],
+  "diagnostic": "Adulte + hyper-CKémie/myalgies + IRM évocatrice (adducteurs) → panel génétique LGMD (ANO5) ; la biopsie est peu spécifique (nécrose, régénération, parfois vacuoles bordées).",
+  "tests": [
+    {
+      "nom": "Panel génétique LGMD",
+      "detail": "Séquençage haut débit incluant ANO5 ; recherche en priorité de la fondation c.191dupA (exon 5)"
+    },
+    {
+      "nom": "IRM musculaire",
+      "detail": "Infiltration graisseuse des grands adducteurs et du semi-membraneux — profil très évocateur"
+    },
+    {
+      "nom": "Dosage CK + ECG/Holter",
+      "detail": "CK élevée ; dépistage cardiaque (cardiomyopathie, troubles du rythme)"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "lgmd-r2-dysferlinopathie",
+    "lgmd-r1-calpainopathie",
+    "maladie-de-pompe"
+  ],
+  "priseEnCharge": [
+    "Kinésithérapie douce et maintien de l'activité (évolution lente)",
+    "Suivi cardiaque (ECG/Holter, échographie) et respiratoire dans les formes évoluées",
+    "Traitement des myalgies ; éviter les médicaments myotoxiques",
+    "Appareillage selon l'évolution (rarement nécessaire avant 60-70 ans)",
+    "Information génétique : prédilection masculine et évolution lente à expliquer aux familles"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "25 % si les deux parents sont porteurs ; les hommes atteints transmettent un allèle muté (enfants porteurs si l'autre parent est sain) ; prévalence accrue en Europe du Nord (fondation exon 5).",
+    "diagnosticPrenatal": "Possible si les deux variants familiaux sont connus ; rarement demandé (début tardif, évolution lente).",
+    "depistageFamilial": "Recherche ciblée des variants chez les apparentés, surtout les hommes de la fratrie (CK + examen)."
+  },
+  "groupes": ["Neuromusculaire"],
+  "tags": [
+    "Musculaire",
+    "Tardif",
+    "Réparation membranaire",
+    "Le plus fréquent"
+  ],
+  "references": [
+    {
+      "label": "OMIM 611307",
+      "url": "https://omim.org/entry/611307"
+    },
+    {
+      "label": "Orphanet ORPHA206549",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=206549"
+    },
+    {
+      "label": "GeneReviews — ANO5-Related Muscle Disease",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK114459/"
+    }
+  ],
+  "aRetenir": "Homme de 50 ans + myalgies/hyper-CKémie + IRM avec atteinte des adducteurs = LGMD R12 : ANO5, AR, fondation exon 5 en Europe du Nord. Évolution très lente (marche conservée tardivement) mais suivi cardiaque nécessaire ; même gène que la dysplasie cémento-ossifiante (os) — deux tissus, un gène."
+}

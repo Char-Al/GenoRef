@@ -1,0 +1,121 @@
+{
+  "id": "sarcoglycanopathies",
+  "nom": "Sarcoglycanopathies (LGMD R3-R6)",
+  "synonymes": [
+    "LGMD R3 (alpha, ex-2D)",
+    "LGMD R4 (béta, ex-2E)",
+    "LGMD R5 (gamma, ex-2C)",
+    "LGMD R6 (delta, ex-2F)",
+    "SCARMD (dystrophie musculaire autosomique récessive sévère)"
+  ],
+  "omim": "608099",
+  "orpha": "ORPHA62",
+  "resume": "Groupe de LGMD récessives par déficit d'une sous-unité du complexe sarcoglycane (α, β, γ, δ) lié à la dystrophine : tableau proche de Duchenne chez l'enfant, avec hypertrophie des mollets et cardiomyopathie possible.",
+  "transmission": "AR",
+  "prevalence": "≈ 1 / 100 000 (toutes formes) ; LGMD R3 (alpha) la plus fréquente en Europe, R5 (gamma) en Afrique du Nord",
+  "ageApparition": "Enfance ou adolescence (3-15 ans), formes plus précoces et plus sévères pour R5 et R6",
+  "genes": [
+    {
+      "symbol": "SGCA",
+      "nom": "Alpha-sarcoglycane (adhaline)",
+      "locus": "17q21.33",
+      "role": "Sous-unité du complexe sarcoglycane, ancre la matrice extracellulaire au sarcolemme via la dystrophine",
+      "mecanisme": "Variants bialléliques (variant R284H fréquent en Europe) → perte du complexe → LGMD R3"
+    },
+    {
+      "symbol": "SGCB",
+      "nom": "Béta-sarcoglycane",
+      "locus": "4q12",
+      "role": "Sous-unité du complexe sarcoglycane",
+      "mecanisme": "Variants bialléliques → LGMD R4"
+    },
+    {
+      "symbol": "SGCG",
+      "nom": "Gamma-sarcoglycane",
+      "locus": "13q12.12",
+      "role": "Sous-unité du complexe sarcoglycane",
+      "mecanisme": "Variants bialléliques (fondation del521T en Afrique du Nord et chez les gitans) → LGMD R5"
+    },
+    {
+      "symbol": "SGCD",
+      "nom": "Delta-sarcoglycane",
+      "locus": "5q33.2",
+      "role": "Sous-unité du complexe sarcoglycane",
+      "mecanisme": "Variants bialléliques → LGMD R6, souvent avec atteinte cardiaque marquée"
+    }
+  ],
+  "mecanisme": "Déficit d'une sous-unité → instabilité de tout le complexe sarcoglycane → rupture du lien dystrophine–matrice extracellulaire → fragilité membranaire et nécrose musculaire ; l'immunohistochimie montre une perte secondaire des autres sarcoglycanes (effet cascade), la dystrophine reste présente.",
+  "penetrance": "Complète ; sévérité variable selon le gène et le variant (intermédiaire entre Duchenne et Becker)",
+  "anticipation": null,
+  "signesCles": [
+    "Faiblesse proximale progressive dès l'enfance (marche conservée jusqu'à l'adolescence ou l'âge adulte selon la forme)",
+    "Hypertrophie des mollets, scapulae alatae, marche dandy — tableau « pseudo-Duchenne »",
+    "Rétractions achilléennes, marche sur la pointe des pieds",
+    "Cardiomyopathie dilatée possible (surtout R5 et R6) et atteinte respiratoire à un stade évolué",
+    "CK très élevée (10 à 50 fois la normale)"
+  ],
+  "hpo": [
+    {
+      "id": "HP:0001324",
+      "label": "Faiblesse musculaire"
+    },
+    {
+      "id": "HP:0001638",
+      "label": "Cardiomyopathie"
+    }
+  ],
+  "diagnostic": "Enfant/adolescent + CK très élevée + tableau pseudo-Duchenne avec dystrophine normale → immunohistochimie des sarcoglycanes sur biopsie (perte d'une sous-unité, souvent des autres en secondaire) → panel génétique LGMD ; l'analyse moléculaire directe (panel) est désormais souvent le premier test.",
+  "tests": [
+    {
+      "nom": "Panel génétique LGMD",
+      "detail": "Séquençage haut débit (SGCA, SGCB, SGCG, SGCD…) ; méthode de référence"
+    },
+    {
+      "nom": "Immunohistochimie sarcoglycanes",
+      "detail": "Perte d'une (ou plusieurs) sous-unités ; dystrophine présente — distingue des dystrophinopathies"
+    },
+    {
+      "nom": "Suivi cardiologique et respiratoire",
+      "detail": "Échographie cardiaque, EFR — systématiques dès le diagnostic"
+    }
+  ],
+  "diagnosticsDifferentiels": [
+    "duchenne",
+    "myopathie-de-becker",
+    "lgmd-r9-fkrp"
+  ],
+  "priseEnCharge": [
+    "Kinésithérapie et étirements (rétractions achilléennes), appareillage",
+    "Corticoïdes parfois utilisés (effet partiel, à discuter)",
+    "Suivi cardiaque systématique (échographie, ECG, IRM) et traitement de la cardiomyopathie",
+    "Suivi respiratoire (EFR, VNI) dans les formes évoluées",
+    "Information génétique ; thérapies géniques en développement"
+  ],
+  "conseilGenetique": {
+    "risqueRecurrence": "25 % si les deux parents sont porteurs ; les enfants d'un patient seront porteurs si l'autre parent est sain ; fréquence accrue avec consanguinité (formes de l'Afrique du Nord).",
+    "diagnosticPrenatal": "Possible si les deux variants familiaux sont connus ; à proposer pour les formes sévères.",
+    "depistageFamilial": "Recherche des variants chez les apparentés et la fratrie ; utile pour la planification familiale."
+  },
+  "groupes": ["Neuromusculaire"],
+  "tags": [
+    "Musculaire",
+    "Pédiatrique",
+    "Cardiovasculaire",
+    "Complexe dystrophine-glycoprotéine"
+  ],
+  "references": [
+    {
+      "label": "OMIM 608099 (LGMD R3)",
+      "url": "https://omim.org/entry/608099"
+    },
+    {
+      "label": "Orphanet ORPHA62 (R3)",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=62"
+    },
+    {
+      "label": "Orphanet ORPHA353 (R5)",
+      "url": "https://www.orpha.net/consor/cgi-bin/OC_Exp.php?Lng=FR&Expert=353"
+    }
+  ],
+  "aRetenir": "Enfant + CK très élevée + mollets hypertrophiés + dystrophine NORMALE = penser sarcoglycanopathie (R3-R6) : AR, déficit d'une sous-unité du complexe dystrophine-glycoprotéine. L'IHC montre une perte en cascade des sarcoglycanes — le tableau clinique mime Duchenne mais le gène DMD est sain."
+}
