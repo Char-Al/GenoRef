@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import PathologyList from "./components/PathologyList.jsx";
 import PathologyDetail from "./components/PathologyDetail.jsx";
 import { byId } from "./data/pathologies.js";
@@ -9,122 +9,150 @@ import Revision from "./components/Revision.jsx";
 import Compare from "./components/Compare.jsx";
 
 function Header({ view, setView, onNewFiche }) {
-  const primaryTabs = [
-    { id: "list", label: "Fiches", icon: "🗂️" },
-    { id: "graph", label: "Graphe des liens", icon: "🕸️" },
-    { id: "revision", label: "Révision", icon: "🃏" },
-  ];
-  const secondaryTabs = [
-    { id: "compare", label: "⚖️ Comparer" },
-    { id: "glossary", label: "📖 Glossaire" },
+  const items = [
+    {
+      id: "list",
+      icon: "🗂️",
+      label: "Fiches",
+      description: "Fiches de pathologies, recherche et filtres",
+    },
+    {
+      id: "graph",
+      icon: "🕸️",
+      label: "Graphe des liens",
+      description: "Visualiser les liens entre pathologies",
+    },
+    {
+      id: "revision",
+      icon: "🃏",
+      label: "Révision",
+      description: "Flashcards et QCM",
+    },
+    {
+      id: "compare",
+      icon: "⚖️",
+      label: "Comparer",
+      description: "Deux fiches côte à côte",
+    },
+    {
+      id: "glossary",
+      icon: "📖",
+      label: "Glossaire",
+      description: "Définitions des termes génétiques",
+    },
   ];
   const [menuOpen, setMenuOpen] = useState(false);
-  const menuRef = useRef(null);
 
   useEffect(() => {
     if (!menuOpen) return undefined;
-    const onPointer = (e) => {
-      if (menuRef.current && !menuRef.current.contains(e.target)) {
-        setMenuOpen(false);
-      }
-    };
     const onKey = (e) => {
       if (e.key === "Escape") setMenuOpen(false);
     };
-    window.addEventListener("mousedown", onPointer);
     window.addEventListener("keydown", onKey);
+    document.body.style.overflow = "hidden";
     return () => {
-      window.removeEventListener("mousedown", onPointer);
       window.removeEventListener("keydown", onKey);
+      document.body.style.overflow = "";
     };
   }, [menuOpen]);
 
-  const secondaryActive = secondaryTabs.some((t) => t.id === view.name);
+  const select = (id) => {
+    setView({ name: id });
+    setMenuOpen(false);
+  };
 
   return (
-    <header className="no-print sticky top-0 z-40 border-b border-slate-200 bg-white/90 backdrop-blur">
+    <>
+      <header className="no-print sticky top-0 z-40 border-b border-slate-200 bg-white/90 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4">
-        <button
-          type="button"
-          onClick={() => setView({ name: "list" })}
-          className="flex items-center gap-2"
-        >
-          <span className="text-2xl">🧬</span>
-          <div className="text-left">
-            <h1 className="text-lg font-bold leading-tight text-slate-900">
-              GenoRef
-            </h1>
-            <p className="hidden text-xs text-slate-500 sm:block">
-              Fiches de pathologies génétiques
-            </p>
-          </div>
-        </button>
-        <div className="flex items-center gap-2">
-          <nav className="flex gap-1 rounded-lg bg-slate-100 p-1">
-            {primaryTabs.map((tab) => (
-              <button
-                key={tab.id}
-                type="button"
-                onClick={() => setView({ name: tab.id })}
-                className={`rounded-md px-3 py-1.5 text-sm font-medium transition ${
-                  view.name === tab.id
-                    ? "bg-white text-indigo-700 shadow-sm"
-                    : "text-slate-500 hover:text-slate-700"
-                }`}
-              >
-                <span className="mr-1">{tab.icon}</span>
-                <span className="hidden sm:inline">{tab.label}</span>
-                <span className="sm:hidden">{tab.label.split(" ")[0]}</span>
-              </button>
-            ))}
-            <div className="relative" ref={menuRef}>
-              <button
-                type="button"
-                onClick={() => setMenuOpen((open) => !open)}
-                aria-label="Autres outils"
-                className={`rounded-md px-3 py-1.5 text-sm font-medium transition ${
-                  secondaryActive || menuOpen
-                    ? "bg-white text-indigo-700 shadow-sm"
-                    : "text-slate-500 hover:text-slate-700"
-                }`}
-              >
-                ⋯
-              </button>
-              {menuOpen && (
-                <div className="absolute right-0 top-full z-50 mt-2 w-48 rounded-xl border border-slate-200 bg-white p-1 shadow-lg">
-                  {secondaryTabs.map((tab) => (
-                    <button
-                      key={tab.id}
-                      type="button"
-                      onClick={() => {
-                        setView({ name: tab.id });
-                        setMenuOpen(false);
-                      }}
-                      className={`flex w-full items-center gap-2 rounded-lg px-3 py-2 text-left text-sm font-medium transition ${
-                        view.name === tab.id
-                          ? "bg-indigo-50 text-indigo-700"
-                          : "text-slate-600 hover:bg-slate-50"
-                      }`}
-                    >
-                      {tab.label}
-                    </button>
-                  ))}
-                </div>
-              )}
-            </div>
-          </nav>
+        <div className="flex items-center gap-3">
           <button
             type="button"
-            onClick={onNewFiche}
-            className="rounded-lg bg-indigo-600 px-3 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-indigo-700"
-            title="Créer une nouvelle fiche"
+            onClick={() => setMenuOpen(true)}
+            aria-label="Ouvrir la navigation"
+            className="rounded-lg border border-slate-200 px-3 py-2 text-sm font-semibold text-slate-600 transition hover:bg-slate-50"
           >
-            <span className="sm:hidden">＋</span>
-            <span className="hidden sm:inline">＋ Fiche</span>
+            ☰
+          </button>
+          <button
+            type="button"
+            onClick={() => select("list")}
+            className="flex items-center gap-2"
+          >
+            <span className="text-2xl">🧬</span>
+            <div className="text-left">
+              <h1 className="text-lg font-bold leading-tight text-slate-900">
+                GenoRef
+              </h1>
+              <p className="hidden text-xs text-slate-500 sm:block">
+                Fiches de pathologies génétiques
+              </p>
+            </div>
           </button>
         </div>
+        <button
+          type="button"
+          onClick={onNewFiche}
+          className="rounded-lg bg-indigo-600 px-3 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-indigo-700"
+          title="Créer une nouvelle fiche"
+        >
+          <span className="sm:hidden">＋</span>
+          <span className="hidden sm:inline">＋ Fiche</span>
+        </button>
       </div>
-    </header>
+      </header>
+
+      {menuOpen && (
+        <div
+          className="no-print fixed inset-0 z-50 bg-slate-900/40 backdrop-blur-sm"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) setMenuOpen(false);
+          }}
+        >
+          <div className="flex h-full w-80 max-w-[85vw] flex-col bg-white shadow-2xl">
+            <div className="flex items-center justify-between border-b border-slate-100 p-4">
+              <span className="flex items-center gap-2 text-base font-bold text-slate-900">
+                <span className="text-xl">🧬</span> GenoRef
+              </span>
+              <button
+                type="button"
+                onClick={() => setMenuOpen(false)}
+                aria-label="Fermer la navigation"
+                className="rounded-lg bg-slate-100 px-2.5 py-1 text-sm font-medium text-slate-600 hover:bg-slate-200"
+              >
+                ✕
+              </button>
+            </div>
+            <nav className="flex-1 space-y-1 overflow-y-auto p-3">
+              {items.map((item) => (
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={() => select(item.id)}
+                  className={`flex w-full items-start gap-3 rounded-xl p-3 text-left transition ${
+                    view.name === item.id
+                      ? "bg-indigo-50 text-indigo-700"
+                      : "text-slate-700 hover:bg-slate-50"
+                  }`}
+                >
+                  <span className="text-lg leading-none">{item.icon}</span>
+                  <span>
+                    <span className="block text-sm font-semibold">{item.label}</span>
+                    <span className="block text-xs text-slate-400">
+                      {item.description}
+                    </span>
+                  </span>
+                </button>
+              ))}
+            </nav>
+            <p className="border-t border-slate-100 p-4 text-center text-[11px] text-slate-400">
+              Outil d'étude — ne remplace pas les sources officielles (OMIM,
+              Orphanet, GeneReviews)
+            </p>
+          </div>
+        </div>
+      )}
+    </>
   );
 }
 
