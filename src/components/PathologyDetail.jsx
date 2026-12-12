@@ -5,6 +5,7 @@ import {
   geneSymbolsOf,
   relatedPathologies,
 } from "../data/pathologies.js";
+import { filieresOfPathology, typeOf } from "../data/filieres.js";
 
 function Section({ title, children }) {
   return (
@@ -34,6 +35,7 @@ export default function PathologyDetail({
   onOpen,
   onBack,
   onCompare,
+  onFiliere,
 }) {
   const p = byId[pathologyId];
   const scrollRef = useRef(null);
@@ -60,6 +62,7 @@ export default function PathologyDetail({
   if (!p) return null;
 
   const related = relatedPathologies(p);
+  const filieres = filieresOfPathology(pathologyId);
 
   return (
     <div
@@ -263,6 +266,34 @@ export default function PathologyDetail({
               </div>
             </div>
           </Section>
+
+          {filieres.length > 0 && (
+            <Section title="Filière(s) de santé">
+              <div className="space-y-2">
+                {filieres.map((f) => {
+                  const meta = typeOf(f);
+                  return (
+                    <button
+                      key={f.id}
+                      type="button"
+                      onClick={() => onFiliere(f.id)}
+                      className="flex w-full items-center justify-between gap-2 rounded-lg border border-slate-200 p-3 text-left text-sm hover:border-indigo-300 hover:bg-indigo-50/40"
+                    >
+                      <span className="flex flex-wrap items-center gap-2">
+                        <span className={`inline-flex rounded-md px-2 py-0.5 text-xs font-semibold ring-1 ${meta.badge}`}>
+                          {meta.short}
+                        </span>
+                        <span className="font-medium text-slate-800">
+                          {f.acronyme} — {f.nom}
+                        </span>
+                      </span>
+                      <span className="shrink-0 font-semibold text-indigo-500">→</span>
+                    </button>
+                  );
+                })}
+              </div>
+            </Section>
+          )}
 
           {related.length > 0 && (
             <Section title="Pathologies liées">

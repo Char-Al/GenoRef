@@ -7,6 +7,9 @@ import Glossary from "./components/Glossary.jsx";
 import FicheBuilder from "./components/FicheBuilder.jsx";
 import Revision from "./components/Revision.jsx";
 import Compare from "./components/Compare.jsx";
+import FiliereList from "./components/FiliereList.jsx";
+import FiliereDetail from "./components/FiliereDetail.jsx";
+import { filiereById } from "./data/filieres.js";
 
 function Header({ view, setView, onNewFiche }) {
   const items = [
@@ -21,6 +24,12 @@ function Header({ view, setView, onNewFiche }) {
       icon: "🕸️",
       label: "Graphe des liens",
       description: "Visualiser les liens entre pathologies",
+    },
+    {
+      id: "filieres",
+      icon: "🏥",
+      label: "Fili\u00e8res",
+      description: "FSMR et r\u00e9seau onco reli\u00e9s aux pathologies",
     },
     {
       id: "revision",
@@ -177,6 +186,15 @@ export default function App({ view, setView }) {
       <main>
         {view.name === "graph" ? (
           <GraphView onOpen={openPathology} />
+        ) : view.name === "filieres" ? (
+          <FiliereList onOpen={(id) => setView({ name: "filiere", id })} />
+        ) : view.name === "filiere" && filiereById[view.id] ? (
+          <FiliereDetail
+            filiereId={view.id}
+            onOpen={openPathology}
+            onClose={() => setView({ name: "filieres" })}
+            suspended={openStack.length > 0}
+          />
         ) : view.name === "revision" ? (
           <Revision />
         ) : view.name === "compare" ? (
@@ -203,6 +221,10 @@ export default function App({ view, setView }) {
           onCompare={(id) => {
             closePathologies();
             setView({ name: "compare", a: id });
+          }}
+          onFiliere={(id) => {
+            closePathologies();
+            setView({ name: "filiere", id });
           }}
         />
       )}

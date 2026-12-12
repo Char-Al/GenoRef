@@ -1,0 +1,26 @@
+{
+  "id": "mcgre",
+  "nom": "Maladies constitutionnelles rares du globule rouge et de l'érythropoïèse",
+  "acronyme": "FilRougE-MCGRE",
+  "type": "FSMR",
+  "description": "Filière de santé maladies rares dédiée aux maladies constitutionnelles du globule rouge : syndromes drépanocytaires majeurs, thalassémies, anomalies de la membrane (sphérocytose héréditaire…), déficits enzymatiques (G6PD, pyruvate kinase) et dysérythropoïèses congénitales.",
+  "missions": [
+    "Coordonner les centres de référence et de compétence en pathologies du globule rouge",
+    "Élaborer et actualiser les PNDS (ex. PNDS syndromes drépanocytaires majeurs, 2024)",
+    "Structurer le dépistage néonatal de la drépanocytose et le suivi des patients",
+    "Harmoniser le diagnostic biologique et moléculaire (hématologie, génétique)",
+    "Coordonner la recherche clinique et les registres (données BaMaRa)",
+    "Développer la formation des professionnels et diffuser l'information aux familles"
+  ],
+  "organisation": "Créée en 2014 dans le cadre du 2ᵉ Plan National Maladies Rares, re-labellisée en 2019 puis en 2025. La filière s'appuie sur des centres de référence et de compétence répartis en France, y compris dans les territoires où la drépanocytose est la plus fréquente.",
+  "site": "https://filiere-mcgre.fr",
+  "pathologies": [
+    "drepanocytose"
+  ],
+  "tags": ["Filière", "Hématologie"],
+  "references": [
+    { "label": "Site de la filière FilRougE-MCGRE", "url": "https://filiere-mcgre.fr" },
+    { "label": "Portail des filières maladies rares", "url": "https://filieresmaladiesrares.fr/" }
+  ],
+  "aRetenir": "La drépanocytose est la maladie rare génétique la plus fréquente en France (plus de 14 000 malades) : son centre de référence relève de FilRougE-MCGRE, avec un dépistage néonatal organisé sur tout le territoire."
+}

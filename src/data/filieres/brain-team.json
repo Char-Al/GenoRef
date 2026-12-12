@@ -1,0 +1,25 @@
+{
+  "id": "brain-team",
+  "nom": "Maladies rares cérébrales et médullaires d'origine génétique",
+  "acronyme": "Brain-Team",
+  "type": "FSMR",
+  "description": "Filière de santé maladies rares dédiée aux maladies cérébrales et médullaires rares d'origine génétique : ataxies spinocérébelleuses (dont l'ataxie de Friedreich), paraparésies spastiques héréditaires, encéphalopathies génétiques et autres maladies neurodégénératives héréditaires du système nerveux central.",
+  "missions": [
+    "Coordonner les centres de référence et de compétence en neurogénétique",
+    "Élaborer des protocoles nationaux de diagnostic et de soins (ex. PNDS paraparésies spastiques)",
+    "Faciliter l'accès au diagnostic moléculaire (panels NGS des paraparésies spastiques et ataxies)",
+    "Soutenir la recherche clinique et les registres de patients",
+    "Diffuser des outils pédagogiques vers les médecins généralistes pour accélérer le diagnostic"
+  ],
+  "organisation": "Labellisée en 2014 à la suite de l'appel à projets du ministère de la Santé lancé en 2013 dans le cadre du 2ᵉ Plan National Maladies Rares.",
+  "site": "https://brain-team.fr",
+  "pathologies": [
+    "paraplegie-spg4"
+  ],
+  "tags": ["Filière", "Système nerveux"],
+  "references": [
+    { "label": "Site de la filière Brain-Team", "url": "https://brain-team.fr" },
+    { "label": "Portail des filières maladies rares", "url": "https://filieresmaladiesrares.fr/" }
+  ],
+  "aRetenir": "Les paraparésies spastiques héréditaires (SPG) sont explicitement exclues du champ de FILNEMUS et rattachées à Brain-Team — un point que le domaine d'expertise de FILNEMUS précise lui-même."
+}

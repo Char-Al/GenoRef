@@ -1,0 +1,26 @@
+{
+  "id": "muco-cftr",
+  "nom": "Mucoviscidose et affections liées à une anomalie de CFTR",
+  "acronyme": "Muco-CFTR",
+  "type": "FSMR",
+  "description": "Filière de santé maladies rares dédiée à la mucoviscidose et aux autres affections liées à une anomalie du gène CFTR (pancréatites héréditaires, agénésie des canaux déférents, bronchectasies CFTR-dépendantes…). Particularité : une filière construite autour d'un seul gène et d'une pathologie relativement fréquente pour une maladie rare.",
+  "missions": [
+    "Coordonner les centres de référence et de compétence mucoviscidose (CRCM) sur tout le territoire",
+    "Élaborer et actualiser le protocole national de diagnostic et de soins (PNDS)",
+    "Structurer le dépistage néonatal et le suivi longitudinal des patients",
+    "Accélérer l'accès aux traitements modulateurs de CFTR (ex. Kaftrio, dont le remboursement a été négocié avec les autorités de santé)",
+    "Favoriser la recherche clinique et les essais thérapeutiques",
+    "Informer et accompagner les familles, en lien étroit avec l'association Vaincre la Mucoviscidose"
+  ],
+  "organisation": "Créée en 2014, re-labellisée en 2019 puis en 2025. Le réseau s'appuie sur les Centres de Ressources et de Compétences de la Mucoviscidose (CRCM) répartis en France, en partenariat étroit avec l'association Vaincre la Mucoviscidose.",
+  "site": "https://muco-cftr.fr",
+  "pathologies": [
+    "mucoviscidose"
+  ],
+  "tags": ["Filière", "Pneumologie"],
+  "references": [
+    { "label": "Site de la filière Muco-CFTR", "url": "https://muco-cftr.fr" },
+    { "label": "Portail des filières maladies rares", "url": "https://filieresmaladiesrares.fr/" }
+  ],
+  "aRetenir": "Muco-CFTR est l'exemple d'une filière centrée sur un gène unique (CFTR) : au-delà de la mucoviscidose, elle couvre tout le spectre des « autres anomalies CFTR » que le conseiller en génétique peut rencontrer en consultation."
+}

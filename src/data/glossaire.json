@@ -130,5 +130,27 @@
       "terme": "Dépistage de porteurs",
       "definition": "Recherche chez des personnes saines de la mutation qu'elles pourraient transmettre (ex. mucoviscidose, drépanocytose). Base du conseil aux couples et du dépistage élargi (HAS)."
     }
+  ],
+  "Filières & dispositifs": [
+    {
+      "terme": "Filière de santé maladies rares (FSMR)",
+      "definition": "Réseau national labellisé par le ministère de la Santé (23 filières depuis 2014, re-labellisées en 2019 puis en 2025) qui coordonne, pour un groupe de maladies rares, les centres de référence et de compétence : parcours de soins, PNDS, registres, formation, recherche. Ex. FILNEMUS (neuromusculaire), FILSLAN (SLA et maladies du neurone moteur)."
+    },
+    {
+      "terme": "Centre de référence (CR)",
+      "definition": "Centre hospitalo-universitaire expert d'une maladie ou groupe de maladies rares (label de 5 ans) : expertise diagnostique, définition des protocoles et PNDS, recherche, animation du réseau. Chaque patient n'y est pas suivi au quotidien mais il peut y être orienté."
+    },
+    {
+      "terme": "Centre de compétence (CC)",
+      "definition": "Centre hospitalier de proximité rattaché à un centre de référence : assure le suivi des patients au niveau régional, en lien avec le CR. La filière coordonne l'ensemble CR + CC pour éviter les errances diagnostiques et raccourcir les trajets de soins."
+    },
+    {
+      "terme": "PNDS",
+      "definition": "Protocole National de Diagnostic et de Soins : document de référence élaboré par les filières et centres de référence (validé par la HAS) décrivant le parcours optimal — diagnostic, prise en charge, suivi — d'une maladie rare. Utile à connaître pour orienter un patient et son médecin traitant."
+    },
+    {
+      "terme": "Oncogénétique",
+      "definition": "Équivalent des filières en cancérologie, mais dispositif INCa–DGOS (pas une FSMR) : consultations d'oncogénétique (~80 principales + ~65 avancées), RCP d'oncogénétique, référentiels du GGC–Unicancer, laboratoires de génétique moléculaire et 17 programmes régionaux de suivi des personnes à risque. Environ 5 % des cancers sont liés à une prédisposition héréditaire."
+    }
   ]
 }

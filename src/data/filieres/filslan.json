@@ -1,0 +1,26 @@
+{
+  "id": "filslan",
+  "nom": "Filière SLA et maladies du neurone moteur",
+  "acronyme": "FILSLAN",
+  "type": "FSMR",
+  "description": "Filière de santé maladies rares dédiée à la sclérose latérale amyotrophique (maladie de Charcot) et aux autres maladies rares du neurone moteur, dont la maladie de Kennedy. Elle coordonne la prise en charge depuis l'annonce du diagnostic jusqu'au suivi, en lien avec les centres SLA répartis sur le territoire.",
+  "missions": [
+    "Structurer la coordination des centres SLA français et faciliter l'orientation des patients et des soignants",
+    "Protocoliser les soins pour harmoniser la prise en charge sur tout le territoire",
+    "Organiser la collecte des données cliniques (base nationale Maladies Rares) pour le suivi et la recherche",
+    "Favoriser et coordonner la recherche au niveau national et européen (réseau Euro-NMD)",
+    "Mettre à disposition des professionnels fiches maladie et documents pratiques (diététique, aides techniques, accompagnement social)"
+  ],
+  "organisation": "Créée en 2014 dans le cadre du 2ᵉ Plan National Maladies Rares (DGOS). Animation nationale assurée depuis 2021 par le Pr Philippe Couratier (CHU de Limoges). Le réseau s'appuie sur 7 centres de référence et 12 centres de ressources et de compétences.",
+  "site": "https://portail-sla.fr",
+  "pathologies": [
+    "sclerose-laterale-amyotrophique",
+    "maladie-de-kennedy"
+  ],
+  "tags": ["Filière", "Neurone moteur"],
+  "references": [
+    { "label": "Portail FILSLAN", "url": "https://portail-sla.fr" },
+    { "label": "Portail des filières maladies rares", "url": "https://filieresmaladiesrares.fr/" }
+  ],
+  "aRetenir": "Piège classique : la SLA et la maladie de Kennedy relèvent de FILSLAN, pas de FILNEMUS — les deux filières se partagent le neurone moteur (spinal pour FILNEMUS, bulbaire et cortical pour FILSLAN)."
+}

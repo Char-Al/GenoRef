@@ -1,0 +1,22 @@
+{
+  "id": "ma-nouvelle-filiere",
+  "nom": "Nom complet de la filière",
+  "acronyme": "ACRO",
+  "type": "FSMR",
+  "description": "Une phrase : à quel groupe de maladies la filière est-elle dédiée et que fait-elle pour les patients.",
+  "missions": [
+    "Mission principale 1",
+    "Mission principale 2"
+  ],
+  "organisation": "Création, labellisation, coordonnateur, structure (centres de référence et de compétence…).",
+  "site": "https://exemple.fr",
+  "pathologies": [
+    "id-fiche-pathologie-1",
+    "id-fiche-pathologie-2"
+  ],
+  "tags": [],
+  "references": [
+    { "label": "Portail des filières maladies rares", "url": "https://filieresmaladiesrares.fr/" }
+  ],
+  "aRetenir": "La phrase clé pour un conseiller en génétique."
+}

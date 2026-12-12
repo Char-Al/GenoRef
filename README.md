@@ -12,11 +12,12 @@ Fiches de pathologies génétiques pensées pour les études de **conseiller en 
 - **Révision espacée** : flashcards avec répétition espacée (algorithme simplifié type SM-2), deux sens de révision (fiche → réflexes, clinique → diagnostic), auto-évaluation en 4 niveaux avec intervalle prédictif, progression sauvegardée en localStorage.
 - **QCM** : questions à choix multiples générées automatiquement depuis les fiches (transmission, gènes, tableaux cliniques, groupes) + banque de questions personnelles dans `src/data/qcm/`. Correction immédiate avec explication ; les sessions font exactement la taille choisie et les erreurs reviennent dès la session suivante (même moteur de répétition espacée que les flashcards, progression distincte).
 - **Comparaison côte à côte** : deux fiches comparées point par point (génétique, clinique, diagnostic, conseil génétique…), différences surlignées, accessible depuis l'onglet Comparer ou le bouton « ⚖️ Comparer » d'une fiche.
+- **Filières & réseaux** : fiches des filières de santé maladies rares (FSMR) et du dispositif national d'oncogénétique, avec missions, organisation et pathologies rattachées ; liens dans les deux sens entre pathologies et filières.
 - **Impression** : chaque fiche est imprimable (bouton « Imprimer »).
 
 ## Stack
 
-React 18 + Vite + Tailwind CSS 4, graphe via `d3-force`. 100 % statique, déployé sur GitHub Pages via GitHub Actions. Les fiches sont des données JSON versionnées dans le repo, un fichier par pathologie dans `src/data/fiches/` (35 fiches disponibles, dont trois lots FILNEMUS — neuromusculaire et dystrophies des ceintures).
+React 18 + Vite + Tailwind CSS 4, graphe via `d3-force`. 100 % statique, déployé sur GitHub Pages via GitHub Actions. Les fiches sont des données JSON versionnées dans le repo, un fichier par pathologie dans `src/data/fiches/` (35 fiches disponibles, dont trois lots FILNEMUS — neuromusculaire et dystrophies des ceintures) et les filières dans `src/data/filieres/` (FSMR + dispositif d'oncogénétique).
 
 ## Ajouter une fiche
 
@@ -25,6 +26,10 @@ React 18 + Vite + Tailwind CSS 4, graphe via `d3-force`. 100 % statique, déploy
 **Option B — à la main** : copier [`src/data/fiches/_modele.json`](src/data/fiches/_modele.json), renommer avec l'`id`, remplir, committer. Un fichier par fiche, détecté automatiquement — le guide complet est dans [`docs/creer-une-fiche.md`](docs/creer-une-fiche.md).
 
 `diagnosticsDifferentiels` référence les `id` d'autres fiches : le graphe et la section « Pathologies liées » se mettent à jour automatiquement.
+
+## Ajouter une filière
+
+Copier [`src/data/filieres/_modele-filiere.json`](src/data/filieres/_modele-filiere.json) dans `src/data/filieres/`, renommer avec l'`id`, remplir : type (`FSMR` ou `ONCO`), missions, organisation, site officiel et surtout la liste `pathologies` avec les `id` des fiches concernées — les liens pathologie ⇄ filière se créent automatiquement dans les deux sens.
 
 ## Ajouter une question QCM
 

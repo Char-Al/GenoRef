@@ -1,0 +1,50 @@
+{
+  "id": "filnemus",
+  "nom": "Filière Maladies Neuromusculaires Rares",
+  "acronyme": "FILNEMUS",
+  "type": "FSMR",
+  "description": "Filière de santé maladies rares dédiée aux maladies neuromusculaires : amyotrophies spinales, dystrophies musculaires, myopathies congénitales et métaboliques, neuropathies périphériques héréditaires, maladies de la jonction neuromusculaire et du neurone moteur spinal. Elle structure le parcours de soins du diagnostic au suivi, sur tout le territoire.",
+  "missions": [
+    "Animer et coordonner les centres de référence et de compétence en neuromusculaire",
+    "Élaborer et diffuser les protocoles nationaux de diagnostic et de soins (PNDS)",
+    "Harmoniser le diagnostic moléculaire (annuaire des laboratoires de génétique par domaine)",
+    "Structurer les registres et bases de données patients (BaMaRa)",
+    "Favoriser les essais cliniques et l'accès aux thérapies innovantes",
+    "Informer patients et professionnels, en lien avec les associations (AFM-Téléthon)",
+    "Participer au réseau européen de référence Euro-NMD"
+  ],
+  "organisation": "Créée en 2014 dans le cadre du 2ᵉ Plan National Maladies Rares, re-labellisée en 2019 puis en 2025. Coordination assurée par le Pr Jean Pouget (CHU de Marseille). Le réseau s'appuie sur des centres de référence et des centres de compétence répartis en France métropolitaine et en Outre-mer.",
+  "site": "https://www.filnemus.fr",
+  "pathologies": [
+    "amyotrophie-spinale-5q",
+    "charcot-marie-tooth-1a",
+    "duchenne",
+    "dystrophie-facio-scapulo-humerale",
+    "dystrophie-musculaire-congenitale-lama2",
+    "dystrophie-myotonique-1",
+    "dystrophie-myotonique-2",
+    "emery-dreifuss",
+    "hnpp",
+    "lgmd-d1-dnajb6",
+    "lgmd-r10-titinopathie",
+    "lgmd-r12-anoctaminopathie",
+    "lgmd-r1-calpainopathie",
+    "lgmd-r2-dysferlinopathie",
+    "lgmd-r8-trim32",
+    "lgmd-r9-fkrp",
+    "maladie-de-mcardle",
+    "maladie-de-pompe",
+    "myasthenie-congenitale",
+    "myopathie-cores-centraux",
+    "myopathie-de-becker",
+    "myopathie-nemaline",
+    "myopathie-oculopharyngee",
+    "sarcoglycanopathies"
+  ],
+  "tags": ["Filière", "Neuromusculaire"],
+  "references": [
+    { "label": "Site de la filière FILNEMUS", "url": "https://www.filnemus.fr" },
+    { "label": "Portail des filières maladies rares", "url": "https://filieresmaladiesrares.fr/" }
+  ],
+  "aRetenir": "FILNEMUS couvre muscle, jonction neuromusculaire et neurone moteur spinal (amyotrophies spinales) — mais pas la SLA ni la maladie de Kennedy (FILSLAN), ni les paraparésies spastiques (Brain-Team), ni les cardiomyopathies (Cardiogen) : son domaine d'expertise les exclut explicitement."
+}

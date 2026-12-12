@@ -1,0 +1,28 @@
+{
+  "id": "oncogenetique",
+  "nom": "Dispositif national d'oncogénétique",
+  "acronyme": "Oncogénétique",
+  "type": "ONCO",
+  "description": "Équivalent des filières en cancérologie : le dispositif national d'oncogénétique (INCa–DGOS) organise la prise en charge des personnes porteuses d'une prédisposition héréditaire au cancer, qui concernent environ 5 % des cancers. Plus de 80 gènes de prédisposition sont aujourd'hui identifiés (BRCA1/2, Lynch, APC/MUTYH, TP53, PTEN, MEN1/RET…).",
+  "missions": [
+    "Identifier les cas index par les critères INCa en consultation d'oncogénétique (~80 consultations principales, surtout CHU et centres de lutte contre le cancer, et ~65 consultations avancées)",
+    "Réaliser les tests germinaux (panels NGS de gènes de prédisposition)",
+    "Informer les apparentés et organiser les tests prédictifs en respectant les règles du conseil génétique",
+    "Organiser le suivi des personnes à risque via 17 programmes régionaux et interrégionaux de suivi (DGOS–INCa)",
+    "Rédiger les référentiels de prise en charge via le Groupe Génétique et Cancer (GGC – Unicancer)",
+    "Valider les indications en Réunion de Concertation Pluridisciplinaire (RCP) d'oncogénétique",
+    "Déployer la génomique clinique via les plateformes France Médecine Génomique 2025 : SeqOIA (Île-de-France) et AURAGEN (Auvergne-Rhône-Alpes)"
+  ],
+  "organisation": "Dispositif piloté par l'INCa et la DGOS (et non une FSMR labellisée) : réseau de consultations d'oncogénétique, 26 laboratoires de biologie moléculaire habilités, RCP d'oncogénétique dans chaque région, référentiels du GGC – Unicancer.",
+  "site": "https://www.e-cancer.fr",
+  "pathologies": [
+    "neurofibromatose-1"
+  ],
+  "tags": ["Réseau onco", "Cancérologie"],
+  "references": [
+    { "label": "INCa — Oncogénétique", "url": "https://www.e-cancer.fr/" },
+    { "label": "GGC — Unicancer", "url": "https://www.unicancer.fr/" },
+    { "label": "Portail des filières maladies rares (comparaison)", "url": "https://filieresmaladiesrares.fr/" }
+  ],
+  "aRetenir": "En cancérologie, l'équivalent des FSMR n'est pas une filière mais le dispositif d'oncogénétique (INCa–DGOS) : logique « cas index → test germinatif → information des apparentés → programmes de suivi ». La NF1 illustre le lien génétique–cancers (gliomes, MPNST)."
+}

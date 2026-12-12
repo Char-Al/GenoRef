@@ -1,0 +1,27 @@
+{
+  "id": "anddi-rares",
+  "nom": "Anomalies du Développement et Déficience Intellectuelle de causes Rares",
+  "acronyme": "AnDDI-Rares",
+  "type": "FSMR",
+  "description": "Filière de santé maladies rares dédiée aux anomalies du développement et aux déficiences intellectuelles de cause rare : syndromes malformatifs, déficiences intellectuelles syndromiques (X fragile…), troubles du neurodéveloppement rares. Elle relie les centres experts, les plateformes de coordination et le secteur médico-social.",
+  "missions": [
+    "Coordonner les centres de référence et de compétence en anomalies du développement et déficience intellectuelle",
+    "Harmoniser les pratiques diagnostiques (anamnèse, examens cliniques, outils diagnostiques)",
+    "Faciliter l'accès au diagnostic étiologique, notamment par séquençage haut débit",
+    "Faire le lien entre le sanitaire et le médico-social (annonce, scolarisation, accompagnement)",
+    "Développer la formation des professionnels et l'information des familles",
+    "Animer des registres et favoriser la recherche"
+  ],
+  "organisation": "Créée en 2014 dans le cadre du 2ᵉ Plan National Maladies Rares, re-labellisée en 2019 puis en 2025. Coordination assurée par le Pr Laurence Olivier-Faivre (CHU de Dijon).",
+  "site": "https://www.anddi-rares.org",
+  "pathologies": [
+    "x-fragile",
+    "syndrome-de-rett"
+  ],
+  "tags": ["Filière", "Développement"],
+  "references": [
+    { "label": "Site de la filière AnDDI-Rares", "url": "https://www.anddi-rares.org" },
+    { "label": "Portail des filières maladies rares", "url": "https://filieresmaladiesrares.fr/" }
+  ],
+  "aRetenir": "AnDDI-Rares est la filière à connaître pour l'orientation des patients avec déficience intellectuelle de cause génétique : X fragile et syndrome de Rett en sont des exemples emblématiques."
+}

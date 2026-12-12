@@ -1,0 +1,26 @@
+{
+  "id": "g2m",
+  "nom": "Maladies Héréditaires du Métabolisme",
+  "acronyme": "G2M",
+  "type": "FSMR",
+  "description": "Filière de santé maladies rares dédiée aux maladies héréditaires du métabolisme : erreurs innés du métabolisme (aminoacidopathies, glycosylations congénitales, porphyries), maladies lysosomales (dont les glycogénoses), intolérances alimentaires héréditaires. Ces maladies touchent tous les organes et relèvent souvent de la médecine interne et de la pédiatrie.",
+  "missions": [
+    "Coordonner les centres de référence et de compétence en maladies métaboliques héréditaires",
+    "Élaborer et diffuser les protocoles nationaux de diagnostic et de soins (PNDS)",
+    "Harmoniser le diagnostic biologique et moléculaire, souvent urgent dans les formes néonatales",
+    "Structurer le dépistage néonatal élargi et le suivi des patients dépistés",
+    "Développer les traitements spécifiques (enzymothérapie, diététique, thérapies innovantes)",
+    "Animer registres et essais cliniques, en lien avec les associations de patients"
+  ],
+  "organisation": "Créée en 2014 dans le cadre du 2ᵉ Plan National Maladies Rares. Animation confiée au Pr Brigitte Chabrol jusqu'en 2018, puis au Pr Pascale de Lonlay (CHU Necker-Enfants Malades, Paris).",
+  "site": "https://www.filiere-g2m.fr",
+  "pathologies": [
+    "maladie-de-pompe"
+  ],
+  "tags": ["Filière", "Métabolisme"],
+  "references": [
+    { "label": "Site de la filière G2M", "url": "https://www.filiere-g2m.fr" },
+    { "label": "Portail des filières maladies rares", "url": "https://filieresmaladiesrares.fr/" }
+  ],
+  "aRetenir": "Chevauchement filières : la maladie de Pompe (glycogénose) relève à la fois de G2M (maladie métabolique) et de FILNEMUS (atteinte musculaire) — une même pathologie peut être rattachée à plusieurs filières."
+}
