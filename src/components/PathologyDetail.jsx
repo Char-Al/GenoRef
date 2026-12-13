@@ -360,13 +360,15 @@ export default function PathologyDetail({
                   </button>
                 ))}
               </div>
-              {hiddenRelated > 0 && (
+              {sortedRelated.length > RELATED_LIMIT && (
                 <button
                   type="button"
-                  onClick={() => setShowAllRelated(true)}
+                  onClick={() => setShowAllRelated((v) => !v)}
                   className="no-print mt-2 text-xs font-medium text-indigo-600 hover:text-indigo-700"
                 >
-                  Afficher {hiddenRelated} autre{hiddenRelated > 1 ? "s" : ""} pathologie{hiddenRelated > 1 ? "s" : ""} liée{hiddenRelated > 1 ? "s" : ""}…
+                  {showAllRelated
+                    ? "Réduire"
+                    : `Afficher ${hiddenRelated} autre${hiddenRelated > 1 ? "s" : ""} pathologie${hiddenRelated > 1 ? "s" : ""} liée${hiddenRelated > 1 ? "s" : ""}…`}
                 </button>
               )}
             </Section>
