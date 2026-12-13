@@ -4,21 +4,7 @@ import {
   pathologiesOfFiliere,
   typeOf,
 } from "../data/filieres.js";
-
-function formatDate(iso) {
-  const d = new Date(`${iso}T00:00:00`);
-  return Number.isNaN(d.getTime()) ? iso : d.toLocaleDateString("fr-FR");
-}
-
-function ValidationLine({ validation }) {
-  if (!validation?.validePar) return null;
-  return (
-    <p className="mt-4 text-xs font-medium text-emerald-700">
-      ✅ Fiche validée par {validation.validePar}
-      {validation.date ? ` le ${formatDate(validation.date)}` : ""}
-    </p>
-  );
-}
+import { ValidationBadge } from "./Badges.jsx";
 
 export default function FiliereDetail({ filiereId, onOpen, onClose, suspended }) {
   const f = filiereById[filiereId];
@@ -61,6 +47,7 @@ export default function FiliereDetail({ filiereId, onOpen, onClose, suspended })
                 {meta.short}
               </span>
               <span className="text-xs text-slate-400">{meta.label}</span>
+              <ValidationBadge validation={f.validation} />
             </div>
             <h2 className="text-2xl font-bold break-words text-slate-900">
               {f.acronyme} — {f.nom}
@@ -140,8 +127,6 @@ export default function FiliereDetail({ filiereId, onOpen, onClose, suspended })
               💡 À retenir — {f.aRetenir}
             </p>
           </div>
-
-          <ValidationLine validation={f.validation} />
 
           <footer className="mt-4 flex flex-wrap gap-2 border-t border-slate-100 pt-4">
             {(f.references ?? []).map((r) => (

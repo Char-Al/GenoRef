@@ -13,6 +13,23 @@ export function TransmissionBadge({ code, full = false }) {
   );
 }
 
+export function ValidationBadge({ validation }) {
+  if (!validation?.validePar) return null;
+  const d = validation.date ? new Date(`${validation.date}T00:00:00`) : null;
+  const dateStr =
+    d && !Number.isNaN(d.getTime())
+      ? d.toLocaleDateString("fr-FR")
+      : validation.date;
+  return (
+    <span
+      title={`Fiche validée par ${validation.validePar}${dateStr ? ` le ${dateStr}` : ""}`}
+      className="inline-flex items-center gap-1 rounded-md bg-emerald-50 px-2 py-0.5 text-xs font-semibold text-emerald-700 ring-1 ring-inset ring-emerald-200 cursor-help"
+    >
+      ✅ Validée
+    </span>
+  );
+}
+
 export function Tag({ children }) {
   return (
     <span className="inline-flex items-center rounded-md bg-slate-100 px-2 py-0.5 text-xs text-slate-600">
