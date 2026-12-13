@@ -58,7 +58,7 @@ export default function Qcm() {
   const [pos, setPos] = useState(0);
   const [picked, setPicked] = useState(null);
   const [session, setSession] = useState({ correct: 0, total: 0 });
-  const [, setProgressTick] = useState(0);
+  const [progressTick, setProgressTick] = useState(0);
   const [builderOpen, setBuilderOpen] = useState(false);
 
   const storedThemes =
@@ -72,7 +72,7 @@ export default function Qcm() {
     [deck, themeKey]
   );
 
-  const stats = useMemo(() => deckStats(scoped), [scoped]);
+  const stats = useMemo(() => deckStats(scoped), [scoped, progressTick]);
   const available = prefs.includeAll
     ? scoped.length
     : stats.due + Math.min(stats.fresh, 10);
