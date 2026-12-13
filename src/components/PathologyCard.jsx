@@ -31,13 +31,13 @@ export default function PathologyCard({ pathology, onOpen }) {
       className="group flex h-full flex-col gap-3 rounded-xl border border-slate-200 bg-white p-5 text-left shadow-sm transition hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500"
     >
       <div className="flex items-start justify-between gap-3">
-        <h3 className="text-base font-semibold text-slate-900 group-hover:text-indigo-700">
-          {p.nom}
-        </h3>
-        <span className="flex shrink-0 items-center gap-1.5">
+        <div className="min-w-0 space-y-1">
+          <h3 className="text-base font-semibold text-slate-900 group-hover:text-indigo-700">
+            {p.nom}
+          </h3>
           <ValidationBadge validation={p.validation} />
-          <TransmissionBadge code={p.transmission} />
-        </span>
+        </div>
+        <TransmissionBadge code={p.transmission} />
       </div>
 
       <p className="line-clamp-2 text-sm text-slate-600">{p.resume}</p>
