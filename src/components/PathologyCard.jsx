@@ -5,6 +5,23 @@ import {
 } from "./Badges.jsx";
 import { transmissionOf, geneSymbolsOf } from "../data/pathologies.js";
 
+function ValidationBadge({ validation }) {
+  if (!validation?.validePar) return null;
+  const d = validation.date ? new Date(`${validation.date}T00:00:00`) : null;
+  const dateStr =
+    d && !Number.isNaN(d.getTime())
+      ? d.toLocaleDateString("fr-FR")
+      : validation.date;
+  return (
+    <span
+      title={`Fiche validée par ${validation.validePar}${dateStr ? ` le ${dateStr}` : ""}`}
+      className="inline-flex shrink-0 items-center gap-1 rounded-md bg-emerald-50 px-1.5 py-0.5 text-[11px] font-semibold text-emerald-700 ring-1 ring-emerald-200"
+    >
+      ✅ Validée
+    </span>
+  );
+}
+
 export default function PathologyCard({ pathology, onOpen }) {
   const p = pathology;
   return (
@@ -17,7 +34,10 @@ export default function PathologyCard({ pathology, onOpen }) {
         <h3 className="text-base font-semibold text-slate-900 group-hover:text-indigo-700">
           {p.nom}
         </h3>
-        <TransmissionBadge code={p.transmission} />
+        <span className="flex shrink-0 items-center gap-1.5">
+          <ValidationBadge validation={p.validation} />
+          <TransmissionBadge code={p.transmission} />
+        </span>
       </div>
 
       <p className="line-clamp-2 text-sm text-slate-600">{p.resume}</p>
