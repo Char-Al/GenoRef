@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { GeneChip, Tag, TransmissionBadge } from "./Badges.jsx";
 import {
   byId,
@@ -10,6 +10,19 @@ import { filieresOfPathology, typeOf } from "../data/filieres.js";
 function formatDate(iso) {
   const d = new Date(`${iso}T00:00:00`);
   return Number.isNaN(d.getTime()) ? iso : d.toLocaleDateString("fr-FR");
+}
+
+const RELATED_LIMIT = 6;
+
+function sortRelated(list) {
+  return [...list].sort((a, b) => {
+    if (a.isDifferentiel !== b.isDifferentiel) return a.isDifferentiel ? -1 : 1;
+    const geneDiff = b.sharedGenes.length - a.sharedGenes.length;
+    if (geneDiff !== 0) return geneDiff;
+    const groupeDiff = b.sharedGroupes.length - a.sharedGroupes.length;
+    if (groupeDiff !== 0) return groupeDiff;
+    return a.pathology.nom.localeCompare(b.pathology.nom, "fr");
+  });
 }
 
 function Section({ title, children }) {
@@ -64,9 +77,20 @@ export default function PathologyDetail({
     scrollRef.current?.scrollTo({ top: 0 });
   }, [pathologyId]);
 
+  const [showAllRelated, setShowAllRelated] = useState(false);
+
+  useEffect(() => {
+    setShowAllRelated(false);
+  }, [pathologyId]);
+
   if (!p) return null;
 
   const related = relatedPathologies(p);
+  const sortedRelated = sortRelated(related);
+  const visibleRelated = showAllRelated
+    ? sortedRelated
+    : sortedRelated.slice(0, RELATED_LIMIT);
+  const hiddenRelated = sortedRelated.length - visibleRelated.length;
   const filieres = filieresOfPathology(pathologyId);
 
   return (
@@ -306,10 +330,10 @@ export default function PathologyDetail({
             </Section>
           )}
 
-          {related.length > 0 && (
+          {sortedRelated.length > 0 && (
             <Section title="Pathologies liées">
               <div className="space-y-2">
-                {related.map((r) => (
+                {visibleRelated.map((r) => (
                   <button
                     key={r.pathology.id}
                     type="button"
@@ -336,6 +360,15 @@ export default function PathologyDetail({
                   </button>
                 ))}
               </div>
+              {hiddenRelated > 0 && (
+                <button
+                  type="button"
+                  onClick={() => setShowAllRelated(true)}
+                  className="no-print mt-2 text-xs font-medium text-indigo-600 hover:text-indigo-700"
+                >
+                  Afficher {hiddenRelated} autre{hiddenRelated > 1 ? "s" : ""} pathologie{hiddenRelated > 1 ? "s" : ""} liée{hiddenRelated > 1 ? "s" : ""}…
+                </button>
+              )}
             </Section>
           )}
 
