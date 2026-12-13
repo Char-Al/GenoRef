@@ -1,0 +1,70 @@
+[
+  {
+    "id": "filiere-fsmr-nombre",
+    "theme": "Filières",
+    "question": "Combien de filières de santé maladies rares (FSMR) sont labellisées en France ?",
+    "options": ["23", "15", "35", "8"],
+    "answer": 0,
+    "explication": "23 FSMR créées en 2014, re-labellisées en 2019 puis en 2025 : elles coordonnent centres de référence et centres de compétence pour un groupe de maladies rares."
+  },
+  {
+    "id": "filiere-fsmr-mission",
+    "theme": "Filières",
+    "question": "Qu'est-ce qu'une FSMR coordonne en priorité ?",
+    "options": [
+      "Les centres de référence et les centres de compétence",
+      "Les laboratoires de biologie moléculaire privés",
+      "Le dépistage néonatal national",
+      "Les essais cliniques industriels"
+    ],
+    "answer": 0,
+    "explication": "La FSMR anime le réseau des centres de référence (CR, expertise) et centres de compétence (CC, suivi de proximité), élabore les PNDS et structure registres et formation."
+  },
+  {
+    "id": "filiere-sla",
+    "theme": "Filières",
+    "question": "Quelle filière prend en charge la sclérose latérale amyotrophique (SLA) et la maladie de Kennedy ?",
+    "options": ["FILSLAN", "FILNEMUS", "Brain-Team", "NeuroSphinx"],
+    "answer": 0,
+    "explication": "FILSLAN (SLA et maladies du neurone moteur) — et non FILNEMUS, dont le domaine d'expertise exclut explicitement ces maladies."
+  },
+  {
+    "id": "filiere-gfco",
+    "theme": "Filières",
+    "question": "Sur quel champ travaille principalement le GFCO ?",
+    "options": [
+      "La génétique somatique des tumeurs",
+      "Les prédispositions héréditaires au cancer",
+      "Les maladies héréditaires du métabolisme",
+      "Le dépistage prénatal"
+    ],
+    "answer": 0,
+    "explication": "Le GFCO (Groupe Francophone de Cytogénomique Oncologique) harmonise la génétique SOMATIQUE des tumeurs — à distinguer de l'oncogénétique constitutionnelle (dispositif INCa–DGOS, GGC)."
+  },
+  {
+    "id": "filiere-inca",
+    "theme": "Filières",
+    "question": "Qui pilote le dispositif national d'oncogénétique ?",
+    "options": [
+      "L'INCa et la DGOS",
+      "La HAS seule",
+      "Les agences régionales de santé",
+      "Unicancer"
+    ],
+    "answer": 0,
+    "explication": "Le dispositif d'oncogénétique est piloté par l'INCa avec la DGOS : ~80 consultations principales + ~65 avancées, 26 laboratoires, RCP d'oncogénétique, référentiels du GGC – Unicancer."
+  },
+  {
+    "id": "filiere-pnds",
+    "theme": "Filières",
+    "question": "Que signifie PNDS, élaboré par les filières et validé par la HAS ?",
+    "options": [
+      "Protocole National de Diagnostic et de Soins",
+      "Plan National de Dépistage Systématique",
+      "Programme Nutritionnel de Suivi",
+      "Panel de NGS Diagnostique Standardisé"
+    ],
+    "answer": 0,
+    "explication": "Le PNDS décrit le parcours optimal (diagnostic, prise en charge, suivi) d'une maladie rare ; il guide le médecin traitant et l'entourage du patient."
+  }
+]

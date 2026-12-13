@@ -5,6 +5,11 @@ import {
   TRANSMISSIONS,
   transmissionOf,
 } from "./pathologies.js";
+import {
+  filieres,
+  filieresOfPathology,
+  pathologiesOfFiliere,
+} from "./filieres.js";
 
 const modules = import.meta.glob(["./qcm/*.json", "!./qcm/_*.json"], {
   eager: true,
@@ -116,6 +121,46 @@ function autoQuestions(list = pathologies) {
   return questions;
 }
 
+function autoFiliereQuestions() {
+  const questions = [];
+  const acronymes = filieres.map((f) => f.acronyme);
+  const allNames = pathologies.map((p) => p.nom);
+
+  pathologies.forEach((p) => {
+    const linked = filieresOfPathology(p.id);
+    if (linked.length !== 1) return;
+    const f = linked[0];
+    const { options, answer } = buildOptions(f.acronyme, acronymes);
+    questions.push({
+      id: `auto-filiere-${p.id}`,
+      theme: "Filières",
+      question: `À quelle filière de santé (ou dispositif équivalent) « ${p.nom} » est-elle rattachée ?`,
+      options,
+      answer,
+      explication: `${f.acronyme} — ${f.nom}.`,
+    });
+  });
+
+  filieres.forEach((f) => {
+    const members = pathologiesOfFiliere(f);
+    if (members.length === 0) return;
+    const correct = members[0];
+    const pool = allNames.filter((n) => !members.some((m) => m.nom === n));
+    if (pool.length < 3) return;
+    const { options, answer } = buildOptions(correct.nom, pool);
+    questions.push({
+      id: `auto-filiere-inverse-${f.id}`,
+      theme: "Filières",
+      question: `Quelle pathologie relève de la filière ${f.acronyme} ?`,
+      options,
+      answer,
+      explication: `${correct.nom} relève de ${f.acronyme} (${f.nom}).`,
+    });
+  });
+
+  return questions;
+}
+
 export function qcmDeck(list = pathologies) {
-  return [...manualQuestions, ...autoQuestions(list)];
+  return [...manualQuestions, ...autoFiliereQuestions(), ...autoQuestions(list)];
 }
