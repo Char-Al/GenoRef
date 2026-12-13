@@ -2,12 +2,24 @@ import { useMemo, useState } from "react";
 import {
   pathologies,
   TRANSMISSIONS,
-  allTags,
-  allGroupes,
   filterPathologies,
   searchPathologies,
 } from "../data/pathologies.js";
 import PathologyCard from "./PathologyCard.jsx";
+
+const CHIP_LIMIT = 8;
+
+function countBy(list, key) {
+  const counts = new Map();
+  list.forEach((p) =>
+    (p[key] ?? []).forEach((v) =>
+      counts.set(v, (counts.get(v) ?? 0) + 1)
+    )
+  );
+  return [...counts.entries()].sort(
+    (a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "fr")
+  );
+}
 
 function FilterSection({ title, children }) {
   return (
@@ -20,7 +32,7 @@ function FilterSection({ title, children }) {
   );
 }
 
-function ToggleChip({ active, onClick, children, color }) {
+function ToggleChip({ active, onClick, children, count }) {
   return (
     <button
       type="button"
@@ -31,11 +43,55 @@ function ToggleChip({ active, onClick, children, color }) {
           : "border-slate-200 bg-white text-slate-500 hover:border-slate-300"
       }`}
     >
-      {color && (
-        <span className="h-2 w-2 rounded-full" style={{ backgroundColor: color }} />
-      )}
       {children}
+      {typeof count === "number" && (
+        <span
+          className={`text-[10px] ${
+            active ? "text-indigo-400" : "text-slate-400"
+          }`}
+        >
+          {count}
+        </span>
+      )}
     </button>
+  );
+}
+
+function CollapsibleChips({ items, selected, onToggle }) {
+  const [expanded, setExpanded] = useState(false);
+  const selectedSet = new Set(selected);
+  const top = items.slice(0, CHIP_LIMIT);
+  const topNames = new Set(top.map(([v]) => v));
+  const selectedExtras = items.filter(
+    ([v]) => selectedSet.has(v) && !topNames.has(v)
+  );
+  const visible = expanded ? items : [...top, ...selectedExtras];
+  const hidden = items.length - visible.length;
+
+  return (
+    <>
+      <div className="flex flex-wrap gap-1.5">
+        {visible.map(([value, count]) => (
+          <ToggleChip
+            key={value}
+            active={selected.includes(value)}
+            onClick={() => onToggle(value)}
+            count={count}
+          >
+            {value}
+          </ToggleChip>
+        ))}
+      </div>
+      {(hidden > 0 || expanded) && (
+        <button
+          type="button"
+          onClick={() => setExpanded((v) => !v)}
+          className="mt-2 text-xs font-medium text-indigo-600 hover:text-indigo-700"
+        >
+          {expanded ? "Réduire" : `Afficher ${hidden} de plus…`}
+        </button>
+      )}
+    </>
   );
 }
 
@@ -46,8 +102,8 @@ export default function PathologyList({ onOpen }) {
   const [groupes, setGroupes] = useState([]);
   const [showFilters, setShowFilters] = useState(true);
 
-  const tagsOptions = useMemo(() => allTags(), []);
-  const groupesOptions = useMemo(() => allGroupes(), []);
+  const tagCounts = useMemo(() => countBy(pathologies, "tags"), []);
+  const groupeCounts = useMemo(() => countBy(pathologies, "groupes"), []);
 
   const results = useMemo(() => {
     const searched = searchPathologies(pathologies, query);
@@ -107,7 +163,6 @@ export default function PathologyList({ onOpen }) {
                     key={code}
                     active={transmissions.includes(code)}
                     onClick={() => toggle(setTransmissions)(code)}
-                    color={meta.color}
                   >
                     {meta.short}
                   </ToggleChip>
@@ -116,31 +171,19 @@ export default function PathologyList({ onOpen }) {
             </FilterSection>
 
             <FilterSection title="Groupes">
-              <div className="flex flex-wrap gap-1.5">
-                {groupesOptions.map((g) => (
-                  <ToggleChip
-                    key={g}
-                    active={groupes.includes(g)}
-                    onClick={() => toggle(setGroupes)(g)}
-                  >
-                    {g}
-                  </ToggleChip>
-                ))}
-              </div>
+              <CollapsibleChips
+                items={groupeCounts}
+                selected={groupes}
+                onToggle={toggle(setGroupes)}
+              />
             </FilterSection>
 
             <FilterSection title="Tags">
-              <div className="flex flex-wrap gap-1.5">
-                {tagsOptions.map((t) => (
-                  <ToggleChip
-                    key={t}
-                    active={tags.includes(t)}
-                    onClick={() => toggle(setTags)(t)}
-                  >
-                    {t}
-                  </ToggleChip>
-                ))}
-              </div>
+              <CollapsibleChips
+                items={tagCounts}
+                selected={tags}
+                onToggle={toggle(setTags)}
+              />
             </FilterSection>
 
             {activeFilters > 0 && (
