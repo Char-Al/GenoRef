@@ -73,8 +73,8 @@ export default function PathologyDetail({
       }}
     >
       <div className="print-full my-8 w-full max-w-3xl rounded-2xl bg-white shadow-2xl">
-        <header className="flex items-start justify-between gap-4 border-b border-slate-100 p-6">
-          <div className="space-y-2">
+        <header className="flex flex-col-reverse gap-3 border-b border-slate-100 p-4 sm:flex-row sm:items-start sm:justify-between sm:gap-4 sm:p-6">
+          <div className="min-w-0 space-y-2">
             {previous && onBack && (
               <button
                 type="button"
@@ -84,7 +84,7 @@ export default function PathologyDetail({
                 ← Retour à {previous.nom}
               </button>
             )}
-            <h2 className="text-2xl font-bold text-slate-900">{p.nom}</h2>
+            <h2 className="text-2xl font-bold break-words text-slate-900">{p.nom}</h2>
             {(p.synonymes ?? []).length > 0 && (
               <p className="text-sm italic text-slate-500">
                 {p.synonymes.join(" · ")}
@@ -97,7 +97,7 @@ export default function PathologyDetail({
               ))}
             </div>
           </div>
-          <div className="no-print flex shrink-0 items-center gap-2">
+          <div className="no-print flex w-full shrink-0 items-center justify-end gap-2 sm:w-auto">
             {onCompare && (
               <button
                 type="button"

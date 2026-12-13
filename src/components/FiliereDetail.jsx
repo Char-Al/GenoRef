@@ -39,19 +39,19 @@ export default function FiliereDetail({ filiereId, onOpen, onClose, suspended })
       }}
     >
       <div className="print-full my-8 w-full max-w-3xl rounded-2xl bg-white shadow-2xl">
-        <header className="flex items-start justify-between gap-4 border-b border-slate-100 p-6">
-          <div className="space-y-2">
+        <header className="flex flex-col-reverse gap-3 border-b border-slate-100 p-4 sm:flex-row sm:items-start sm:justify-between sm:gap-4 sm:p-6">
+          <div className="min-w-0 space-y-2">
             <div className="flex flex-wrap items-center gap-2">
               <span className={`inline-flex rounded-md px-2 py-0.5 text-xs font-semibold ring-1 ${meta.badge}`}>
                 {meta.short}
               </span>
               <span className="text-xs text-slate-400">{meta.label}</span>
             </div>
-            <h2 className="text-2xl font-bold text-slate-900">
+            <h2 className="text-2xl font-bold break-words text-slate-900">
               {f.acronyme} — {f.nom}
             </h2>
           </div>
-          <div className="no-print flex shrink-0 items-center gap-2">
+          <div className="no-print flex w-full shrink-0 items-center justify-end gap-2 sm:w-auto">
             {f.site && (
               <a
                 href={f.site}
