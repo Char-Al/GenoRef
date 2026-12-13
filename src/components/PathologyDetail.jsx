@@ -1,16 +1,16 @@
 import { useEffect, useRef } from "react";
-import {
-  GeneChip,
-  Tag,
-  TransmissionBadge,
-  ValidationBadge,
-} from "./Badges.jsx";
+import { GeneChip, Tag, TransmissionBadge } from "./Badges.jsx";
 import {
   byId,
   geneSymbolsOf,
   relatedPathologies,
 } from "../data/pathologies.js";
 import { filieresOfPathology, typeOf } from "../data/filieres.js";
+
+function formatDate(iso) {
+  const d = new Date(`${iso}T00:00:00`);
+  return Number.isNaN(d.getTime()) ? iso : d.toLocaleDateString("fr-FR");
+}
 
 function Section({ title, children }) {
   return (
@@ -97,11 +97,16 @@ export default function PathologyDetail({
             )}
             <div className="flex flex-wrap items-center gap-2">
               <TransmissionBadge code={p.transmission} full />
-              <ValidationBadge validation={p.validation} />
               {(p.tags ?? []).map((t) => (
                 <Tag key={t}>{t}</Tag>
               ))}
             </div>
+            {p.validation?.validePar && (
+              <p className="text-xs font-medium text-emerald-700">
+                ✅ Fiche validée par {p.validation.validePar}
+                {p.validation.date ? ` le ${formatDate(p.validation.date)}` : ""}
+              </p>
+            )}
           </div>
           <div className="no-print flex w-full shrink-0 items-center justify-end gap-2 sm:w-auto">
             {onCompare && (

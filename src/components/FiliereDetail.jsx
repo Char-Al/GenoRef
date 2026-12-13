@@ -4,7 +4,12 @@ import {
   pathologiesOfFiliere,
   typeOf,
 } from "../data/filieres.js";
-import { ValidationBadge } from "./Badges.jsx";
+
+function formatDate(iso) {
+  const d = new Date(`${iso}T00:00:00`);
+  return Number.isNaN(d.getTime()) ? iso : d.toLocaleDateString("fr-FR");
+}
+
 
 export default function FiliereDetail({ filiereId, onOpen, onClose, suspended }) {
   const f = filiereById[filiereId];
@@ -47,8 +52,13 @@ export default function FiliereDetail({ filiereId, onOpen, onClose, suspended })
                 {meta.short}
               </span>
               <span className="text-xs text-slate-400">{meta.label}</span>
-              <ValidationBadge validation={f.validation} />
             </div>
+            {f.validation?.validePar && (
+              <p className="text-xs font-medium text-emerald-700">
+                ✅ Fiche validée par {f.validation.validePar}
+                {f.validation.date ? ` le ${formatDate(f.validation.date)}` : ""}
+              </p>
+            )}
             <h2 className="text-2xl font-bold break-words text-slate-900">
               {f.acronyme} — {f.nom}
             </h2>
