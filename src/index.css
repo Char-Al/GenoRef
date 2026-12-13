@@ -9,31 +9,43 @@ body {
 }
 
 @media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  html,
   body {
     background: white !important;
+    height: auto !important;
+    overflow: visible !important;
   }
+
   .no-print {
     display: none !important;
   }
-  body * {
-    visibility: hidden !important;
+
+  .app-shell:has(> .print-area)
+    > *:not(.print-area):not(:has(> .print-area)) {
+    display: none !important;
   }
-  .print-area,
-  .print-area * {
-    visibility: visible !important;
+
+  .app-shell:has(> .print-area) main > .print-area {
+    display: none !important;
   }
+
   .print-area {
-    position: absolute !important;
-    inset: 0 auto auto 0 !important;
-    width: 100% !important;
-    height: auto !important;
-    max-height: none !important;
+    display: block !important;
+    position: static !important;
+    inset: auto !important;
+    z-index: auto !important;
     overflow: visible !important;
     margin: 0 !important;
     padding: 0 !important;
     background: none !important;
     backdrop-filter: none !important;
   }
+
   .print-full {
     max-width: 100% !important;
     width: 100% !important;
@@ -41,5 +53,31 @@ body {
     box-shadow: none !important;
     border-radius: 0 !important;
     border: none !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .print-full * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .print-full .rounded-lg,
+  .print-full .rounded-xl,
+  .print-full .rounded-2xl {
+    break-inside: avoid;
+  }
+
+  .print-full h2,
+  .print-full h3,
+  .print-full dt {
+    break-after: avoid;
+  }
+
+  .print-full a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 10px;
+    color: #64748b;
+    word-break: break-all;
   }
 }

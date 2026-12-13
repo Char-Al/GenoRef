@@ -176,7 +176,7 @@ export default function App({ view, setView }) {
   const closePathologies = () => setOpenStack([]);
 
   return (
-    <div className="min-h-screen">
+    <div className="app-shell min-h-screen">
       <Header
         view={view}
         setView={setView}
