@@ -1,0 +1,24 @@
+{
+  "id": "gfco",
+  "nom": "Groupe Francophone de Cytogénomique Oncologique",
+  "acronyme": "GFCO",
+  "type": "INST",
+  "description": "Société savante des professionnels de la génétique somatique des tumeurs solides : médecins, pharmaciens, biologistes, pathologistes et ingénieurs impliqués dans l'analyse cytogénétique et moléculaire des cancers. Son but est de promouvoir une médecine de précision pertinente et de qualité, au service des malades atteints de cancers.",
+  "missions": [
+    "Diffuser des recommandations de bonnes pratiques en génétique somatique des tumeurs",
+    "Harmoniser les pratiques professionnelles par des réunions et groupes de travail (Mardis du GFCO)",
+    "Organiser les programmes d'assurance qualité des analyses (Gen&Tiss, avec l'AFAQAP)",
+    "Constituer et maintenir des bases de données de référence : Atlas de Génétique et de Cytogénétique en Oncologie et en Hématologie, base SoVad des variants somatiques de signification inconnue (VUS)",
+    "Former et représenter la discipline auprès des institutionnels, en interaction avec le CNP de Pathologie, le GGC – Unicancer et l'ACLC"
+  ],
+  "organisation": "Association créée en 1992 (initialement pour la cytogénétique oncologique), déposée en 2001. Membre de la FFGH (Fédération Française de Génétique Humaine). Champs couverts : tous les domaines de génétique des tumeurs, de la biologie moléculaire à la cytogénétique.",
+  "site": "https://gfco.fr",
+  "pathologies": [],
+  "tags": ["Réseau onco", "Société savante"],
+  "references": [
+    { "label": "Site du GFCO", "url": "https://gfco.fr" },
+    { "label": "Atlas de Génétique et Cytogénétique en Oncologie", "url": "https://atlasgeneticsoncology.org" },
+    { "label": "FFGH — GFCO", "url": "https://www.ffgh.net/membres/gfco-groupe-francophone-de-cytogenomique-oncologique/" }
+  ],
+  "aRetenir": "À ne pas confondre : le GFCO travaille sur la génétique SOMATIQUE des tumeurs (anomalies acquises par la tumeur, cytogénomique, VUS somatiques) — l'oncogénétique constitutionnelle (prédispositions héréditaires, fiche « Dispositif d'oncogénétique ») en est le pendant germinatif."
+}

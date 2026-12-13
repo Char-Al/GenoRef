@@ -151,6 +151,10 @@
     {
       "terme": "Oncogénétique",
       "definition": "Équivalent des filières en cancérologie, mais dispositif INCa–DGOS (pas une FSMR) : consultations d'oncogénétique (~80 principales + ~65 avancées), RCP d'oncogénétique, référentiels du GGC–Unicancer, laboratoires de génétique moléculaire et 17 programmes régionaux de suivi des personnes à risque. Environ 5 % des cancers sont liés à une prédisposition héréditaire."
+    },
+    {
+      "terme": "Génétique somatique (vs constitutionnelle)",
+      "definition": "Génétique constitutionnelle : variant présent dans toutes les cellules, hérité ou de novo, transmissible (base du conseil génétique et de l'oncogénétique). Génétique somatique : anomalies acquises par la tumeur uniquement, non transmissibles, analysées pour le diagnostic, le pronostic et le choix thérapeutique (cytogénomique oncologique, GFCO). Les deux se croisent en pratique : un panel tumoral peut révéler un variant somatique évoquant une prédisposition constitutionnelle."
     }
   ]
 }

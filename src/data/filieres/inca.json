@@ -1,0 +1,25 @@
+{
+  "id": "inca",
+  "nom": "Institut National du Cancer",
+  "acronyme": "INCa",
+  "type": "INST",
+  "description": "Agence d'expertise sanitaire et scientifique en cancérologie de l'État, chargée de coordonner l'ensemble des actions de lutte contre le cancer : prévention, dépistages organisés, organisation des soins, recherche, information des malades et des professionnels.",
+  "missions": [
+    "Produire expertises, recommandations nationales, référentiels et avis (cliniciens, patients, décideurs)",
+    "Piloter le dispositif d'oncogénétique avec la DGOS : consultations, laboratoires de biologie moléculaire, programmes régionaux de suivi des personnes à risque",
+    "Développer et garantir les dépistages organisés et l'égalité d'accès aux soins",
+    "Animer les réseaux régionaux de cancérologie, en lien avec les agences régionales de santé (ARS)",
+    "Coordonner et financer la recherche clinique en cancérologie (intergroupes coopérateurs labellisés)",
+    "Déployer la médecine génomique en cancérologie via le plan France Médecine Génomique 2025 (plateformes SeqOIA et AURAGEN)",
+    "Informer la population, les malades et les professionnels (cancer.fr / e-cancer.fr)"
+  ],
+  "organisation": "Groupement d'intérêt public (GIP) créé par la loi de santé publique du 9 août 2004, issu du plan cancer 2003-2007. Placé sous la tutelle conjointe du ministère de la Santé et du ministère de l'Enseignement supérieur et de la Recherche, il rassemble l'État, l'assurance maladie, les associations de lutte contre le cancer (Ligue, ARC), les fédérations hospitalières et les organismes de recherche (Inserm, CNRS).",
+  "site": "https://www.e-cancer.fr",
+  "pathologies": [],
+  "tags": ["Réseau onco", "Institution"],
+  "references": [
+    { "label": "INCa — e-cancer.fr", "url": "https://www.e-cancer.fr" },
+    { "label": "Annuaire du service public — INCa", "url": "https://lannuaire.service-public.gouv.fr/gouvernement/6ea4f4e1-2258-4df7-981c-588d02326211" }
+  ],
+  "aRetenir": "L'INCa est l'institution de référence en cancérologie : il pilote le dispositif d'oncogénétique (avec la DGOS) et finance la génomique clinique (SeqOIA, AURAGEN). À distinguer des FSMR, qui relèvent de la DGOS seule."
+}

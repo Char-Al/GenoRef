@@ -1,4 +1,4 @@
-import { filieres, typeOf } from "../data/filieres.js";
+import { filieres, typeOf, FILIERE_SECTIONS } from "../data/filieres.js";
 
 function FiliereCard({ filiere, onOpen }) {
   const meta = typeOf(filiere);
@@ -15,7 +15,9 @@ function FiliereCard({ filiere, onOpen }) {
           {meta.short}
         </span>
         <span className="text-xs text-slate-400">
-          {count} fiche{count > 1 ? "s" : ""} liée{count > 1 ? "s" : ""}
+          {count > 0
+            ? `${count} fiche${count > 1 ? "s" : ""} liée${count > 1 ? "s" : ""}`
+            : "Acteur national"}
         </span>
       </div>
       <h3 className="text-base font-bold text-slate-900">{filiere.acronyme}</h3>
@@ -31,9 +33,6 @@ function FiliereCard({ filiere, onOpen }) {
 }
 
 export default function FiliereList({ onOpen }) {
-  const fsmr = filieres.filter((f) => f.type === "FSMR");
-  const onco = filieres.filter((f) => f.type === "ONCO");
-
   return (
     <div className="mx-auto max-w-7xl px-4 py-6">
       <div className="mb-6">
@@ -43,8 +42,9 @@ export default function FiliereList({ onOpen }) {
           <strong>23 filières de santé maladies rares (FSMR)</strong>, labellisées
           par le ministère de la Santé pour coordonner centres de référence et
           centres de compétence, ainsi que leur équivalent en cancérologie, le{" "}
-          <strong>dispositif national d'oncogénétique</strong> (INCa–DGOS).
-          Chaque fiche indique quelles pathologies y sont rattachées.
+          <strong>dispositif national d'oncogénétique</strong> (INCa–DGOS), ses
+          institutions et sociétés savantes. Chaque fiche indique quelles
+          pathologies y sont rattachées.
         </p>
         <p className="mt-2 max-w-3xl text-xs text-slate-400">
           Toutes les pathologies n'ont pas de filière : Huntington, Marfan ou la
@@ -52,23 +52,22 @@ export default function FiliereList({ onOpen }) {
         </p>
       </div>
 
-      <h3 className="mb-3 text-xs font-semibold uppercase tracking-wide text-slate-400">
-        Filières de santé maladies rares
-      </h3>
-      <div className="mb-8 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
-        {fsmr.map((f) => (
-          <FiliereCard key={f.id} filiere={f} onOpen={onOpen} />
-        ))}
-      </div>
-
-      <h3 className="mb-3 text-xs font-semibold uppercase tracking-wide text-slate-400">
-        Équivalent onco
-      </h3>
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
-        {onco.map((f) => (
-          <FiliereCard key={f.id} filiere={f} onOpen={onOpen} />
-        ))}
-      </div>
+      {FILIERE_SECTIONS.map((section) => {
+        const items = filieres.filter((f) => f.type === section.type);
+        if (items.length === 0) return null;
+        return (
+          <div key={section.type} className="mb-8 last:mb-0">
+            <h3 className="mb-3 text-xs font-semibold uppercase tracking-wide text-slate-400">
+              {section.title}
+            </h3>
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
+              {items.map((f) => (
+                <FiliereCard key={f.id} filiere={f} onOpen={onOpen} />
+              ))}
+            </div>
+          </div>
+        );
+      })}
     </div>
   );
 }

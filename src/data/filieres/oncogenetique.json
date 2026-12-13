@@ -13,7 +13,7 @@
     "Valider les indications en Réunion de Concertation Pluridisciplinaire (RCP) d'oncogénétique",
     "Déployer la génomique clinique via les plateformes France Médecine Génomique 2025 : SeqOIA (Île-de-France) et AURAGEN (Auvergne-Rhône-Alpes)"
   ],
-  "organisation": "Dispositif piloté par l'INCa et la DGOS (et non une FSMR labellisée) : réseau de consultations d'oncogénétique, 26 laboratoires de biologie moléculaire habilités, RCP d'oncogénétique dans chaque région, référentiels du GGC – Unicancer.",
+  "organisation": "Dispositif piloté par l'INCa et la DGOS (et non une FSMR labellisée) : réseau de consultations d'oncogénétique, 26 laboratoires de biologie moléculaire habilités, RCP d'oncogénétique dans chaque région, référentiels du GGC – Unicancer. Il se distingue de la génétique somatique des tumeurs, harmonisée par le GFCO (voir fiches INCa et GFCO).",
   "site": "https://www.e-cancer.fr",
   "pathologies": [
     "neurofibromatose-1"

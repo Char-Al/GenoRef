@@ -26,7 +26,20 @@ export const FILIERE_TYPES = {
     definition:
       "Dispositif INCa–DGOS organisant la prise en charge des prédispositions héréditaires au cancer : consultations, RCP d'oncogénétique, laboratoires et programmes de suivi.",
   },
+  INST: {
+    label: "Institution / société savante",
+    short: "Institution",
+    badge: "bg-amber-50 text-amber-700 ring-amber-200",
+    definition:
+      "Organisme national (agence d'État ou société savante) qui structure, finance ou harmonise la génétique en cancérologie, sans être un réseau de soins.",
+  },
 };
+
+export const FILIERE_SECTIONS = [
+  { type: "FSMR", title: "Filières de santé maladies rares" },
+  { type: "ONCO", title: "Équivalent onco" },
+  { type: "INST", title: "Institutions & sociétés savantes" },
+];
 
 export function typeOf(filiere) {
   return FILIERE_TYPES[filiere?.type] ?? FILIERE_TYPES.FSMR;
