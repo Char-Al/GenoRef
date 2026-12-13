@@ -5,6 +5,21 @@ import {
   typeOf,
 } from "../data/filieres.js";
 
+function formatDate(iso) {
+  const d = new Date(`${iso}T00:00:00`);
+  return Number.isNaN(d.getTime()) ? iso : d.toLocaleDateString("fr-FR");
+}
+
+function ValidationLine({ validation }) {
+  if (!validation?.validePar) return null;
+  return (
+    <p className="mt-4 text-xs font-medium text-emerald-700">
+      ✅ Fiche validée par {validation.validePar}
+      {validation.date ? ` le ${formatDate(validation.date)}` : ""}
+    </p>
+  );
+}
+
 export default function FiliereDetail({ filiereId, onOpen, onClose, suspended }) {
   const f = filiereById[filiereId];
   const scrollRef = useRef(null);
@@ -125,6 +140,8 @@ export default function FiliereDetail({ filiereId, onOpen, onClose, suspended })
               💡 À retenir — {f.aRetenir}
             </p>
           </div>
+
+          <ValidationLine validation={f.validation} />
 
           <footer className="mt-4 flex flex-wrap gap-2 border-t border-slate-100 pt-4">
             {(f.references ?? []).map((r) => (

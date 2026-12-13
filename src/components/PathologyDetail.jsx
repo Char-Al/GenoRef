@@ -28,6 +28,21 @@ function BulletList({ items }) {
   );
 }
 
+function formatDate(iso) {
+  const d = new Date(`${iso}T00:00:00`);
+  return Number.isNaN(d.getTime()) ? iso : d.toLocaleDateString("fr-FR");
+}
+
+function ValidationLine({ validation }) {
+  if (!validation?.validePar) return null;
+  return (
+    <p className="mt-4 text-xs font-medium text-emerald-700">
+      ✅ Fiche validée par {validation.validePar}
+      {validation.date ? ` le ${formatDate(validation.date)}` : ""}
+    </p>
+  );
+}
+
 export default function PathologyDetail({
   pathologyId,
   previous,
@@ -333,6 +348,8 @@ export default function PathologyDetail({
               💡 À retenir — {p.aRetenir}
             </p>
           </div>
+
+          <ValidationLine validation={p.validation} />
 
           <footer className="mt-4 flex flex-wrap gap-2 border-t border-slate-100 pt-4">
             {(p.references ?? []).map((r) => (

@@ -77,6 +77,10 @@
     "Dépistage néonatal",
     "Endocrinien"
   ],
+  "validation": {
+    "validePar": "Ananas",
+    "date": "2026-12-13"
+  },
   "references": [
     {
       "label": "OMIM 219700",

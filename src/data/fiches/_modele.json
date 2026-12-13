@@ -20,16 +20,28 @@
   "mecanisme": "Mécanisme moléculaire global de la maladie.",
   "penetrance": "",
   "anticipation": null,
-  "signesCles": ["Signe clinique majeur 1", "Signe clinique majeur 2"],
+  "signesCles": [
+    "Signe clinique majeur 1",
+    "Signe clinique majeur 2"
+  ],
   "hpo": [
-    { "id": "HP:0001252", "label": "Hypotonie" }
+    {
+      "id": "HP:0001252",
+      "label": "Hypotonie"
+    }
   ],
   "diagnostic": "Comment le diagnostic est posé en pratique.",
   "tests": [
-    { "nom": "Test", "detail": "Ce que ce test apporte" }
+    {
+      "nom": "Test",
+      "detail": "Ce que ce test apporte"
+    }
   ],
   "diagnosticsDifferentiels": [],
-  "priseEnCharge": ["Prise en charge 1", "Prise en charge 2"],
+  "priseEnCharge": [
+    "Prise en charge 1",
+    "Prise en charge 2"
+  ],
   "conseilGenetique": {
     "risqueRecurrence": "Risque pour la fratrie / les enfants du patient.",
     "diagnosticPrenatal": "DPN / DPI possibles et conditions.",
@@ -37,8 +49,12 @@
   },
   "groupes": [],
   "tags": [],
+  "validation": null,
   "references": [
-    { "label": "GeneReviews", "url": "https://www.ncbi.nlm.nih.gov/books/" }
+    {
+      "label": "GeneReviews",
+      "url": "https://www.ncbi.nlm.nih.gov/books/"
+    }
   ],
   "aRetenir": "Le piège d'examen ou la phrase qui résume tout."
 }

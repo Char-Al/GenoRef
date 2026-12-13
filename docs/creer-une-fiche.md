@@ -33,6 +33,7 @@ Le fichier est détecté automatiquement au build — rien d'autre à déclarer.
 | `tags` | mots-clés pour les filtres (systèmes, thème…) | `["Respiratoire", "Digestif"]` |
 | `references` | liens de source (`OMIM`, `Orphanet`, `GeneReviews`…) | voir `_modele.json` |
 | `aRetenir` | le piège d'examen ou la phrase-clé | libre |
+| `validation` | fiabilité : `null` tant que la fiche n'est pas relue, sinon `{ "validePar": "Prénom", "date": "AAAA-MM-JJ" }` — affiché « ✅ Fiche validée par… » | `null` |
 
 ## Vérifier avant de pousser
 
